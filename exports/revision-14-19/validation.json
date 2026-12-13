@@ -1,0 +1,60 @@
+{
+  "pdf": "C:\\Users\\pisar\\Desktop\\dsktp\\SERENITH\\SerenithWebsite\\exports\\PitchDeck-poprawione-14-19.pdf",
+  "svg_zip": "C:\\Users\\pisar\\Desktop\\dsktp\\SERENITH\\SerenithWebsite\\exports\\Serenith-slajdy-14-19-SVG.zip",
+  "source_sha256": "34cb8da53dbf2a29bffcceb3525e6142675de872155c41701eb271889ad20bf2",
+  "pages": 21,
+  "changed_visible_slides": [
+    "14",
+    "19"
+  ],
+  "changed_pdf_pages": [
+    15,
+    20
+  ],
+  "unchanged_pdf_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    21
+  ],
+  "other_pages_visually_identical": true,
+  "new_pdf_font_types": [
+    "Type0"
+  ],
+  "svg": [
+    {
+      "file": "14-dlaczego-teraz.svg",
+      "text_objects": 36
+    },
+    {
+      "file": "19-runda-runway.svg",
+      "text_objects": 24
+    }
+  ],
+  "round_usd": 400000,
+  "runway_months": [
+    12,
+    15
+  ],
+  "operating_budget_usd": 360000,
+  "reserve_usd": 40000,
+  "monthly_operating_burn_usd": [
+    24000,
+    30000
+  ]
+}

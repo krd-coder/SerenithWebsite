@@ -1,0 +1,6793 @@
+[
+  {
+    "page": 1,
+    "indices": [
+      0
+    ],
+    "text": "Decentralized infrastructure for private semantic comparison",
+    "origin": [
+      410.9376919310339,
+      665.885009765625
+    ],
+    "size": 38.14139938354492,
+    "width": 1097.5946173586353,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 2,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "text": "spent annually on R&D by the <b>pharmaceutical industry</b>,",
+    "origin": [
+      84.24870300292969,
+      575.52001953125
+    ],
+    "size": 48.0,
+    "width": 1267.619313955307,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 2,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "text": "with over 90% of projects shelved — although",
+    "origin": [
+      84.24870300292969,
+      623.52001953125
+    ],
+    "size": 48.0,
+    "width": 1044.88636636734,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 2,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "text": "30–40% are safe and may find new applications",
+    "origin": [
+      84.24870300292969,
+      671.52001953125
+    ],
+    "size": 48.0,
+    "width": 1084.1931738853455,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 2,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "text": "through collaboration with an industry partner.",
+    "origin": [
+      84.24870300292969,
+      719.52001953125
+    ],
+    "size": 48.0,
+    "width": 1053.9886350631714,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 2,
+    "display_text": "c. $300bn",
+    "bbox": [
+      83.81729888916016,
+      263.5450134277344,
+      1759.949951171875,
+      504.24200439453125
+    ],
+    "translated_bbox": [
+      83.81729888916016,
+      263.5450134277344,
+      1398.0889644816348,
+      504.24200439453125
+    ],
+    "source_glyphs": 10,
+    "gradient_preserved": true
+  },
+  {
+    "page": 3,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "text": "lost annually to <b>insurance fraud</b> in the USA",
+    "origin": [
+      84.24870300292969,
+      643.0759887695312
+    ],
+    "size": 48.0,
+    "width": 980.6761357784271,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 3,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "text": "— fraud accounts for up to 10% of all claims paid.",
+    "origin": [
+      84.24870300292969,
+      691.0759887695312
+    ],
+    "size": 48.0,
+    "width": 1119.0681838989258,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 3,
+    "display_text": "$308.6bn",
+    "bbox": [
+      84.24870300292969,
+      263.6319885253906,
+      1759.949951171875,
+      539.698974609375
+    ],
+    "translated_bbox": [
+      84.24870300292969,
+      263.6319885253906,
+      1534.731282435097,
+      539.698974609375
+    ],
+    "source_glyphs": 9,
+    "gradient_preserved": true
+  },
+  {
+    "page": 4,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "text": "or 2–5% of global GDP, represents the full scale of",
+    "origin": [
+      84.24870300292969,
+      674.134033203125
+    ],
+    "size": 48.0,
+    "width": 1137.340913772583,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 4,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "text": "global <b>money laundering</b>. Meanwhile, $442bn is lost",
+    "origin": [
+      84.24870300292969,
+      722.134033203125
+    ],
+    "size": 48.0,
+    "width": 1197.5113599300385,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 4,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "text": "annually to fraud, with stolen funds flowing",
+    "origin": [
+      84.24870300292969,
+      770.134033203125
+    ],
+    "size": 48.0,
+    "width": 976.2613635063171,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 4,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "text": "through networks of money mules and fronts.",
+    "origin": [
+      84.24870300292969,
+      818.134033203125
+    ],
+    "size": 48.0,
+    "width": 1034.8295488357544,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 4,
+    "display_text": "$0.8–2tn",
+    "bbox": [
+      84.24870300292969,
+      263.57000732421875,
+      1719.7900390625,
+      561.9580078125
+    ],
+    "translated_bbox": [
+      84.24870300292969,
+      263.57000732421875,
+      1508.572455982586,
+      561.9580078125
+    ],
+    "source_glyphs": 9,
+    "gradient_preserved": true
+  },
+  {
+    "page": 5,
+    "indices": [
+      1
+    ],
+    "text": "Insurance",
+    "origin": [
+      1065.924140699709,
+      137.2559814453125
+    ],
+    "size": 43.66299819946289,
+    "width": 213.15171860058194,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      2
+    ],
+    "text": "Banks",
+    "origin": [
+      1629.3659544113307,
+      137.2559814453125
+    ],
+    "size": 43.66299819946289,
+    "width": 131.26809117733887,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      3
+    ],
+    "text": "first deployment",
+    "origin": [
+      516.095784604317,
+      170.29302978515625
+    ],
+    "size": 24.25779914855957,
+    "width": 187.80843079136605,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      4
+    ],
+    "text": "Industry",
+    "origin": [
+      120.2679443359375,
+      136.20166015625
+    ],
+    "size": 38.02032470703125,
+    "width": 156.0507513723678,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      5
+    ],
+    "text": "Market",
+    "origin": [
+      120.76315307617188,
+      358.00146484375
+    ],
+    "size": 38.02032470703125,
+    "width": 131.99101351060563,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      6
+    ],
+    "text": "size",
+    "origin": [
+      120.76315307617188,
+      395.38623046875
+    ],
+    "size": 38.02032470703125,
+    "width": 76.16216127876214,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      7
+    ],
+    "text": "Serenith",
+    "origin": [
+      121.51348876953125,
+      640.03125
+    ],
+    "size": 38.02032470703125,
+    "width": 158.37301387537082,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      8
+    ],
+    "text": "niche",
+    "origin": [
+      121.51348876953125,
+      677.416015625
+    ],
+    "size": 38.02032470703125,
+    "width": 102.77368909059987,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      9
+    ],
+    "text": "Common",
+    "origin": [
+      121.35948181152344,
+      900.9716796875
+    ],
+    "size": 38.02032470703125,
+    "width": 168.24263857788537,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      10
+    ],
+    "text": "root of the",
+    "origin": [
+      121.35948181152344,
+      938.3564453125
+    ],
+    "size": 38.02032470703125,
+    "width": 193.8280466845299,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      11
+    ],
+    "text": "problem",
+    "origin": [
+      121.35948181152344,
+      975.75146484375
+    ],
+    "size": 38.02032470703125,
+    "width": 154.80860843408664,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      12
+    ],
+    "text": "bridge",
+    "origin": [
+      1098.0964448926547,
+      170.29302978515625
+    ],
+    "size": 24.25779914855957,
+    "width": 73.80711021469074,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      13
+    ],
+    "text": "target market",
+    "origin": [
+      1579.9891231269787,
+      170.29302978515625
+    ],
+    "size": 24.25779914855957,
+    "width": 156.02175374604246,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      14,
+      15
+    ],
+    "text": "<b>~USD 300bn / year</b>",
+    "origin": [
+      423.1534066796303,
+      361.08502197265625
+    ],
+    "size": 40.0,
+    "width": 373.69318664073944,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      14,
+      15
+    ],
+    "text": "in R&D spending",
+    "origin": [
+      455.3125011920929,
+      401.08502197265625
+    ],
+    "size": 40.0,
+    "width": 309.3749976158142,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "text": "<b>USD 2.2–2.6bn</b> per",
+    "origin": [
+      428.1818178296089,
+      620.0379638671875
+    ],
+    "size": 40.0,
+    "width": 363.63636434078217,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "text": "drug; <b>>90%</b> of",
+    "origin": [
+      472.5923281908035,
+      660.0379638671875
+    ],
+    "size": 40.0,
+    "width": 274.81534361839294,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "text": "projects fail",
+    "origin": [
+      499.5454543828964,
+      700.0379638671875
+    ],
+    "size": 40.0,
+    "width": 220.90909123420715,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "text": "IP secrecy and the risk",
+    "origin": [
+      395.18466114997864,
+      838.990966796875
+    ],
+    "size": 40.0,
+    "width": 429.6306777000427,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "text": "of losing IP prevent",
+    "origin": [
+      427.18749940395355,
+      878.990966796875
+    ],
+    "size": 40.0,
+    "width": 365.6250011920929,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "text": "corporations from",
+    "origin": [
+      440.9090894460678,
+      918.990966796875
+    ],
+    "size": 40.0,
+    "width": 338.1818211078644,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "text": "seeking potential",
+    "origin": [
+      448.32386434078217,
+      958.990966796875
+    ],
+    "size": 40.0,
+    "width": 323.35227131843567,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "text": "partners.",
+    "origin": [
+      525.0568187236786,
+      998.990966796875
+    ],
+    "size": 40.0,
+    "width": 169.88636255264282,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      27,
+      28
+    ],
+    "text": "<b>USD 308.6bn / year</b>",
+    "origin": [
+      942.1392022967339,
+      361.08502197265625
+    ],
+    "size": 40.0,
+    "width": 383.7215954065323,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      27,
+      28
+    ],
+    "text": "in US fraud losses",
+    "origin": [
+      963.4318199157715,
+      401.08502197265625
+    ],
+    "size": 40.0,
+    "width": 341.13636016845703,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "text": "<b>USD 122bn</b> in P&C",
+    "origin": [
+      959.2769872546196,
+      620.0379638671875
+    ],
+    "size": 40.0,
+    "width": 349.4460254907608,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "text": "(USA); <b>EUR 13bn</b> in",
+    "origin": [
+      952.387785255909,
+      660.0379638671875
+    ],
+    "size": 40.0,
+    "width": 363.22442948818207,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "text": "Europe",
+    "origin": [
+      1067.210225701332,
+      700.0379638671875
+    ],
+    "size": 40.0,
+    "width": 133.57954859733582,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "text": "GDPR and the lack",
+    "origin": [
+      958.2045468091965,
+      838.990966796875
+    ],
+    "size": 40.0,
+    "width": 351.59090638160706,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "text": "of international",
+    "origin": [
+      991.7556818723679,
+      878.990966796875
+    ],
+    "size": 40.0,
+    "width": 284.4886362552643,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "text": "registries prevent",
+    "origin": [
+      967.2954543828964,
+      918.990966796875
+    ],
+    "size": 40.0,
+    "width": 333.40909123420715,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "text": "the detection of",
+    "origin": [
+      983.0624988079071,
+      958.990966796875
+    ],
+    "size": 40.0,
+    "width": 301.8750023841858,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "text": "repeatedly paid claims.",
+    "origin": [
+      915.4062505960464,
+      998.990966796875
+    ],
+    "size": 40.0,
+    "width": 437.1874988079071,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      41,
+      42,
+      43
+    ],
+    "text": "<b>USD 800bn–2tn /</b>",
+    "origin": [
+      1490.0028376579285,
+      361.08502197265625
+    ],
+    "size": 40.0,
+    "width": 335.99432468414307,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      41,
+      42,
+      43
+    ],
+    "text": "<b>year</b> laundered",
+    "origin": [
+      1514.008523106575,
+      401.08502197265625
+    ],
+    "size": 40.0,
+    "width": 287.98295378685,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "text": "<b>USD 206.1bn / year</b> on",
+    "origin": [
+      1440.8977254033089,
+      600.0379638671875
+    ],
+    "size": 40.0,
+    "width": 434.20454919338226,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "text": "compliance; <b>USD 442bn</b>",
+    "origin": [
+      1427.0980103611946,
+      640.0379638671875
+    ],
+    "size": 40.0,
+    "width": 461.8039792776108,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "text": "in fraud; only <b>1.1%</b>",
+    "origin": [
+      1486.8636362552643,
+      680.0379638671875
+    ],
+    "size": 40.0,
+    "width": 342.27272748947144,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "text": "confiscated",
+    "origin": [
+      1547.0056824684143,
+      720.0379638671875
+    ],
+    "size": 40.0,
+    "width": 221.9886350631714,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "text": "Banking secrecy and",
+    "origin": [
+      1461.1676161289215,
+      858.990966796875
+    ],
+    "size": 40.0,
+    "width": 393.664767742157,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "text": "the failure of central",
+    "origin": [
+      1467.2897719144821,
+      898.990966796875
+    ],
+    "size": 40.0,
+    "width": 381.42045617103577,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "text": "databases prevent",
+    "origin": [
+      1480.8409105539322,
+      938.990966796875
+    ],
+    "size": 40.0,
+    "width": 354.3181788921356,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "text": "cross-bank detection",
+    "origin": [
+      1455.6420468091965,
+      978.990966796875
+    ],
+    "size": 40.0,
+    "width": 404.71590638160706,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 5,
+    "indices": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "text": "of mule networks.",
+    "origin": [
+      1489.1079531908035,
+      1018.990966796875
+    ],
+    "size": 40.0,
+    "width": 337.78409361839294,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 6,
+    "indices": [
+      0
+    ],
+    "text": "Fully decentralized infrastructure",
+    "origin": [
+      84.24870300292969,
+      616.2490234375
+    ],
+    "size": 61.590599060058594,
+    "width": 962.3968586426377,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 6,
+    "indices": [
+      1
+    ],
+    "text": "enabling completely private",
+    "origin": [
+      84.24870300292969,
+      677.8399658203125
+    ],
+    "size": 61.590599060058594,
+    "width": 804.5709448801517,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 6,
+    "indices": [
+      2
+    ],
+    "text": "semantic comparison.",
+    "origin": [
+      84.24870300292969,
+      739.4299926757812
+    ],
+    "size": 61.590599060058594,
+    "width": 637.5151890889586,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 6,
+    "indices": [
+      3
+    ],
+    "text": "•NO INTERMEDIARY",
+    "origin": [
+      84.24870300292969,
+      868.625
+    ],
+    "size": 51.266300201416016,
+    "width": 503.906226712437,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 6,
+    "indices": [
+      4
+    ],
+    "text": "•MATHEMATICALLY PROVEN PRIVACY",
+    "origin": [
+      84.24870300292969,
+      928.43603515625
+    ],
+    "size": 51.266300201416016,
+    "width": 990.7904289911389,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 6,
+    "indices": [
+      5
+    ],
+    "text": "•COMPARING MEANING, NOT CONTENT",
+    "origin": [
+      84.24870300292969,
+      988.2462768554688
+    ],
+    "size": 51.266300201416016,
+    "width": 1008.1401561269149,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 6,
+    "display_text": "SOLUTION:",
+    "bbox": [
+      84.24870300292969,
+      83.58499908447266,
+      1278.8599853515625,
+      235.8489990234375
+    ],
+    "translated_bbox": [
+      84.24870300292969,
+      83.58499908447266,
+      956.2350531443046,
+      204.5335883476247
+    ],
+    "source_glyphs": 12,
+    "gradient_preserved": true
+  },
+  {
+    "page": 7,
+    "indices": [
+      0
+    ],
+    "text": "Big Pharma — Find a partner before disclosing IP",
+    "origin": [
+      89.85350036621094,
+      240.85198974609375
+    ],
+    "size": 71.57559967041016,
+    "width": 1696.6670525269476,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      1
+    ],
+    "text": "Privately matching a shelved R&D asset to a potential partner’s needs.",
+    "origin": [
+      92.0,
+      314.70501708984375
+    ],
+    "size": 27.0,
+    "width": 893.5504235029221,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      2
+    ],
+    "text": "R&D asset",
+    "origin": [
+      99.0,
+      492.3759765625
+    ],
+    "size": 64.0,
+    "width": 318.68181705474854,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      3
+    ],
+    "text": "Biotech startup",
+    "origin": [
+      99.0,
+      565.7670288085938
+    ],
+    "size": 35.0,
+    "width": 264.53835032880306,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      4
+    ],
+    "text": "Locally enters a description of the",
+    "origin": [
+      99.0,
+      623.7669677734375
+    ],
+    "size": 29.0,
+    "width": 466.080256074667,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      5
+    ],
+    "text": "project, mechanism of action and",
+    "origin": [
+      99.0,
+      663.781982421875
+    ],
+    "size": 29.0,
+    "width": 456.33806598186493,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      6
+    ],
+    "text": "research results. The confidential",
+    "origin": [
+      99.0,
+      703.7979736328125
+    ],
+    "size": 29.0,
+    "width": 457.90340626239777,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      7
+    ],
+    "text": "document stays in its environment.",
+    "origin": [
+      99.0,
+      743.81396484375
+    ],
+    "size": 29.0,
+    "width": 479.9623576402664,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      8
+    ],
+    "text": "01 / INPUT DATA",
+    "origin": [
+      99.0,
+      407.3759765625
+    ],
+    "size": 20.0,
+    "width": 164.311081469059,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      9
+    ],
+    "text": "Need",
+    "origin": [
+      718.3280029296875,
+      492.3759765625
+    ],
+    "size": 64.0,
+    "width": 164.20454788208008,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      10
+    ],
+    "text": "Big Pharma BD&L team",
+    "origin": [
+      718.3280029296875,
+      565.7670288085938
+    ],
+    "size": 35.0,
+    "width": 389.30042542517185,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      11
+    ],
+    "text": "Defines the assets or applications",
+    "origin": [
+      718.3280029296875,
+      623.7669677734375
+    ],
+    "size": 29.0,
+    "width": 463.505678832531,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      12
+    ],
+    "text": "sought. The network checks the",
+    "origin": [
+      718.3280029296875,
+      663.781982421875
+    ],
+    "size": 29.0,
+    "width": 441.67329254746437,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      13
+    ],
+    "text": "similarity of encrypted",
+    "origin": [
+      718.3280029296875,
+      703.7979736328125
+    ],
+    "size": 29.0,
+    "width": 305.9417630136013,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      14
+    ],
+    "text": "representations against an",
+    "origin": [
+      718.3280029296875,
+      743.81396484375
+    ],
+    "size": 29.0,
+    "width": 365.3835191130638,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      15
+    ],
+    "text": "agreed threshold.",
+    "origin": [
+      718.3280029296875,
+      783.8289794921875
+    ],
+    "size": 29.0,
+    "width": 242.58664670586586,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      16
+    ],
+    "text": "02 / SEARCH",
+    "origin": [
+      718.3280029296875,
+      407.3759765625
+    ],
+    "size": 20.0,
+    "width": 126.83238625526428,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      17
+    ],
+    "text": "03 / RESULT AND ACTION",
+    "origin": [
+      1297.6600341796875,
+      407.3759765625
+    ],
+    "size": 20.0,
+    "width": 254.60227489471436,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      19
+    ],
+    "text": "Signal for further discussion",
+    "origin": [
+      1297.6600341796875,
+      565.7670288085938
+    ],
+    "size": 35.0,
+    "width": 485.88600657880306,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      20
+    ],
+    "text": "After a match and mutual consent,",
+    "origin": [
+      1297.6600341796875,
+      623.7669677734375
+    ],
+    "size": 29.0,
+    "width": 473.0213055610657,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      21
+    ],
+    "text": "partners proceed to a CDA / NDA",
+    "origin": [
+      1297.6600341796875,
+      663.781982421875
+    ],
+    "size": 29.0,
+    "width": 456.21449130773544,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      22
+    ],
+    "text": "and further assessment. The result",
+    "origin": [
+      1297.6600341796875,
+      703.7979736328125
+    ],
+    "size": 29.0,
+    "width": 478.66476997733116,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      23
+    ],
+    "text": "does not replace scientific validation.",
+    "origin": [
+      1297.6600341796875,
+      743.81396484375
+    ],
+    "size": 29.0,
+    "width": 509.8068168461323,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      24,
+      25
+    ],
+    "text": "<b>User:</b> BD&L / external innovation.",
+    "origin": [
+      127.0,
+      919.5969848632812
+    ],
+    "size": 23.0,
+    "width": 360.1264207661152,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      26,
+      27
+    ],
+    "text": "<b>Buyer:</b> pharmaceutical company; partnering / R&D budget.",
+    "origin": [
+      127.0,
+      950.6439819335938
+    ],
+    "size": 23.0,
+    "width": 635.2443183064461,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      28,
+      29
+    ],
+    "text": "<b>Value:</b> selecting partners before disclosing sensitive parameters.",
+    "origin": [
+      995.5,
+      919.5969848632812
+    ],
+    "size": 23.0,
+    "width": 707.5930372178555,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      30,
+      31,
+      32
+    ],
+    "text": "<b>Pilot metrics:</b> relevant matches, selection time and willingness",
+    "origin": [
+      995.5,
+      950.6439819335938
+    ],
+    "size": 23.0,
+    "width": 680.1253481656313,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "indices": [
+      30,
+      31,
+      32
+    ],
+    "text": "to pay.",
+    "origin": [
+      995.5,
+      981.6909819335938
+    ],
+    "size": 23.0,
+    "width": 74.70099556446075,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 7,
+    "display_text": "FIRST DEPLOYMENT",
+    "bbox": [
+      55.20539855957031,
+      0.10999999940395355,
+      1920.0,
+      157.57200622558594
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      35.058942864067006,
+      1687.8525258805844,
+      157.57200622558594
+    ],
+    "source_glyphs": 17,
+    "gradient_preserved": true
+  },
+  {
+    "page": 8,
+    "indices": [
+      0
+    ],
+    "text": "Industry",
+    "origin": [
+      94.5849609375,
+      249.43212890625
+    ],
+    "size": 65.71868896484375,
+    "width": 265.0,
+    "horizontal_scale": 0.9824420448738355,
+    "rotation": 90
+  },
+  {
+    "page": 8,
+    "indices": [
+      1
+    ],
+    "text": "Serenith applications",
+    "origin": [
+      94.6318359375,
+      1041.457275390625
+    ],
+    "size": 64.58377838134766,
+    "width": 672.4418919053363,
+    "horizontal_scale": 1,
+    "rotation": 90
+  },
+  {
+    "page": 8,
+    "indices": [
+      3
+    ],
+    "text": "R&D partnering",
+    "origin": [
+      176.0,
+      370.114013671875
+    ],
+    "size": 39.99999237060547,
+    "width": 298.1817624460565,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      4
+    ],
+    "text": "Matching shelved assets",
+    "origin": [
+      176.0,
+      436.05401611328125
+    ],
+    "size": 31.9999942779541,
+    "width": 375.4090190990413,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      5
+    ],
+    "text": "and research results to a",
+    "origin": [
+      176.0,
+      478.2509765625
+    ],
+    "size": 31.9999942779541,
+    "width": 375.8635668998419,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      6
+    ],
+    "text": "potential partner’s needs.",
+    "origin": [
+      176.0,
+      520.447021484375
+    ],
+    "size": 31.9999942779541,
+    "width": 384.8635662441906,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      7
+    ],
+    "text": "BENEFIT",
+    "origin": [
+      176.0,
+      628.8179931640625
+    ],
+    "size": 21.000045776367188,
+    "width": 87.25161161477126,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      20
+    ],
+    "text": "BENEFIT",
+    "origin": [
+      772.0,
+      628.8179931640625
+    ],
+    "size": 21.000045776367188,
+    "width": 87.25161161477126,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      31
+    ],
+    "text": "BENEFIT",
+    "origin": [
+      1369.0,
+      628.8179931640625
+    ],
+    "size": 21.000045776367188,
+    "width": 87.25161161477126,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      8
+    ],
+    "text": "Initial screening before",
+    "origin": [
+      176.0,
+      678.7730102539062
+    ],
+    "size": 31.9999942779541,
+    "width": 345.6363002712079,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      9
+    ],
+    "text": "disclosing confidential",
+    "origin": [
+      176.0,
+      720.969970703125
+    ],
+    "size": 31.9999942779541,
+    "width": 337.18175485459295,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      10
+    ],
+    "text": "parameters and signing a",
+    "origin": [
+      176.0,
+      763.166015625
+    ],
+    "size": 31.9999942779541,
+    "width": 382.9090177579368,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      11
+    ],
+    "text": "CDA / NDA.",
+    "origin": [
+      176.0,
+      805.3619995117188
+    ],
+    "size": 31.9999942779541,
+    "width": 174.8636076098134,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      12
+    ],
+    "text": "BUYER / USER",
+    "origin": [
+      176.0,
+      872.2850341796875
+    ],
+    "size": 21.000045776367188,
+    "width": 144.6959840492791,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      24
+    ],
+    "text": "BUYER / USER",
+    "origin": [
+      772.0,
+      872.2850341796875
+    ],
+    "size": 21.000045776367188,
+    "width": 144.6959840492791,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      35
+    ],
+    "text": "BUYER / USER",
+    "origin": [
+      1369.0,
+      872.2850341796875
+    ],
+    "size": 21.000045776367188,
+    "width": 144.6959840492791,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      13
+    ],
+    "text": "Big Pharma and biotechs;",
+    "origin": [
+      176.0,
+      922.239990234375
+    ],
+    "size": 31.9999942779541,
+    "width": 385.86356320435425,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      14
+    ],
+    "text": "BD&L / external innovation teams.",
+    "origin": [
+      176.0,
+      964.4359741210938
+    ],
+    "size": 31.9999942779541,
+    "width": 510.0,
+    "horizontal_scale": 0.9983096354625706,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      15
+    ],
+    "text": "Multiple-claim fraud",
+    "origin": [
+      772.0,
+      370.114013671875
+    ],
+    "size": 39.99999237060547,
+    "width": 397.0879911970011,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      16
+    ],
+    "text": "Finding similar suspicious",
+    "origin": [
+      772.0,
+      436.05401611328125
+    ],
+    "size": 31.9999942779541,
+    "width": 385.04538326642773,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      17
+    ],
+    "text": "claims across insurers",
+    "origin": [
+      772.0,
+      478.2509765625
+    ],
+    "size": 31.9999942779541,
+    "width": 334.81811830672416,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      18
+    ],
+    "text": "— a starting point for",
+    "origin": [
+      772.0,
+      520.447021484375
+    ],
+    "size": 31.9999942779541,
+    "width": 320.90903361277145,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      19
+    ],
+    "text": "the SIU.",
+    "origin": [
+      772.0,
+      562.6430053710938
+    ],
+    "size": 31.9999942779541,
+    "width": 119.59088571234219,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      21
+    ],
+    "text": "A signal linking claims without",
+    "origin": [
+      772.0,
+      678.7730102539062
+    ],
+    "size": 31.9999942779541,
+    "width": 452.04536937854584,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      22
+    ],
+    "text": "a shared registry of plaintext",
+    "origin": [
+      772.0,
+      720.969970703125
+    ],
+    "size": 31.9999942779541,
+    "width": 435.15901318327946,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      23
+    ],
+    "text": "descriptions and documents.",
+    "origin": [
+      772.0,
+      763.166015625
+    ],
+    "size": 31.9999942779541,
+    "width": 438.27264673601536,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      25
+    ],
+    "text": "Insurers; SIU and",
+    "origin": [
+      772.0,
+      922.239990234375
+    ],
+    "size": 31.9999942779541,
+    "width": 257.8635851388637,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      26
+    ],
+    "text": "fraud prevention teams.",
+    "origin": [
+      772.0,
+      964.4359741210938
+    ],
+    "size": 31.9999942779541,
+    "width": 361.9090272350743,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      27
+    ],
+    "text": "AML and mule networks",
+    "origin": [
+      1369.0,
+      370.114013671875
+    ],
+    "size": 39.99999237060547,
+    "width": 471.61922936547865,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      28
+    ],
+    "text": "Target: matching identities",
+    "origin": [
+      1369.0,
+      436.05401611328125
+    ],
+    "size": 31.9999942779541,
+    "width": 405.81810656460897,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      29
+    ],
+    "text": "and connections despite",
+    "origin": [
+      1369.0,
+      478.2509765625
+    ],
+    "size": 31.9999942779541,
+    "width": 371.90902163223836,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      30
+    ],
+    "text": "typos or transliteration.",
+    "origin": [
+      1369.0,
+      520.447021484375
+    ],
+    "size": 31.9999942779541,
+    "width": 352.1135749613694,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      32
+    ],
+    "text": "An interbank signal for analysis,",
+    "origin": [
+      1369.0,
+      678.7730102539062
+    ],
+    "size": 31.9999942779541,
+    "width": 479.8862714970665,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      33
+    ],
+    "text": "while source data stays",
+    "origin": [
+      1369.0,
+      720.969970703125
+    ],
+    "size": 31.9999942779541,
+    "width": 357.1135712062773,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      34
+    ],
+    "text": "within each institution.",
+    "origin": [
+      1369.0,
+      763.166015625
+    ],
+    "size": 31.9999942779541,
+    "width": 340.2726642597809,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      36
+    ],
+    "text": "Banks and associations; AML,",
+    "origin": [
+      1369.0,
+      922.239990234375
+    ],
+    "size": 31.9999942779541,
+    "width": 449.2271859835506,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      37
+    ],
+    "text": "fraud and compliance teams.",
+    "origin": [
+      1369.0,
+      964.4359741210938
+    ],
+    "size": 31.9999942779541,
+    "width": 437.9999197721485,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      39
+    ],
+    "text": "first deployment",
+    "origin": [
+      336.095784604317,
+      231.89599609375
+    ],
+    "size": 24.25779914855957,
+    "width": 187.80843079136605,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      40
+    ],
+    "text": "Insurance",
+    "origin": [
+      938.424140699709,
+      200.68902587890625
+    ],
+    "size": 43.66299819946289,
+    "width": 213.15171860058194,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      41
+    ],
+    "text": "bridge",
+    "origin": [
+      1008.0964448926546,
+      233.72601318359375
+    ],
+    "size": 24.25779914855957,
+    "width": 73.80711021469074,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      42
+    ],
+    "text": "Banks",
+    "origin": [
+      1604.3659544113307,
+      200.68902587890625
+    ],
+    "size": 43.66299819946289,
+    "width": 131.26809117733887,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      43
+    ],
+    "text": "target market",
+    "origin": [
+      1551.9891231269787,
+      233.72601318359375
+    ],
+    "size": 24.25779914855957,
+    "width": 156.02175374604246,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      44
+    ],
+    "text": "R1–R2 / 2027–2028",
+    "origin": [
+      175.43099975585938,
+      305.49102783203125
+    ],
+    "size": 19.794300079345703,
+    "width": 186.80870522907674,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      45
+    ],
+    "text": "R3 / FROM 2029",
+    "origin": [
+      771.5020141601562,
+      305.49102783203125
+    ],
+    "size": 19.794300079345703,
+    "width": 157.31407560667463,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "indices": [
+      46
+    ],
+    "text": "R4–R7 / 2030–2033",
+    "origin": [
+      1368.699951171875,
+      305.49102783203125
+    ],
+    "size": 19.794300079345703,
+    "width": 192.8327521840231,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 8,
+    "display_text": "IMPLEMENTATION STRATEGY",
+    "bbox": [
+      133.98899841308594,
+      11.859999656677246,
+      1920.0,
+      175.4409942626953
+    ],
+    "translated_bbox": [
+      133.98899841308594,
+      49.287146965808965,
+      1920.0,
+      175.4409942626953
+    ],
+    "source_glyphs": 16,
+    "gradient_preserved": true
+  },
+  {
+    "page": 9,
+    "indices": [
+      0
+    ],
+    "text": "Working PoC",
+    "origin": [
+      97.91259765625,
+      611.781005859375
+    ],
+    "size": 52.39360046386719,
+    "width": 335.96280062998426,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      1
+    ],
+    "text": "Implemented core:",
+    "origin": [
+      99.0,
+      694.2039794921875
+    ],
+    "size": 29.0,
+    "width": 256.13920572400093,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      2
+    ],
+    "text": "MRL, TFHE-rs / CUDA, Threshold KMS",
+    "origin": [
+      99.0,
+      737.0960083007812
+    ],
+    "size": 29.0,
+    "width": 525.8721571266651,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      3
+    ],
+    "text": "and ZK proof modules. A working",
+    "origin": [
+      99.0,
+      777.1109619140625
+    ],
+    "size": 29.0,
+    "width": 455.51420572400093,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      4
+    ],
+    "text": "prototype undergoing component",
+    "origin": [
+      99.0,
+      817.1270141601562
+    ],
+    "size": 29.0,
+    "width": 462.24929425120354,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      5
+    ],
+    "text": "and integration testing.",
+    "origin": [
+      99.0,
+      857.1430053710938
+    ],
+    "size": 29.0,
+    "width": 318.0937482714653,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      6
+    ],
+    "text": "Testing and threats",
+    "origin": [
+      716.89501953125,
+      611.833984375
+    ],
+    "size": 52.39360046386719,
+    "width": 502.6697091385581,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      7
+    ],
+    "text": "The prototype is internally audited.",
+    "origin": [
+      718.3280029296875,
+      693.2149658203125
+    ],
+    "size": 29.0,
+    "width": 479.0355130136013,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      8
+    ],
+    "text": "Red team findings inform the",
+    "origin": [
+      718.3280029296875,
+      733.23095703125
+    ],
+    "size": 29.0,
+    "width": 396.23721528053284,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      9
+    ],
+    "text": "remediation and revalidation plan",
+    "origin": [
+      718.3280029296875,
+      773.2470092773438
+    ],
+    "size": 29.0,
+    "width": 456.37925869226456,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      10
+    ],
+    "text": "before the pilot.",
+    "origin": [
+      718.3280029296875,
+      813.261962890625
+    ],
+    "size": 29.0,
+    "width": 218.48863887786865,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      12
+    ],
+    "text": "Whitepaper reviewed by two PhDs",
+    "origin": [
+      1297.6600341796875,
+      693.5450439453125
+    ],
+    "size": 29.0,
+    "width": 474.1541197896004,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      13
+    ],
+    "text": "from Jagiellonian University and",
+    "origin": [
+      1297.6600341796875,
+      733.56103515625
+    ],
+    "size": 29.0,
+    "width": 439.2634921967983,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      14
+    ],
+    "text": "one from AGH University.",
+    "origin": [
+      1297.6600341796875,
+      773.5759887695312
+    ],
+    "size": 29.0,
+    "width": 347.93821266293526,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      15
+    ],
+    "text": "Scientific review of the document; no claim",
+    "origin": [
+      1297.6600341796875,
+      828.5919799804688
+    ],
+    "size": 23.0,
+    "width": 468.4616482257843,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "indices": [
+      16
+    ],
+    "text": "of formal university endorsement.",
+    "origin": [
+      1297.6600341796875,
+      859.6390380859375
+    ],
+    "size": 23.0,
+    "width": 366.5134969353676,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 9,
+    "display_text": "PROTOTYPE",
+    "bbox": [
+      55.20539855957031,
+      104.45800018310547,
+      1920.0,
+      363.4530029296875
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      104.45800018310547,
+      1920.0,
+      363.4530029296875
+    ],
+    "source_glyphs": 8,
+    "gradient_preserved": true
+  },
+  {
+    "page": 10,
+    "indices": [
+      0
+    ],
+    "text": "Client A",
+    "origin": [
+      74.08820992788401,
+      595.2109985351562
+    ],
+    "size": 41.14080047607422,
+    "width": 151.82358014423198,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      5
+    ],
+    "text": "Client B",
+    "origin": [
+      1028.6141577727058,
+      595.2109985351562
+    ],
+    "size": 41.14080047607422,
+    "width": 150.77168445458847,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      1
+    ],
+    "text": "PRIVATE",
+    "origin": [
+      122.0,
+      642.9990234375
+    ],
+    "size": 12.100199699401855,
+    "width": 46.56922560092062,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      2
+    ],
+    "text": "COMPUTER",
+    "origin": [
+      122.0,
+      655.0989990234375
+    ],
+    "size": 12.100199699401855,
+    "width": 53.22197211533785,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      3
+    ],
+    "text": "PRIVATE",
+    "origin": [
+      1075.8900146484375,
+      636.3089599609375
+    ],
+    "size": 12.100199699401855,
+    "width": 46.56922560092062,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      4
+    ],
+    "text": "COMPUTER",
+    "origin": [
+      1075.8900146484375,
+      648.4100341796875
+    ],
+    "size": 12.100199699401855,
+    "width": 53.22197211533785,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      6
+    ],
+    "text": "COMPARISON COMPUTATIONS",
+    "origin": [
+      546.9156868755817,
+      499.0059814453125
+    ],
+    "size": 11.293600082397461,
+    "width": 171.16862624883652,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      7
+    ],
+    "text": "ARE PERFORMED ON",
+    "origin": [
+      575.7191789038246,
+      510.29998779296875
+    ],
+    "size": 11.293600082397461,
+    "width": 113.56164219235075,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      8
+    ],
+    "text": "ENCRYPTED DATA",
+    "origin": [
+      581.8472405263553,
+      521.593017578125
+    ],
+    "size": 11.293600082397461,
+    "width": 101.30551894728922,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      9
+    ],
+    "text": "The client encrypts",
+    "origin": [
+      1386.47998046875,
+      274.79498291015625
+    ],
+    "size": 40.0,
+    "width": 363.72158885002136,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      10
+    ],
+    "text": "data locally",
+    "origin": [
+      1386.47998046875,
+      322.79498291015625
+    ],
+    "size": 40.0,
+    "width": 215.2556812763214,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      11
+    ],
+    "text": "The client sends ciphertext",
+    "origin": [
+      1386.47998046875,
+      413.71099853515625
+    ],
+    "size": 40.0,
+    "width": 500.0,
+    "horizontal_scale": 0.9722682642075512,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      12
+    ],
+    "text": "to the infrastructure",
+    "origin": [
+      1386.47998046875,
+      461.71099853515625
+    ],
+    "size": 40.0,
+    "width": 379.03409361839294,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      13
+    ],
+    "text": "The infrastructure compares",
+    "origin": [
+      1386.47998046875,
+      551.1060180664062
+    ],
+    "size": 40.0,
+    "width": 500.0,
+    "horizontal_scale": 0.9280742459396751,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      14
+    ],
+    "text": "new data with existing data",
+    "origin": [
+      1386.47998046875,
+      599.10595703125
+    ],
+    "size": 40.0,
+    "width": 500.0,
+    "horizontal_scale": 0.9606986973578965,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      15
+    ],
+    "text": "The infrastructure",
+    "origin": [
+      1386.47998046875,
+      691.6329956054688
+    ],
+    "size": 40.0,
+    "width": 340.5113637447357,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      16
+    ],
+    "text": "decrypts only one bit",
+    "origin": [
+      1386.47998046875,
+      739.6329956054688
+    ],
+    "size": 40.0,
+    "width": 399.71591114997864,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      17
+    ],
+    "text": "(0 or 1) — the secret",
+    "origin": [
+      1386.47998046875,
+      787.6329956054688
+    ],
+    "size": 40.0,
+    "width": 388.29545497894287,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      18
+    ],
+    "text": "comparison result.",
+    "origin": [
+      1386.47998046875,
+      835.6329956054688
+    ],
+    "size": 40.0,
+    "width": 349.09090995788574,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      19
+    ],
+    "text": "If the result is 1,",
+    "origin": [
+      1386.47998046875,
+      908.2570190429688
+    ],
+    "size": 40.0,
+    "width": 298.0113625526428,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      20
+    ],
+    "text": "the infrastructure connects",
+    "origin": [
+      1386.47998046875,
+      956.2570190429688
+    ],
+    "size": 40.0,
+    "width": 500.0,
+    "horizontal_scale": 0.9714096484775859,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "indices": [
+      21
+    ],
+    "text": "the two clients.",
+    "origin": [
+      1386.47998046875,
+      1004.25732421875
+    ],
+    "size": 40.0,
+    "width": 289.375,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 10,
+    "display_text": "HOW IT WORKS",
+    "bbox": [
+      0.0,
+      -0.7599999904632568,
+      1920.0,
+      133.21400451660156
+    ],
+    "translated_bbox": [
+      0.0,
+      -0.7599999904632568,
+      1377.3239492455496,
+      133.21400451660156
+    ],
+    "source_glyphs": 16,
+    "gradient_preserved": true
+  },
+  {
+    "page": 11,
+    "indices": [
+      0
+    ],
+    "text": "MRL · coarse-to-fine selection",
+    "origin": [
+      99.0,
+      628.6950073242188
+    ],
+    "size": 33.0,
+    "width": 488.74218486249447,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      1
+    ],
+    "text": "The target 64D → 256D → 768D cascade sends only promising",
+    "origin": [
+      99.0,
+      676.6950073242188
+    ],
+    "size": 27.0,
+    "width": 806.7975816428661,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      2
+    ],
+    "text": "pairs for expensive analysis.",
+    "origin": [
+      99.0,
+      714.4920043945312
+    ],
+    "size": 27.0,
+    "width": 360.2620724737644,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      3
+    ],
+    "text": "Embeddings and tests: PoC. Full cascade: integration and validation.",
+    "origin": [
+      99.0,
+      756.2890014648438
+    ],
+    "size": 20.0,
+    "width": 646.8749970197678,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      4
+    ],
+    "text": "FHE · computation without decryption",
+    "origin": [
+      992.0,
+      628.6950073242188
+    ],
+    "size": 33.0,
+    "width": 610.593749910593,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      5
+    ],
+    "text": "TFHE-rs computes similarity and the threshold condition on",
+    "origin": [
+      992.0,
+      676.6950073242188
+    ],
+    "size": 27.0,
+    "width": 759.2024135291576,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      6
+    ],
+    "text": "encrypted vectors; plaintext stays local.",
+    "origin": [
+      992.0,
+      714.4920043945312
+    ],
+    "size": 27.0,
+    "width": 509.50994369387627,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      7
+    ],
+    "text": "Native Rust / CUDA core and benchmarks in the prototype.",
+    "origin": [
+      992.0,
+      756.2890014648438
+    ],
+    "size": 20.0,
+    "width": 557.79829621315,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      8
+    ],
+    "text": "Threshold KMS / DKG · key control",
+    "origin": [
+      99.0,
+      868.2890014648438
+    ],
+    "size": 33.0,
+    "width": 554.1562506258488,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      9
+    ],
+    "text": "k of n nodes must approve decryption. T²KMS / DKG removes",
+    "origin": [
+      99.0,
+      916.2890014648438
+    ],
+    "size": 27.0,
+    "width": 788.0433256924152,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      10
+    ],
+    "text": "the intermediary and distributes key generation.",
+    "origin": [
+      99.0,
+      954.0850219726562
+    ],
+    "size": 27.0,
+    "width": 613.4062491953373,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      11
+    ],
+    "text": "Threshold KMS: PoC. DKG and share rotation: production roadmap.",
+    "origin": [
+      99.0,
+      995.88232421875
+    ],
+    "size": 20.0,
+    "width": 635.1420450210571,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      12
+    ],
+    "text": "ZKP · verifiable operations",
+    "origin": [
+      992.0,
+      868.2890014648438
+    ],
+    "size": 33.0,
+    "width": 425.54296700656414,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      13
+    ],
+    "text": "ZKV2 verifies correct encryption; RISC Zero / Groth16",
+    "origin": [
+      992.0,
+      916.2890014648438
+    ],
+    "size": 27.0,
+    "width": 682.1527023017406,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      14
+    ],
+    "text": "provides proofs of decryption shares.",
+    "origin": [
+      992.0,
+      954.0850219726562
+    ],
+    "size": 27.0,
+    "width": 479.3075301647186,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      15
+    ],
+    "text": "The proof covers neither full FHE evaluation nor document provenance.",
+    "origin": [
+      992.0,
+      995.88232421875
+    ],
+    "size": 20.0,
+    "width": 675.4545485973358,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      17
+    ],
+    "text": "LOCAL CLIENT ENVIRONMENT",
+    "origin": [
+      131.2442840677913,
+      254.14898681640625
+    ],
+    "size": 27.209299087524414,
+    "width": 407.5114318644174,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      18
+    ],
+    "text": "Document",
+    "origin": [
+      253.9478798186679,
+      305.052978515625
+    ],
+    "size": 27.209299087524414,
+    "width": 132.1042403626642,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      19
+    ],
+    "text": "MRL embedding",
+    "origin": [
+      215.24033351891515,
+      361.05999755859375
+    ],
+    "size": 27.209299087524414,
+    "width": 209.5193329621697,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      20
+    ],
+    "text": "TFHE-rs encryption",
+    "origin": [
+      194.14732903218487,
+      422.01397705078125
+    ],
+    "size": 27.209299087524414,
+    "width": 251.70534193563026,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      21
+    ],
+    "text": "D768 int8 vector",
+    "origin": [
+      208.00803210478412,
+      482.96697998046875
+    ],
+    "size": 27.209299087524414,
+    "width": 223.98393579043176,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      22
+    ],
+    "text": "DECISION",
+    "origin": [
+      1524.3585310848885,
+      254.14898681640625
+    ],
+    "size": 27.209299087524414,
+    "width": 131.2829378302232,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      23
+    ],
+    "text": "The T²KMS network decrypts",
+    "origin": [
+      1400.2982364407333,
+      323.4429931640625
+    ],
+    "size": 27.209299087524414,
+    "width": 379.40352711853365,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      24
+    ],
+    "text": "only the result bit",
+    "origin": [
+      1477.9259012839098,
+      350.6519775390625
+    ],
+    "size": 27.209299087524414,
+    "width": 224.14819743218038,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      25
+    ],
+    "text": "The result is visible only",
+    "origin": [
+      1435.855842539375,
+      405.07098388671875
+    ],
+    "size": 27.209299087524414,
+    "width": 308.2883149212499,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      26
+    ],
+    "text": "to the comparing parties",
+    "origin": [
+      1432.271094352007,
+      432.280029296875
+    ],
+    "size": 27.209299087524414,
+    "width": 315.4578112959862,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      27
+    ],
+    "text": "COMPUTE NETWORK",
+    "origin": [
+      801.8999561865917,
+      254.14898681640625
+    ],
+    "size": 27.209299087524414,
+    "width": 286.20008762681675,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      28
+    ],
+    "text": "Computations run on GPU clusters",
+    "origin": [
+      735.4582044939034,
+      318.36700439453125
+    ],
+    "size": 27.209299087524414,
+    "width": 444.0835910121933,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      29
+    ],
+    "text": "All data remains encrypted",
+    "origin": [
+      785.1132446561031,
+      362.23199462890625
+    ],
+    "size": 27.209299087524414,
+    "width": 344.7735106877937,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      30,
+      31
+    ],
+    "text": "The T²KMS network decrypts only <b>the result bit</b>",
+    "origin": [
+      665.0,
+      420.83697509765625
+    ],
+    "size": 27.209299087524414,
+    "width": 585.0,
+    "horizontal_scale": 0.9469914988201634,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "indices": [
+      32
+    ],
+    "text": "whether the documents are similar enough",
+    "origin": [
+      682.3923429067996,
+      475.2559814453125
+    ],
+    "size": 27.209299087524414,
+    "width": 550.2153141864007,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 11,
+    "display_text": "TECHNOLOGY",
+    "bbox": [
+      0.0,
+      -1.2200000286102295,
+      847.885009765625,
+      85.00800323486328
+    ],
+    "translated_bbox": [
+      0.0,
+      -1.2200000286102295,
+      815.9690123499581,
+      85.00800323486328
+    ],
+    "source_glyphs": 11,
+    "gradient_preserved": true
+  },
+  {
+    "page": 11,
+    "display_text": "HOW IT WORKS",
+    "bbox": [
+      -0.026000000536441803,
+      82.75900268554688,
+      849.2789916992188,
+      166.07899475097656
+    ],
+    "translated_bbox": [
+      -0.026000000536441803,
+      82.75900268554688,
+      849.2789916992189,
+      166.1181993545216
+    ],
+    "source_glyphs": 11,
+    "gradient_preserved": true
+  },
+  {
+    "page": 12,
+    "indices": [
+      0
+    ],
+    "text": "TECHNOLOGY / PERFORMANCE ROADMAP",
+    "origin": [
+      92.0,
+      73.65997314453125
+    ],
+    "size": 19.0,
+    "width": 401.69886587560177,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      1
+    ],
+    "text": "Engine v4.0: from 10³ to 10⁶ records",
+    "origin": [
+      92.0,
+      170.656005859375
+    ],
+    "size": 82.0,
+    "width": 1449.3267067670822,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      2
+    ],
+    "text": "v4.0 is a planned redesign of candidate selection and the compute backend for banking scale.",
+    "origin": [
+      92.0,
+      236.406005859375
+    ],
+    "size": 27.0,
+    "width": 1202.4204456210136,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      3
+    ],
+    "text": "STARTING POINT · BIG PHARMA",
+    "origin": [
+      99.0,
+      340.656005859375
+    ],
+    "size": 20.0,
+    "width": 313.46591234207153,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      5
+    ],
+    "text": "Small datasets, high-value matches",
+    "origin": [
+      99.0,
+      506.81298828125
+    ],
+    "size": 35.0,
+    "width": 613.0468703061342,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      6
+    ],
+    "text": "MRL + TFHE / GPU, limiting the domain and active data",
+    "origin": [
+      99.0,
+      564.81298828125
+    ],
+    "size": 29.0,
+    "width": 754.4531232714653,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      7
+    ],
+    "text": "window. First, validate match quality and the economics",
+    "origin": [
+      99.0,
+      604.8280029296875
+    ],
+    "size": 29.0,
+    "width": 768.6853671967983,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      8
+    ],
+    "text": "of a paid R&D cohort.",
+    "origin": [
+      99.0,
+      644.843994140625
+    ],
+    "size": 29.0,
+    "width": 290.8238654434681,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      9
+    ],
+    "text": "TARGET SCALE · BANKS",
+    "origin": [
+      99.0,
+      728.8599853515625
+    ],
+    "size": 20.0,
+    "width": 238.6079552769661,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      10
+    ],
+    "text": "10⁵–10⁶",
+    "origin": [
+      99.0,
+      806.8599853515625
+    ],
+    "size": 67.0,
+    "width": 250.10795763134956,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      11
+    ],
+    "text": "Identity and event records require narrowing the search",
+    "origin": [
+      99.0,
+      861.5469970703125
+    ],
+    "size": 29.0,
+    "width": 765.8018446266651,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      12
+    ],
+    "text": "before costly fuzzy matching.",
+    "origin": [
+      99.0,
+      901.56298828125
+    ],
+    "size": 29.0,
+    "width": 406.8650598824024,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      13
+    ],
+    "text": "01 / FILTER",
+    "origin": [
+      1040.5,
+      348.656005859375
+    ],
+    "size": 28.0,
+    "width": 151.23579621315002,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      14
+    ],
+    "text": "Blocking + fast PSI layer",
+    "origin": [
+      1233.5,
+      348.656005859375
+    ],
+    "size": 27.0,
+    "width": 318.42933136224747,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      15
+    ],
+    "text": "Case type, country / domain and time window",
+    "origin": [
+      1233.5,
+      385.093994140625
+    ],
+    "size": 27.0,
+    "width": 585.6008534431458,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      16
+    ],
+    "text": "limit the number of candidates.",
+    "origin": [
+      1233.5,
+      421.531005859375
+    ],
+    "size": 27.0,
+    "width": 396.0639197230339,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      18
+    ],
+    "text": "CASCADE",
+    "origin": [
+      1040.5,
+      531.5330200195312
+    ],
+    "size": 28.0,
+    "width": 139.85085272789001,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      20
+    ],
+    "text": "Increasing precision; calibrating thresholds",
+    "origin": [
+      1233.5,
+      533.9710083007812
+    ],
+    "size": 27.0,
+    "width": 546.8650498688221,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      21
+    ],
+    "text": "and measuring missed matches.",
+    "origin": [
+      1233.5,
+      570.407958984375
+    ],
+    "size": 27.0,
+    "width": 410.9062459766865,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      24
+    ],
+    "text": "Packed FHE or MPC + batching",
+    "origin": [
+      1233.5,
+      656.9509887695312
+    ],
+    "size": 27.0,
+    "width": 407.4928969591856,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      25
+    ],
+    "text": "Selected after benchmarking cost, latency",
+    "origin": [
+      1233.5,
+      693.3880004882812
+    ],
+    "size": 27.0,
+    "width": 540.5561048090458,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      26
+    ],
+    "text": "and the trust model.",
+    "origin": [
+      1233.5,
+      729.8259887695312
+    ],
+    "size": 27.0,
+    "width": 257.45880711078644,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      28
+    ],
+    "text": "VALIDATION",
+    "origin": [
+      1040.5,
+      853.3800048828125
+    ],
+    "size": 28.0,
+    "width": 175.97443318367004,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      29
+    ],
+    "text": "First 10⁵, then 10⁶ records",
+    "origin": [
+      1233.5,
+      819.3800048828125
+    ],
+    "size": 27.0,
+    "width": 343.5692465007305,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      30
+    ],
+    "text": "query cost, throughput, recall and",
+    "origin": [
+      1233.5,
+      855.8179931640625
+    ],
+    "size": 27.0,
+    "width": 432.2109383046627,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 12,
+    "indices": [
+      31
+    ],
+    "text": "FPR on domain-specific data.",
+    "origin": [
+      1233.5,
+      892.2550048828125
+    ],
+    "size": 27.0,
+    "width": 374.58664736151695,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      0
+    ],
+    "text": "Subscription for private matching",
+    "origin": [
+      92.0,
+      234.23602294921875
+    ],
+    "size": 82.0,
+    "width": 1349.6221525371075,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      1
+    ],
+    "text": "Initial market: closed Big Pharma and biotech cohorts; pricing to be validated in the pilot.",
+    "origin": [
+      92.0,
+      272.17901611328125
+    ],
+    "size": 27.0,
+    "width": 1128.745733588934,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      2
+    ],
+    "text": "ANCHOR COMPANY",
+    "origin": [
+      99.0,
+      393.30902099609375
+    ],
+    "size": 20.0,
+    "width": 199.10511523485184,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      3
+    ],
+    "text": "$180–220k",
+    "origin": [
+      99.0,
+      473.30902099609375
+    ],
+    "size": 62.0,
+    "width": 342.43110913038254,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      4
+    ],
+    "text": "annually / Big Pharma",
+    "origin": [
+      99.0,
+      516.3090209960938
+    ],
+    "size": 25.0,
+    "width": 255.0958789885044,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      5
+    ],
+    "text": "Access to the cohort and matching",
+    "origin": [
+      99.0,
+      576.3089599609375
+    ],
+    "size": 29.0,
+    "width": 479.94175869226456,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      6
+    ],
+    "text": "assets to R&D needs. Enterprise",
+    "origin": [
+      99.0,
+      616.323974609375
+    ],
+    "size": 29.0,
+    "width": 439.490056425333,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      7
+    ],
+    "text": "agreement, onboarding and an",
+    "origin": [
+      99.0,
+      656.3399658203125
+    ],
+    "size": 29.0,
+    "width": 421.6945989727974,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      8
+    ],
+    "text": "agreed data scope.",
+    "origin": [
+      99.0,
+      696.35595703125
+    ],
+    "size": 29.0,
+    "width": 265.36647656559944,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      9
+    ],
+    "text": "COHORT PARTICIPANT",
+    "origin": [
+      718.3280029296875,
+      393.30902099609375
+    ],
+    "size": 20.0,
+    "width": 229.0198877453804,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      10
+    ],
+    "text": "$15k",
+    "origin": [
+      718.3280029296875,
+      473.30902099609375
+    ],
+    "size": 62.0,
+    "width": 146.9637789130211,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      11
+    ],
+    "text": "annually / biotech",
+    "origin": [
+      718.3280029296875,
+      516.3090209960938
+    ],
+    "size": 25.0,
+    "width": 209.49928909540176,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      12
+    ],
+    "text": "Private partner discovery",
+    "origin": [
+      718.3280029296875,
+      576.3089599609375
+    ],
+    "size": 29.0,
+    "width": 345.87855207920074,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      13
+    ],
+    "text": "without publicly disclosing",
+    "origin": [
+      718.3280029296875,
+      616.323974609375
+    ],
+    "size": 29.0,
+    "width": 361.7379262149334,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      14
+    ],
+    "text": "confidential parameters",
+    "origin": [
+      718.3280029296875,
+      656.3399658203125
+    ],
+    "size": 29.0,
+    "width": 325.13778299093246,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      15
+    ],
+    "text": "of the asset.",
+    "origin": [
+      718.3280029296875,
+      696.35595703125
+    ],
+    "size": 29.0,
+    "width": 170.7457387149334,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      17
+    ],
+    "text": "$10k",
+    "origin": [
+      1297.6600341796875,
+      473.30902099609375
+    ],
+    "size": 62.0,
+    "width": 149.671876847744,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      18
+    ],
+    "text": "transaction fee",
+    "origin": [
+      1297.6600341796875,
+      516.3090209960938
+    ],
+    "size": 25.0,
+    "width": 177.9829539358616,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      19
+    ],
+    "text": "Fee for an agreed disclosure after",
+    "origin": [
+      1297.6600341796875,
+      576.3089599609375
+    ],
+    "size": 29.0,
+    "width": 465.1946041584015,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      20
+    ],
+    "text": "a match and consent by both parties.",
+    "origin": [
+      1297.6600341796875,
+      616.323974609375
+    ],
+    "size": 29.0,
+    "width": 511.5163316130638,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      21
+    ],
+    "text": "Billed separately from the recurring",
+    "origin": [
+      1297.6600341796875,
+      656.3399658203125
+    ],
+    "size": 29.0,
+    "width": 482.8870755136013,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      22
+    ],
+    "text": "subscription.",
+    "origin": [
+      1297.6600341796875,
+      696.35595703125
+    ],
+    "size": 29.0,
+    "width": 176.38920399546623,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      23
+    ],
+    "text": "FINANCIAL SECTOR EXPANSION · R3–R7",
+    "origin": [
+      127.0,
+      885.0709838867188
+    ],
+    "size": 23.0,
+    "width": 454.47052681446075,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "text": "<b>Large bank:</b> $100–150k / year · <b>Small / medium bank:</b> $3–5k / year",
+    "origin": [
+      127.0,
+      936.0709838867188
+    ],
+    "size": 30.0,
+    "width": 947.7059653401375,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "indices": [
+      28
+    ],
+    "text": "Insurance: contracts depend on scale and scope; the R7 plan assumes average ARR of $100k per institution. Reveal Fee remains outside ARR.",
+    "origin": [
+      127.0,
+      981.0706176757812
+    ],
+    "size": 23.0,
+    "width": 1538.4190320968628,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 13,
+    "display_text": "BUSINESS MODEL",
+    "bbox": [
+      55.20539855957031,
+      -2.559999942779541,
+      1920.0,
+      138.55599975585938
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      -2.559999942779541,
+      1699.2094566886176,
+      138.55599975585938
+    ],
+    "source_glyphs": 14,
+    "gradient_preserved": true
+  },
+  {
+    "page": 14,
+    "indices": [
+      0
+    ],
+    "text": "Institutions × annual contract value",
+    "origin": [
+      1219.800048828125,
+      122.81597900390625
+    ],
+    "size": 27.0,
+    "width": 448.3764197230339,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      1
+    ],
+    "text": "shows the assumptions behind the revenue path.",
+    "origin": [
+      1219.800048828125,
+      149.81597900390625
+    ],
+    "size": 27.0,
+    "width": 628.1335191428661,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      2
+    ],
+    "text": "SEGMENT AND HORIZON",
+    "origin": [
+      99.0,
+      342.947021484375
+    ],
+    "size": 21.0,
+    "width": 257.9137113690376,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      3
+    ],
+    "text": "BOTTOM-UP MODEL",
+    "origin": [
+      504.3590087890625,
+      342.947021484375
+    ],
+    "size": 21.0,
+    "width": 213.31853963434696,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      4
+    ],
+    "text": "ANNUAL POTENTIAL",
+    "origin": [
+      1390.72998046875,
+      342.947021484375
+    ],
+    "size": 21.0,
+    "width": 214.29545514285564,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      6
+    ],
+    "text": "First cohort",
+    "origin": [
+      99.0,
+      456.28997802734375
+    ],
+    "size": 23.0,
+    "width": 125.16051229834557,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      7
+    ],
+    "text": "10 anchor companies × $180k",
+    "origin": [
+      504.3590087890625,
+      420.66497802734375
+    ],
+    "size": 27.0,
+    "width": 382.1420415043831,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      8
+    ],
+    "text": "+ 30 biotechs × $15k",
+    "origin": [
+      504.3590087890625,
+      456.28997802734375
+    ],
+    "size": 27.0,
+    "width": 270.8437491953373,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      9
+    ],
+    "text": "$2.25m",
+    "origin": [
+      1390.72998046875,
+      440.66497802734375
+    ],
+    "size": 52.0,
+    "width": 195.97869050502777,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      10
+    ],
+    "text": "at full conversion",
+    "origin": [
+      1390.72998046875,
+      473.85302734375
+    ],
+    "size": 23.0,
+    "width": 186.28693237900734,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      11
+    ],
+    "text": "Insurance",
+    "origin": [
+      99.0,
+      559.9000244140625
+    ],
+    "size": 27.0,
+    "width": 131.8071740269661,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      12
+    ],
+    "text": "R7 scenario",
+    "origin": [
+      99.0,
+      595.5250244140625
+    ],
+    "size": 23.0,
+    "width": 126.72869330644608,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      13
+    ],
+    "text": "100 institutions",
+    "origin": [
+      504.3590087890625,
+      559.9000244140625
+    ],
+    "size": 27.0,
+    "width": 194.17755630612373,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      14
+    ],
+    "text": "× average ARR of $100k",
+    "origin": [
+      504.3590087890625,
+      595.5250244140625
+    ],
+    "size": 27.0,
+    "width": 308.42897844314575,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      15
+    ],
+    "text": "$10.0m",
+    "origin": [
+      1390.72998046875,
+      579.9000244140625
+    ],
+    "size": 52.0,
+    "width": 193.9659116268158,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      16
+    ],
+    "text": "R7 ARR target",
+    "origin": [
+      1390.72998046875,
+      613.0870361328125
+    ],
+    "size": 23.0,
+    "width": 151.3948886692524,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      17
+    ],
+    "text": "Banks AML",
+    "origin": [
+      99.0,
+      699.134033203125
+    ],
+    "size": 27.0,
+    "width": 147.64666204154491,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      18
+    ],
+    "text": "EU / R7 scenario",
+    "origin": [
+      99.0,
+      734.759033203125
+    ],
+    "size": 23.0,
+    "width": 178.67471584677696,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      19
+    ],
+    "text": "150 large banks × $150k",
+    "origin": [
+      504.3590087890625,
+      699.134033203125
+    ],
+    "size": 27.0,
+    "width": 312.1874967813492,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      20
+    ],
+    "text": "+ 2,000 small / medium banks × $5k",
+    "origin": [
+      504.3590087890625,
+      734.759033203125
+    ],
+    "size": 27.0,
+    "width": 464.94459941983223,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      21
+    ],
+    "text": "$32.5m",
+    "origin": [
+      1390.72998046875,
+      719.134033203125
+    ],
+    "size": 52.0,
+    "width": 197.51136124134064,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      22
+    ],
+    "text": "R7 ARR target",
+    "origin": [
+      1390.72998046875,
+      752.322021484375
+    ],
+    "size": 23.0,
+    "width": 151.3948886692524,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      23,
+      24
+    ],
+    "text": "For Pharma, the financial plan assumes $2.0m ARR from R2 — below the full-cohort potential in the scenario above. The priority is validation and acquiring",
+    "origin": [
+      92.69029998779297,
+      895.9110107421875
+    ],
+    "size": 22.0,
+    "width": 1603.328122138977,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "indices": [
+      23,
+      24
+    ],
+    "text": "the first customers.",
+    "origin": [
+      92.69029998779297,
+      917.9110107421875
+    ],
+    "size": 22.0,
+    "width": 202.40625071525574,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 14,
+    "display_text": "FINANCIAL",
+    "bbox": [
+      55.20539855957031,
+      -2.0899999141693115,
+      1121.81005859375,
+      131.1840057373047
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      -2.0899999141693115,
+      1005.1426424114103,
+      131.1840057373047
+    ],
+    "source_glyphs": 9,
+    "gradient_preserved": true
+  },
+  {
+    "page": 14,
+    "display_text": "POTENTIAL",
+    "bbox": [
+      55.20539855957031,
+      127.49199676513672,
+      1155.68994140625,
+      260.8320007324219
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      127.49199676513672,
+      1054.7550464669766,
+      260.76928969151544
+    ],
+    "source_glyphs": 9,
+    "gradient_preserved": true
+  },
+  {
+    "page": 15,
+    "indices": [
+      2
+    ],
+    "text": "Three changes are opening the market.",
+    "origin": [
+      100.0,
+      389.97601318359375
+    ],
+    "size": 45.0,
+    "width": 864.827766045928,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      3
+    ],
+    "text": "MARKET / BIG PHARMA",
+    "origin": [
+      100.0,
+      482.97601318359375
+    ],
+    "size": 21.0,
+    "width": 242.29048423469067,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      4
+    ],
+    "text": "The race for",
+    "origin": [
+      100.0,
+      551.2730102539062
+    ],
+    "size": 42.0,
+    "width": 249.31533908843994,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      5
+    ],
+    "text": "new assets",
+    "origin": [
+      100.0,
+      600.8200073242188
+    ],
+    "size": 42.0,
+    "width": 233.2372147142887,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      6
+    ],
+    "text": "Patent exclusivity expiring",
+    "origin": [
+      100.0,
+      668.2730102539062
+    ],
+    "size": 30.0,
+    "width": 372.0809680223465,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      7
+    ],
+    "text": "by 2030 increases pressure",
+    "origin": [
+      100.0,
+      710.2730102539062
+    ],
+    "size": 30.0,
+    "width": 395.5610775947571,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      8
+    ],
+    "text": "to replenish pipelines with",
+    "origin": [
+      100.0,
+      752.2730102539062
+    ],
+    "size": 30.0,
+    "width": 369.92897540330887,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      9
+    ],
+    "text": "external assets.",
+    "origin": [
+      100.0,
+      794.2730102539062
+    ],
+    "size": 30.0,
+    "width": 223.84943068027496,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      10
+    ],
+    "text": "Growing need for secure",
+    "origin": [
+      100.0,
+      858.2730102539062
+    ],
+    "size": 27.0,
+    "width": 326.4641350954771,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      11
+    ],
+    "text": "R&D partnering.",
+    "origin": [
+      100.0,
+      894.7109985351562
+    ],
+    "size": 27.0,
+    "width": 209.30752895772457,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      12
+    ],
+    "text": "TECHNOLOGY / FHE",
+    "origin": [
+      718.3280029296875,
+      482.97601318359375
+    ],
+    "size": 21.0,
+    "width": 208.48615193367004,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      13
+    ],
+    "text": "Modern",
+    "origin": [
+      718.3280029296875,
+      551.2730102539062
+    ],
+    "size": 42.0,
+    "width": 159.25994557142258,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      14
+    ],
+    "text": "Technology",
+    "origin": [
+      718.3280029296875,
+      600.8200073242188
+    ],
+    "size": 42.0,
+    "width": 244.34872215986252,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      15
+    ],
+    "text": "TFHE-rs libraries and GPU",
+    "origin": [
+      718.3280029296875,
+      668.2730102539062
+    ],
+    "size": 30.0,
+    "width": 372.01704293489456,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      16
+    ],
+    "text": "acceleration enable the development",
+    "origin": [
+      718.3280029296875,
+      710.2730102539062
+    ],
+    "size": 30.0,
+    "width": 526.1931815743446,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      17
+    ],
+    "text": "and measurement of private",
+    "origin": [
+      718.3280029296875,
+      752.2730102539062
+    ],
+    "size": 30.0,
+    "width": 399.9289780855179,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      18
+    ],
+    "text": "matching on modern hardware.",
+    "origin": [
+      718.3280029296875,
+      794.2730102539062
+    ],
+    "size": 30.0,
+    "width": 443.5227245092392,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      19
+    ],
+    "text": "Performance can be verified",
+    "origin": [
+      718.3280029296875,
+      858.2730102539062
+    ],
+    "size": 27.0,
+    "width": 373.52237109839916,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      20
+    ],
+    "text": "in a working PoC.",
+    "origin": [
+      718.3280029296875,
+      894.7109985351562
+    ],
+    "size": 27.0,
+    "width": 228.47407718002796,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      21
+    ],
+    "text": "REGULATION / EU",
+    "origin": [
+      1296.6600341796875,
+      482.97601318359375
+    ],
+    "size": 21.0,
+    "width": 183.4517060816288,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      22
+    ],
+    "text": "A new framework",
+    "origin": [
+      1296.6600341796875,
+      551.2730102539062
+    ],
+    "size": 42.0,
+    "width": 362.026279091835,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      23
+    ],
+    "text": "for AML cooperation",
+    "origin": [
+      1296.6600341796875,
+      600.8200073242188
+    ],
+    "size": 42.0,
+    "width": 421.3274139761925,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      24
+    ],
+    "text": "AMLR will apply from 10 July 2027.",
+    "origin": [
+      1296.6600341796875,
+      668.2730102539062
+    ],
+    "size": 30.0,
+    "width": 493.33807200193405,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      25
+    ],
+    "text": "Article 75 provides for information-",
+    "origin": [
+      1296.6600341796875,
+      710.2730102539062
+    ],
+    "size": 30.0,
+    "width": 497.599436044693,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      26
+    ],
+    "text": "sharing partnerships, subject to",
+    "origin": [
+      1296.6600341796875,
+      752.2730102539062
+    ],
+    "size": 30.0,
+    "width": 448.8920411467552,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      27
+    ],
+    "text": "oversight and data-protection rules.",
+    "origin": [
+      1296.6600341796875,
+      794.2730102539062
+    ],
+    "size": 30.0,
+    "width": 511.61931842565536,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      28
+    ],
+    "text": "Privacy is becoming part of",
+    "origin": [
+      1296.6600341796875,
+      858.2730102539062
+    ],
+    "size": 27.0,
+    "width": 359.4087333083153,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      29
+    ],
+    "text": "collaboration infrastructure.",
+    "origin": [
+      1296.6600341796875,
+      894.7109985351562
+    ],
+    "size": 27.0,
+    "width": 373.73330859839916,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "text": "Sources: IQVIA, Biopharma M&A: Outlook for 2026 · Zama, TFHE-rs / GPU · Regulation (EU) 2024/1624, Articles 75 and 90.",
+    "origin": [
+      100.0,
+      1044.976318359375
+    ],
+    "size": 18.0,
+    "width": 1039.9857963323593,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 15,
+    "display_text": "WHY",
+    "bbox": [
+      55.20539855957031,
+      -2.4200000762939453,
+      1091.1099853515625,
+      138.63699340820312
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      -0.5447711321558044,
+      520.7677994541934,
+      136.75876852252955
+    ],
+    "source_glyphs": 8,
+    "gradient_preserved": true
+  },
+  {
+    "page": 15,
+    "display_text": "NOW?",
+    "bbox": [
+      55.20539855957031,
+      135.0590057373047,
+      778.77197265625,
+      275.97698974609375
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      135.0590057373047,
+      622.3412483290106,
+      276.1124951200382
+    ],
+    "source_glyphs": 6,
+    "gradient_preserved": true
+  },
+  {
+    "page": 16,
+    "indices": [
+      0
+    ],
+    "text": "ALTERNATIVE",
+    "origin": [
+      99.0,
+      471.02001953125
+    ],
+    "size": 21.0,
+    "width": 147.93962994217873,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      1
+    ],
+    "text": "WHAT THE CLIENT GETS",
+    "origin": [
+      539.1090087890625,
+      471.02001953125
+    ],
+    "size": 21.0,
+    "width": 256.8995037227869,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      2
+    ],
+    "text": "WHERE SERENITH IS BETTER",
+    "origin": [
+      1182.1600341796875,
+      471.02001953125
+    ],
+    "size": 21.0,
+    "width": 296.93075309693813,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      3
+    ],
+    "text": "Teasers, CDA / NDA",
+    "origin": [
+      99.0,
+      543.7379760742188
+    ],
+    "size": 27.0,
+    "width": 264.6594467908144,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      4
+    ],
+    "text": "and manual partnering",
+    "origin": [
+      99.0,
+      579.363037109375
+    ],
+    "size": 27.0,
+    "width": 298.4669765532017,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      5
+    ],
+    "text": "Direct screening and negotiations",
+    "origin": [
+      539.1090087890625,
+      543.7379760742188
+    ],
+    "size": 27.0,
+    "width": 429.9673270583153,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      6
+    ],
+    "text": "between known entities.",
+    "origin": [
+      539.1090087890625,
+      579.363037109375
+    ],
+    "size": 27.0,
+    "width": 312.2642036676407,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      7
+    ],
+    "text": "An initial match signal before disclosing",
+    "origin": [
+      1182.1600341796875,
+      543.7379760742188
+    ],
+    "size": 27.0,
+    "width": 504.1789728105068,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      8
+    ],
+    "text": "confidential parameters.",
+    "origin": [
+      1182.1600341796875,
+      579.363037109375
+    ],
+    "size": 27.0,
+    "width": 310.1548286676407,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      9
+    ],
+    "text": "Central registry",
+    "origin": [
+      99.0,
+      655.988037109375
+    ],
+    "size": 27.0,
+    "width": 208.1569586545229,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      10
+    ],
+    "text": "or data room",
+    "origin": [
+      99.0,
+      691.613037109375
+    ],
+    "size": 27.0,
+    "width": 167.89666244387627,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      11
+    ],
+    "text": "A shared access point and controls",
+    "origin": [
+      539.1090087890625,
+      655.988037109375
+    ],
+    "size": 27.0,
+    "width": 449.2201665043831,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      12
+    ],
+    "text": "on information sharing.",
+    "origin": [
+      539.1090087890625,
+      691.613037109375
+    ],
+    "size": 27.0,
+    "width": 293.4715894460678,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      13
+    ],
+    "text": "Computation on ciphertext and, in the future,",
+    "origin": [
+      1182.1600341796875,
+      655.988037109375
+    ],
+    "size": 27.0,
+    "width": 574.9005711078644,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      14
+    ],
+    "text": "DKG without a central dealer.",
+    "origin": [
+      1182.1600341796875,
+      691.613037109375
+    ],
+    "size": 27.0,
+    "width": 373.81960263848305,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      15
+    ],
+    "text": "PSI / matching",
+    "origin": [
+      99.0,
+      768.238037109375
+    ],
+    "size": 27.0,
+    "width": 190.51491433382034,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      16
+    ],
+    "text": "exact identifiers",
+    "origin": [
+      99.0,
+      803.863037109375
+    ],
+    "size": 27.0,
+    "width": 215.26171673834324,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      17
+    ],
+    "text": "Finding shared set elements using",
+    "origin": [
+      539.1090087890625,
+      768.238037109375
+    ],
+    "size": 27.0,
+    "width": 436.5639173090458,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      18
+    ],
+    "text": "a defined representation.",
+    "origin": [
+      539.1090087890625,
+      803.863037109375
+    ],
+    "size": 27.0,
+    "width": 321.58380630612373,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      19
+    ],
+    "text": "Semantic and fuzzy matching; PSI as",
+    "origin": [
+      1182.1600341796875,
+      768.238037109375
+    ],
+    "size": 27.0,
+    "width": 470.7933192551136,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      20
+    ],
+    "text": "a fast preliminary stage in v4.0.",
+    "origin": [
+      1182.1600341796875,
+      803.863037109375
+    ],
+    "size": 27.0,
+    "width": 400.80042430758476,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      21
+    ],
+    "text": "PET platforms",
+    "origin": [
+      99.0,
+      880.488037109375
+    ],
+    "size": 27.0,
+    "width": 186.71803732216358,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      23
+    ],
+    "text": "Encrypted search, analytics or",
+    "origin": [
+      539.1090087890625,
+      880.488037109375
+    ],
+    "size": 27.0,
+    "width": 386.6292591691017,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      24
+    ],
+    "text": "private data collaboration.",
+    "origin": [
+      539.1090087890625,
+      916.113037109375
+    ],
+    "size": 27.0,
+    "width": 333.8565339446068,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      25
+    ],
+    "text": "Combining MRL, FHE, threshold KMS and",
+    "origin": [
+      1182.1600341796875,
+      880.488037109375
+    ],
+    "size": 27.0,
+    "width": 525.8480091691017,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      26
+    ],
+    "text": "an industry-specific post-match workflow.",
+    "origin": [
+      1182.1600341796875,
+      916.113037109375
+    ],
+    "size": 27.0,
+    "width": 541.7833803892136,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "text": "enveil.com/faq · dualitytech.com · desilo.ai · offering descriptions: December 2026.",
+    "origin": [
+      99.0,
+      1022.4910888671875
+    ],
+    "size": 18.0,
+    "width": 705.0298313498497,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "text": "<b>We find similar, not just identical, information in data that no one can</b>",
+    "origin": [
+      79.08180236816406,
+      202.27197265625
+    ],
+    "size": 48.0,
+    "width": 1608.8693203926086,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "text": "<b>disclose.</b> FHE enables data comparison without decryption, so even the",
+    "origin": [
+      79.08180236816406,
+      250.27197265625
+    ],
+    "size": 48.0,
+    "width": 1634.1477241516113,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "text": "party performing the computations cannot see the data. Blockchain and smart",
+    "origin": [
+      79.08180236816406,
+      298.27197265625
+    ],
+    "size": 48.0,
+    "width": 1735.0,
+    "horizontal_scale": 0.9793771482522201,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "text": "contracts ensure that no one can alter the computations or the result.",
+    "origin": [
+      79.08180236816406,
+      346.27197265625
+    ],
+    "size": 48.0,
+    "width": 1578.409091949463,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 16,
+    "indices": [
+      39
+    ],
+    "text": "COMPARISON WITH EXISTING SOLUTIONS",
+    "origin": [
+      38.7001953125,
+      1070.1043701171875
+    ],
+    "size": 29.562700271606445,
+    "width": 619.0740270472144,
+    "horizontal_scale": 1,
+    "rotation": 90
+  },
+  {
+    "page": 16,
+    "display_text": "ADVANTAGE",
+    "bbox": [
+      55.20539855957031,
+      -2.75,
+      1123.2900390625,
+      138.3040008544922
+    ],
+    "translated_bbox": [
+      55.20539855957031,
+      -2.75,
+      1123.2900390625,
+      138.3040008544922
+    ],
+    "source_glyphs": 8,
+    "gradient_preserved": true
+  },
+  {
+    "page": 17,
+    "indices": [
+      0
+    ],
+    "text": "BANKS",
+    "origin": [
+      535.0130004882812,
+      707.6530151367188
+    ],
+    "size": 180.6060028076172,
+    "width": 630.004543996215,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      1
+    ],
+    "text": "BANKS",
+    "origin": [
+      1105.7099609375,
+      707.6530151367188
+    ],
+    "size": 180.6060028076172,
+    "width": 630.004543996215,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      2
+    ],
+    "text": "BANKS",
+    "origin": [
+      977.3569946289062,
+      555.0009765625
+    ],
+    "size": 180.6060028076172,
+    "width": 630.004543996215,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      3
+    ],
+    "text": "BANKS",
+    "origin": [
+      239.21400451660156,
+      856.8170166015625
+    ],
+    "size": 180.6060028076172,
+    "width": 630.004543996215,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      4
+    ],
+    "text": "BANKS",
+    "origin": [
+      821.323974609375,
+      856.8170166015625
+    ],
+    "size": 180.6060028076172,
+    "width": 630.004543996215,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      5
+    ],
+    "text": "INSURANCE",
+    "origin": [
+      417.2550048828125,
+      850.2550048828125
+    ],
+    "size": 101.49099731445312,
+    "width": 599.1789244528709,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      6
+    ],
+    "text": "INSURANCE",
+    "origin": [
+      1281.0799560546875,
+      850.2550048828125
+    ],
+    "size": 101.49099731445312,
+    "width": 599.1789244528709,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      12
+    ],
+    "text": "$0.6",
+    "origin": [
+      121.19000244140625,
+      841.4429931640625
+    ],
+    "size": 30.0,
+    "width": 69.02343839406967,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      13
+    ],
+    "text": "$2.0",
+    "origin": [
+      319.00799560546875,
+      827.16796875
+    ],
+    "size": 30.0,
+    "width": 68.11789780855179,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      14
+    ],
+    "text": "$3.2",
+    "origin": [
+      517.573974609375,
+      814.9110107421875
+    ],
+    "size": 30.0,
+    "width": 67.25497037172318,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      15
+    ],
+    "text": "$6.3",
+    "origin": [
+      715.7940063476562,
+      783.2960205078125
+    ],
+    "size": 30.0,
+    "width": 68.16051095724106,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      16
+    ],
+    "text": "$13.0",
+    "origin": [
+      907.1099853515625,
+      714.946044921875
+    ],
+    "size": 30.0,
+    "width": 83.68252873420715,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      17
+    ],
+    "text": "$26.5",
+    "origin": [
+      1101.6400146484375,
+      553.9299926757812
+    ],
+    "size": 30.0,
+    "width": 86.61221534013748,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      18
+    ],
+    "text": "$44.5",
+    "origin": [
+      1297.8299560546875,
+      387.08697509765625
+    ],
+    "size": 30.0,
+    "width": 88.58309715986252,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      20
+    ],
+    "text": "Pilot",
+    "origin": [
+      141.3735792040825,
+      1002.3742065429688
+    ],
+    "size": 18.0,
+    "width": 37.25284159183502,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      23
+    ],
+    "text": "Full cohort",
+    "origin": [
+      312.9872152507305,
+      1002.3742065429688
+    ],
+    "size": 18.0,
+    "width": 90.02556949853897,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      24
+    ],
+    "text": "engine v4.0",
+    "origin": [
+      310.71875025331974,
+      1020.3742065429688
+    ],
+    "size": 17.0,
+    "width": 94.56249949336052,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      26
+    ],
+    "text": "SIU launch",
+    "origin": [
+      510.62926238775253,
+      1002.3742065429688
+    ],
+    "size": 18.0,
+    "width": 90.74147522449493,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      27
+    ],
+    "text": "CEE pilot",
+    "origin": [
+      519.8870732188225,
+      1020.3742065429688
+    ],
+    "size": 17.0,
+    "width": 72.22585356235504,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      29
+    ],
+    "text": "CE scale",
+    "origin": [
+      717.3607955276966,
+      1002.3742065429688
+    ],
+    "size": 18.0,
+    "width": 73.27840894460678,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      30
+    ],
+    "text": "profitability",
+    "origin": [
+      708.4634228348732,
+      1020.3742065429688
+    ],
+    "size": 17.0,
+    "width": 91.0731543302536,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      32
+    ],
+    "text": "EU expansion",
+    "origin": [
+      894.011363953352,
+      1002.3742065429688
+    ],
+    "size": 18.0,
+    "width": 115.97727209329605,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      33
+    ],
+    "text": "50 insurers",
+    "origin": [
+      907.036931887269,
+      1020.3742065429688
+    ],
+    "size": 17.0,
+    "width": 89.92613622546196,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      35
+    ],
+    "text": "Network effect",
+    "origin": [
+      1085.9772718250751,
+      1002.3742065429688
+    ],
+    "size": 18.0,
+    "width": 128.0454563498497,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      36
+    ],
+    "text": "reinsurers",
+    "origin": [
+      1109.7940341830254,
+      1020.3742065429688
+    ],
+    "size": 17.0,
+    "width": 80.41193163394928,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      38
+    ],
+    "text": "EU standard",
+    "origin": [
+      1295.4957394897938,
+      1002.3742065429688
+    ],
+    "size": 18.0,
+    "width": 105.00852102041245,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      39
+    ],
+    "text": "M&A exit",
+    "origin": [
+      1312.2251413315535,
+      1020.3742065429688
+    ],
+    "size": 17.0,
+    "width": 71.54971733689308,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      41
+    ],
+    "text": "Valuation at 5–10 × ARR",
+    "origin": [
+      1477.1500244140625,
+      538.72900390625
+    ],
+    "size": 32.72330093383789,
+    "width": 368.74140384290877,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      42
+    ],
+    "text": "Base case 8 × ARR",
+    "origin": [
+      1477.1500244140625,
+      696.7109985351562
+    ],
+    "size": 32.72330093383789,
+    "width": 291.30245270270325,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      43
+    ],
+    "text": "42.7% EBITDA margin",
+    "origin": [
+      1477.1500244140625,
+      850.4039916992188
+    ],
+    "size": 32.72330093383789,
+    "width": 335.5997612655084,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      51
+    ],
+    "text": "Insurance",
+    "origin": [
+      384.24700927734375,
+      390.14801025390625
+    ],
+    "size": 32.72330093383789,
+    "width": 151.01989096034868,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      52
+    ],
+    "text": "Banks — AML",
+    "origin": [
+      692.1209716796875,
+      390.7239990234375
+    ],
+    "size": 32.72330093383789,
+    "width": 214.56073275895005,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      53
+    ],
+    "text": "$222–445m",
+    "origin": [
+      1477.9100341796875,
+      496.4429931640625
+    ],
+    "size": 53.12419891357422,
+    "width": 316.46250989292867,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      54
+    ],
+    "text": "$356m",
+    "origin": [
+      1477.9100341796875,
+      657.4110107421875
+    ],
+    "size": 53.12419891357422,
+    "width": 187.57596171038585,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "indices": [
+      55
+    ],
+    "text": "$19m",
+    "origin": [
+      1477.9100341796875,
+      812.6229858398438
+    ],
+    "size": 53.12419891357422,
+    "width": 144.29936062374168,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 17,
+    "display_text": "Path to $222–445m",
+    "bbox": [
+      83.53720092773438,
+      144.66000366210938,
+      1810.5799560546875,
+      298.3559875488281
+    ],
+    "translated_bbox": [
+      83.53720092773438,
+      144.66000366210938,
+      1504.9779074444493,
+      280.2435319702081
+    ],
+    "source_glyphs": 18,
+    "gradient_preserved": true
+  },
+  {
+    "page": 18,
+    "indices": [
+      0
+    ],
+    "text": "Finalist in the Mathematical and Informatics Olympiads. Built",
+    "origin": [
+      68.3812026977539,
+      256.5889892578125
+    ],
+    "size": 32.0,
+    "width": 909.8863582611084,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "indices": [
+      1
+    ],
+    "text": "MIKO — a community of over 3,000 members — and ran",
+    "origin": [
+      68.3812026977539,
+      288.5889892578125
+    ],
+    "size": 32.0,
+    "width": 855.2954549789429,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "indices": [
+      2
+    ],
+    "text": "events for hundreds. At Serenith, he leads product vision,",
+    "origin": [
+      68.3812026977539,
+      320.5889892578125
+    ],
+    "size": 32.0,
+    "width": 870.8181791305542,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "indices": [
+      3
+    ],
+    "text": "protocol architecture and business development.",
+    "origin": [
+      68.3812026977539,
+      352.5889892578125
+    ],
+    "size": 32.0,
+    "width": 742.0000009536743,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "indices": [
+      8
+    ],
+    "text": "Two-time Mathematical Olympiad finalist, studying Theoretical",
+    "origin": [
+      530.3189697265625,
+      794.5029907226562
+    ],
+    "size": 32.0,
+    "width": 947.2727251052856,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "indices": [
+      9
+    ],
+    "text": "Computer Science at Jagiellonian University. Combines mathematics",
+    "origin": [
+      530.3189697265625,
+      826.5029907226562
+    ],
+    "size": 32.0,
+    "width": 1039.8409070968628,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "indices": [
+      10
+    ],
+    "text": "with systems engineering. At Serenith, he develops the verification",
+    "origin": [
+      530.3189697265625,
+      858.5029907226562
+    ],
+    "size": 32.0,
+    "width": 1010.5681791305542,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "indices": [
+      11
+    ],
+    "text": "layer, contracts and protocol integration with on-chain settlement.",
+    "origin": [
+      530.3189697265625,
+      890.5029907226562
+    ],
+    "size": 32.0,
+    "width": 1003.2954530715942,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 18,
+    "display_text": "TEAM",
+    "bbox": [
+      1643.9000244140625,
+      -0.25,
+      1920.0,
+      1079.7479248046875
+    ],
+    "translated_bbox": [
+      1643.9000244140625,
+      -0.25,
+      1920.0,
+      1079.7479248046875
+    ],
+    "source_glyphs": 4,
+    "gradient_preserved": true
+  },
+  {
+    "page": 19,
+    "indices": [
+      0
+    ],
+    "text": "Theoretical Computer Science student at Jagiellonian University;",
+    "origin": [
+      350.7380065917969,
+      262.6669921875
+    ],
+    "size": 32.0,
+    "width": 979.7954530715942,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      1
+    ],
+    "text": "former Software Engineering Intern at Dropbox. Informatics Olympiad",
+    "origin": [
+      350.7380065917969,
+      294.6669921875
+    ],
+    "size": 32.0,
+    "width": 1048.2045469284058,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      2
+    ],
+    "text": "laureate, Mathematical Olympiad finalist and two-time bronze",
+    "origin": [
+      350.7380065917969,
+      326.6669921875
+    ],
+    "size": 32.0,
+    "width": 931.7045440673828,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      3
+    ],
+    "text": "medalist in the Polish team programming championships.",
+    "origin": [
+      350.7380065917969,
+      358.6669921875
+    ],
+    "size": 32.0,
+    "width": 860.9999942779541,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      4
+    ],
+    "text": "At Serenith, he is responsible for FHE and cryptography.",
+    "origin": [
+      350.7380065917969,
+      390.6669921875
+    ],
+    "size": 32.0,
+    "width": 850.6818170547485,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      5
+    ],
+    "text": "Econverse finalist, hackathon winner, studying",
+    "origin": [
+      815.219970703125,
+      802.0650024414062
+    ],
+    "size": 32.0,
+    "width": 702.6136302947998,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      6
+    ],
+    "text": "Computer Science and Econometrics at AGH University.",
+    "origin": [
+      815.219970703125,
+      834.0650024414062
+    ],
+    "size": 32.0,
+    "width": 820.0,
+    "horizontal_scale": 0.9684606076283847,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      7
+    ],
+    "text": "Combines experience in AI, quantitative models",
+    "origin": [
+      815.219970703125,
+      866.0650024414062
+    ],
+    "size": 32.0,
+    "width": 718.6818189620972,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      8
+    ],
+    "text": "and ZK proofs. At Serenith, he develops the",
+    "origin": [
+      815.219970703125,
+      898.0650024414062
+    ],
+    "size": 32.0,
+    "width": 660.4545440673828,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      9
+    ],
+    "text": "Threshold KMS network, client-side encryption",
+    "origin": [
+      815.219970703125,
+      930.0650024414062
+    ],
+    "size": 32.0,
+    "width": 711.386360168457,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "indices": [
+      10
+    ],
+    "text": "and the execution layer.",
+    "origin": [
+      815.219970703125,
+      962.0650024414062
+    ],
+    "size": 32.0,
+    "width": 363.70454692840576,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 19,
+    "display_text": "TEAM",
+    "bbox": [
+      0.0,
+      -0.4300000071525574,
+      276.1000061035156,
+      1079.5703125
+    ],
+    "translated_bbox": [
+      0.0,
+      -0.4300000071525574,
+      276.1000061035156,
+      1079.5703125
+    ],
+    "source_glyphs": 4,
+    "gradient_preserved": true
+  },
+  {
+    "page": 20,
+    "indices": [
+      2
+    ],
+    "text": "PRE-SEED ROUND",
+    "origin": [
+      99.0,
+      100.93798828125
+    ],
+    "size": 21.0,
+    "width": 185.9424724727869,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      3
+    ],
+    "text": "Capital for the pilot and conversion",
+    "origin": [
+      99.0,
+      197.2349853515625
+    ],
+    "size": 77.0,
+    "width": 1321.0039019733667,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      4
+    ],
+    "text": "RAISING",
+    "origin": [
+      99.0,
+      312.49798583984375
+    ],
+    "size": 24.0,
+    "width": 98.77841091156006,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      5
+    ],
+    "text": "Planned operating burn:",
+    "origin": [
+      99.0,
+      520.9420166015625
+    ],
+    "size": 27.0,
+    "width": 305.82102155685425,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      6
+    ],
+    "text": "months of runway",
+    "origin": [
+      1043.31005859375,
+      520.9420166015625
+    ],
+    "size": 27.0,
+    "width": 230.0561088323593,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      7
+    ],
+    "text": "$24–30k / month",
+    "origin": [
+      465.593994140625,
+      520.9420166015625
+    ],
+    "size": 27.0,
+    "width": 226.95916163921356,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      8
+    ],
+    "text": "M1–M6 / MILESTONE",
+    "origin": [
+      99.0,
+      646.93798828125
+    ],
+    "size": 21.0,
+    "width": 213.37819772958755,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      9
+    ],
+    "text": "Pilot launch",
+    "origin": [
+      99.0,
+      707.2349853515625
+    ],
+    "size": 38.0,
+    "width": 217.8657652437687,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      10
+    ],
+    "text": "Refine the product, agree on the pilot’s scope and terms,",
+    "origin": [
+      99.0,
+      763.594970703125
+    ],
+    "size": 29.0,
+    "width": 778.551137149334,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      11
+    ],
+    "text": "and validate match quality and value for the client.",
+    "origin": [
+      99.0,
+      804.18798828125
+    ],
+    "size": 29.0,
+    "width": 691.3245720565319,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      12
+    ],
+    "text": "NEXT 6–9 MONTHS / BUFFER",
+    "origin": [
+      1020.0,
+      646.93798828125
+    ],
+    "size": 21.0,
+    "width": 298.16122528910637,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      13
+    ],
+    "text": "Conversion and Seed round",
+    "origin": [
+      1020.0,
+      707.2349853515625
+    ],
+    "size": 38.0,
+    "width": 515.6179034411907,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      14
+    ],
+    "text": "Time for Big Pharma’s procurement cycle, conversion to a",
+    "origin": [
+      1020.0,
+      763.594970703125
+    ],
+    "size": 29.0,
+    "width": 790.9296892285347,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      15
+    ],
+    "text": "paid contract and preparation for the next funding round.",
+    "origin": [
+      1020.0,
+      804.18798828125
+    ],
+    "size": 29.0,
+    "width": 783.4943177103996,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "text": "<b>$360k</b> for 12–15 months of operations + <b>$40k</b> reserve",
+    "origin": [
+      125.0,
+      952.7420043945312
+    ],
+    "size": 30.0,
+    "width": 774.4282713532448,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      20
+    ],
+    "text": "Plan funded by the round; pilot revenue provides an additional buffer.",
+    "origin": [
+      125.0,
+      995.2424926757812
+    ],
+    "size": 21.0,
+    "width": 689.8231547176838,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      21
+    ],
+    "text": "Time horizon and burn are budget assumptions.",
+    "origin": [
+      1066.8599853515625,
+      948.3060302734375
+    ],
+    "size": 17.68440055847168,
+    "width": 399.9086026757435,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      22
+    ],
+    "text": "The first 6 months are the pilot milestone;",
+    "origin": [
+      1066.8599853515625,
+      965.989990234375
+    ],
+    "size": 17.68440055847168,
+    "width": 349.24179090309684,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "indices": [
+      23
+    ],
+    "text": "the full runway is 12–15 months.",
+    "origin": [
+      1066.8599853515625,
+      983.6746215820312
+    ],
+    "size": 17.68440055847168,
+    "width": 265.93168514717166,
+    "horizontal_scale": 1,
+    "rotation": 0
+  },
+  {
+    "page": 20,
+    "display_text": "$400k",
+    "bbox": [
+      100.31300354003906,
+      325.50799560546875,
+      856.583984375,
+      490.90399169921875
+    ],
+    "translated_bbox": [
+      100.31300354003906,
+      325.50799560546875,
+      625.7607624131831,
+      472.6808246452757
+    ],
+    "source_glyphs": 8,
+    "gradient_preserved": true
+  },
+  {
+    "page": 21,
+    "indices": [
+      2
+    ],
+    "text": "serenith.org · Kraków, Poland",
+    "origin": [
+      772.763901060279,
+      725.2080078125
+    ],
+    "size": 27.000043869018555,
+    "width": 374.4721978794421,
+    "horizontal_scale": 1,
+    "rotation": 0
+  }
+]

@@ -1,0 +1,552 @@
+PAGE 1
+0 (235.7, 665.9) 38.1 Inter-Regular Zdecentralizowana infrastruktura do prywatnego porównywania semantycznego
+1 (2.5, 29.9) 48.3 Corbel-Bold 00
+PAGE 2
+0 (84.2, 575.5) 48.0 Inter-Regular wydaje
+1 (258.8, 575.5) 48.0 Inter-Bold branżafarmaceutyczna
+2 (828.4, 575.5) 48.0 Inter-Regular rocznienaR&D,z
+3 (84.2, 623.5) 48.0 Inter-Regular czego ponad 90% projektów trafia do szuflady - choć
+4 (84.2, 671.5) 48.0 Inter-Regular 30�40% z nich jest bezpieczne i potencjalnie czeka na
+5 (84.2, 719.5) 48.0 Inter-Regular nowe zastosowanie we współpracy z partnerem z
+6 (84.2, 767.5) 48.0 Inter-Regular branży.
+7 (669.1, 827.5) 48.0 Inter-Regular Evaluate Pharma, Deloitte, BIO
+8 (2.5, 29.6) 48.3 Corbel-Bold 01
+PAGE 3
+0 (84.2, 643.1) 48.0 Inter-Regular strat rocznie przez
+1 (521.8, 643.1) 48.0 Inter-Bold wyłudzeniaubezpieczeniowe
+2 (1227.6, 643.1) 48.0 Inter-Regular wUSA
+3 (84.2, 691.1) 48.0 Inter-Regular �wyłudzenia stanowią do 10% wszystkich wypłacanych
+4 (84.2, 739.1) 48.0 Inter-Regular odszkodowań.
+5 (881.2, 799.1) 48.0 Inter-Regular CAIF, Insurance Europe
+6 (2.5, 28.7) 48.3 Corbel-Bold 02
+PAGE 4
+0 (84.2, 674.1) 48.0 Inter-Regular czyli 2�5% światowego PKB opisuje pełną skalę
+1 (84.2, 722.1) 48.0 Inter-Regular globalnego
+2 (349.2, 722.1) 48.0 Inter-Bold praniapieniędzy
+3 (737.9, 722.1) 48.0 Inter-Regular . Natomiast $442 mld to
+4 (84.2, 770.1) 48.0 Inter-Regular roczne straty z oszustw, w których skradzione środki
+5 (84.2, 818.1) 48.0 Inter-Regular przechodzą przez sieci mułów i słupów.
+6 (1024.4, 878.1) 48.0 Inter-Regular UNODC, GASA
+7 (2.5, 27.7) 48.3 Corbel-Bold 03
+PAGE 5
+0 (515.6, 137.3) 43.7 Inter-Bold Big Pharma
+1 (1008.0, 137.3) 43.7 Inter-Bold Ubezpieczenia
+2 (1630.9, 137.3) 43.7 Inter-Bold Banki
+3 (496.1, 170.3) 24.3 Inter-Regular pierwsze wdrożenie
+4 (120.3, 136.2) 38.0 Inter-Bold Branża
+5 (120.8, 358.0) 38.0 Inter-Bold Rozmiar
+6 (120.8, 395.4) 38.0 Inter-Bold rynku
+7 (121.5, 640.0) 38.0 Inter-Bold Nisza pod
+8 (121.5, 677.4) 38.0 Inter-Bold Serenith
+9 (121.4, 901.0) 38.0 Inter-Bold Wspólny
+10 (121.4, 938.4) 38.0 Inter-Bold mianownik
+11 (121.4, 975.8) 38.0 Inter-Bold problemu
+12 (1090.9, 170.3) 24.3 Inter-Regular pomost
+13 (1567.1, 170.3) 24.3 Inter-Regular docelowy rynek
+14 (419.9, 361.1) 40.0 Inter-Bold �300 mld USD / rok
+15 (446.3, 401.1) 40.0 Inter-Regular nakładów na R&D
+16 (408.5, 620.0) 40.0 Inter-Bold 2,2�2,6 mld USD
+17 (738.6, 620.0) 40.0 Inter-Regular za1
+18 (420.8, 660.0) 40.0 Inter-Regular lek, z których
+19 (684.9, 660.0) 40.0 Inter-Bold >90%
+20 (452.7, 700.0) 40.0 Inter-Regular projektów upada
+21 (412.4, 839.0) 40.0 Inter-Regular Tajemnica IP i ryzyko
+22 (457.7, 879.0) 40.0 Inter-Regular utraty IP blokują
+23 (450.6, 919.0) 40.0 Inter-Regular korporacje przed
+24 (510.1, 959.0) 40.0 Inter-Regular szukaniem
+25 (479.0, 999.0) 40.0 Inter-Regular potencjalnych
+26 (509.4, 1039.0) 40.0 Inter-Regular partnerów.
+27 (939.4, 361.1) 40.0 Inter-Bold 308,6 mld USD / rok
+28 (975.7, 401.1) 40.0 Inter-Regular wyłudzeń w USA
+29 (944.6, 620.0) 40.0 Inter-Bold 122 mld USD
+30 (1201.6, 620.0) 40.0 Inter-Regular wP&C
+31 (943.7, 660.0) 40.0 Inter-Regular �USA�
+32 (1064.1, 660.0) 40.0 Inter-Bold 13 mld EUR
+33 (1292.6, 660.0) 40.0 Inter-Regular w
+34 (1063.2, 700.0) 40.0 Inter-Regular Europie
+35 (1018.7, 839.0) 40.0 Inter-Regular RODO i brak
+36 (950.2, 879.0) 40.0 Inter-Regular międzynarodowych
+37 (1046.6, 919.0) 40.0 Inter-Regular rejestrów
+38 (906.7, 959.0) 40.0 Inter-Regular uniemożliwiają wykrycie
+39 (1019.8, 999.0) 40.0 Inter-Regular wielokrotnie
+40 (921.3, 1039.0) 40.0 Inter-Regular refundowanych szkód.
+41 (1449.9, 361.1) 40.0 Inter-Bold 800 mld – 2 bln USD /
+42 (1449.3, 401.1) 40.0 Inter-Bold rok
+43 (1521.7, 401.1) 40.0 Inter-Regular pranychpieniędzy
+44 (1441.0, 600.0) 40.0 Inter-Bold 206,1 mld USD / rok
+45 (1829.3, 600.0) 40.0 Inter-Regular na
+46 (1458.8, 640.0) 40.0 Inter-Regular compliance
+47 (1674.7, 640.0) 40.0 Inter-Bold ; 442 mld
+48 (1443.4, 680.0) 40.0 Inter-Bold USD
+49 (1537.1, 680.0) 40.0 Inter-Regular oszustw
+50 (1694.7, 680.0) 40.0 Inter-Bold ;
+51 (1716.0, 680.0) 40.0 Inter-Regular ijedynie
+52 (1527.3, 720.0) 40.0 Inter-Bold 1,1%
+53 (1617.1, 720.0) 40.0 Inter-Regular konfiskat
+54 (1461.9, 859.0) 40.0 Inter-Regular Tajemnica bankowa i
+55 (1432.0, 899.0) 40.0 Inter-Regular upadek centralnych baz
+56 (1472.0, 939.0) 40.0 Inter-Regular blokują wykrywanie
+57 (1474.4, 979.0) 40.0 Inter-Regular sieci mułów między
+58 (1572.9, 1019.0) 40.0 Inter-Regular bankami.
+59 (79.1, 1167.0) 79.9 Inter-Bold PROBLEM
+60 (79.1, 733.7) 79.9 Inter-Bold PROBLEM
+61 (79.1, 300.3) 79.9 Inter-Bold PROBLEM
+62 (105.6, 27.5) 48.3 Corbel-Bold 04
+PAGE 6
+0 (84.2, 616.2) 61.6 Inter-Regular W pełni zdecentralizowana infrastruktura
+1 (84.2, 677.8) 61.6 Inter-Regular pozwalająca na całkowicie prywatne
+2 (84.2, 739.4) 61.6 Inter-Regular porównywanie semantyczne.
+3 (84.2, 868.6) 51.3 Inter-Bold •BRAK POŚREDNIKA
+4 (84.2, 928.4) 51.3 Inter-Bold •MATEMATYCZNIE UDOWODNIONA PRYWATNOŚĆ
+5 (84.2, 988.2) 51.3 Inter-Bold •PORÓWNANIE ZNACZENIA A NIE TREŚCI
+6 (2.5, 30.5) 48.3 Corbel-Bold 05
+PAGE 7
+0 (89.9, 240.9) 71.6 Inter-Bold Big Pharma - Znajdź partnera przed ujawnieniem IP
+1 (92.0, 314.7) 27.0 Inter-Regular Prywatne dopasowanie odłożonego aktywa R&D do potrzeb potencjalnego partnera.
+2 (99.0, 492.4) 64.0 Inter-Bold Aktywo R&D
+3 (99.0, 565.8) 35.0 Inter-Bold Startup Biotech
+4 (99.0, 623.8) 29.0 Inter-Regular Wprowadza lokalnie opis projektu,
+5 (99.0, 663.8) 29.0 Inter-Regular mechanizmu działania i wyników
+6 (99.0, 703.8) 29.0 Inter-Regular badań. Poufny dokument pozostaje w
+7 (99.0, 743.8) 29.0 Inter-Regular jego środowisku.
+8 (99.0, 407.4) 20.0 Inter-Bold 01 / DANE WEJŚCIOWE
+9 (718.3, 492.4) 64.0 Inter-Bold Potrzeba
+10 (718.3, 565.8) 35.0 Inter-Bold Zespół BD&L w Big Pharma
+11 (718.3, 623.8) 29.0 Inter-Regular Definiuje poszukiwane aktywa lub
+12 (718.3, 663.8) 29.0 Inter-Regular zastosowanie. Sieć sprawdza
+13 (718.3, 703.8) 29.0 Inter-Regular podobieństwo zaszyfrowanych
+14 (718.3, 743.8) 29.0 Inter-Regular reprezentacji według ustalonego
+15 (718.3, 783.8) 29.0 Inter-Regular progu.
+16 (718.3, 407.4) 20.0 Inter-Bold 02 / POSZUKIWANIE
+17 (1297.7, 407.4) 20.0 Inter-Bold 03 / WYNIK I DZIAŁANIE
+18 (1297.7, 492.4) 64.0 Inter-Bold bit 0 / 1
+19 (1297.7, 565.8) 35.0 Inter-Bold Sygnał do dalszej rozmowy
+20 (1297.7, 623.8) 29.0 Inter-Regular Po dopasowaniu i obustronnej zgodzie
+21 (1297.7, 663.8) 29.0 Inter-Regular partnerzy przechodzą do CDA / NDA
+22 (1297.7, 703.8) 29.0 Inter-Regular oraz dalszej oceny. Wynik nie
+23 (1297.7, 743.8) 29.0 Inter-Regular zastępuje walidacji naukowej.
+24 (127.0, 919.6) 23.0 Inter-Bold Użytkownik:
+25 (267.5, 919.6) 23.0 Inter-Regular BD&L / external innovation.
+26 (127.0, 950.6) 23.0 Inter-Bold Nabywca:
+27 (239.9, 950.6) 23.0 Inter-Regular firma farmaceutyczna; budżet partnering / R&D.
+28 (995.5, 919.6) 23.0 Inter-Bold Wartość:
+29 (1097.6, 919.6) 23.0 Inter-Regular selekcja partnerów przed ujawnieniem wrażliwych parametrów.
+30 (995.5, 950.6) 23.0 Inter-Bold Pomiar w pilotażu:
+31 (1202.8, 950.6) 23.0 Inter-Regular trafne dopasowania, czas selekcji i gotowość do
+32 (995.5, 981.7) 23.0 Inter-Regular zapłaty.
+33 (2.5, 37.6) 48.3 Corbel-Bold 06
+PAGE 8
+0 (94.6, 249.4) 65.7 Inter-Bold Branża
+1 (94.6, 1041.5) 64.6 Inter-Bold Zastosowanie Serenith
+2 (138.4, 29.4) 48.3 Corbel-Bold 07
+3 (176.0, 370.1) 40.0 Inter-Bold Partnering R&D
+4 (176.0, 436.1) 32.0 Inter-Regular Dopasowanie odłożonych
+5 (176.0, 478.3) 32.0 Inter-Regular aktywów i wyników badań do
+6 (176.0, 520.4) 32.0 Inter-Regular potrzeb potencjalnego partnera.
+7 (176.0, 628.8) 21.0 Inter-Bold KORZYŚĆ
+8 (176.0, 678.8) 32.0 Inter-Regular Wstępna selekcja przed
+9 (176.0, 721.0) 32.0 Inter-Regular ujawnieniem poufnych
+10 (176.0, 763.2) 32.0 Inter-Regular parametrów i zawarciem CDA /
+11 (176.0, 805.4) 32.0 Inter-Regular NDA.
+12 (176.0, 872.3) 21.0 Inter-Bold NABYWCA / UŻYTKOWNIK
+13 (176.0, 922.2) 32.0 Inter-Regular Big Pharma i biotechy; zespoły
+14 (176.0, 964.4) 32.0 Inter-Regular BD&L / external innovation.
+15 (772.0, 370.1) 40.0 Inter-Bold Wyłudzenia wielokrotne
+16 (772.0, 436.1) 32.0 Inter-Regular Wyszukiwanie podobnych
+17 (772.0, 478.3) 32.0 Inter-Regular podejrzanych roszczeń między
+18 (772.0, 520.4) 32.0 Inter-Regular ubezpieczycielami — punkt
+19 (772.0, 562.6) 32.0 Inter-Regular startowy dla SIU.
+20 (772.0, 628.8) 21.0 Inter-Bold KORZYŚĆ
+21 (772.0, 678.8) 32.0 Inter-Regular Sygnał powiązania szkód bez
+22 (772.0, 721.0) 32.0 Inter-Regular wspólnego rejestru jawnych
+23 (772.0, 763.2) 32.0 Inter-Regular opisów i dokumentów.
+24 (772.0, 872.3) 21.0 Inter-Bold NABYWCA / UŻYTKOWNIK
+25 (772.0, 922.2) 32.0 Inter-Regular Ubezpieczyciele; działy SIU i
+26 (772.0, 964.4) 32.0 Inter-Regular przeciwdziałania nadużyciom.
+27 (1369.0, 370.1) 40.0 Inter-Bold AML i sieci mułów
+28 (1369.0, 436.1) 32.0 Inter-Regular Docelowo: dopasowanie
+29 (1369.0, 478.3) 32.0 Inter-Regular tożsamości i powiązań mimo
+30 (1369.0, 520.4) 32.0 Inter-Regular literówek lub transliteracji.
+31 (1369.0, 628.8) 21.0 Inter-Bold KORZYŚĆ
+32 (1369.0, 678.8) 32.0 Inter-Regular Międzybankowy sygnał do
+33 (1369.0, 721.0) 32.0 Inter-Regular analizy przy zachowaniu danych
+34 (1369.0, 763.2) 32.0 Inter-Regular źródłowych w instytucjach.
+35 (1369.0, 872.3) 21.0 Inter-Bold NABYWCA / UŻYTKOWNIK
+36 (1369.0, 922.2) 32.0 Inter-Regular Banki i zrzeszenia; działy AML,
+37 (1369.0, 964.4) 32.0 Inter-Regular fraud i compliance.
+38 (336.7, 198.9) 43.7 Inter-Bold Big Pharma
+39 (317.2, 231.9) 24.3 Inter-Regular pierwsze wdrożenie
+40 (900.6, 200.7) 43.7 Inter-Bold Ubezpieczenia
+41 (983.5, 233.7) 24.3 Inter-Regular pomost
+42 (1595.0, 200.7) 43.7 Inter-Bold Banki
+43 (1531.1, 233.7) 24.3 Inter-Regular docelowy rynek
+44 (175.4, 305.5) 19.8 Inter-Bold R1�R2 / 2027�2028
+45 (771.5, 305.5) 19.8 Inter-Bold R3 / OD 2029
+46 (1368.7, 305.5) 19.8 Inter-Bold R4�R7 / 2030�2033
+PAGE 9
+0 (97.9, 611.8) 52.4 Inter-Bold Działający PoC
+1 (99.0, 694.2) 29.0 Inter-Regular Zaimplementowany rdzeń
+2 (99.0, 737.1) 29.0 Inter-Regular MRL, TFHE-rs / CUDA, Threshold KMS
+3 (99.0, 777.1) 29.0 Inter-Regular i moduły dowodów ZK. Działający
+4 (99.0, 817.1) 29.0 Inter-Regular prototyp poddawany testom
+5 (99.0, 857.1) 29.0 Inter-Regular komponentów i integracji.
+6 (716.9, 611.8) 52.4 Inter-Bold Testy i zagrożenia
+7 (718.3, 693.2) 29.0 Inter-Regular Prototyp audytowany wewnętrznie.
+8 (718.3, 733.2) 29.0 Inter-Regular Ustalenia red teamu zasilają plan
+9 (718.3, 773.2) 29.0 Inter-Regular poprawek i ponownej walidacji
+10 (718.3, 813.3) 29.0 Inter-Regular przed pilotażem.
+11 (1296.6, 610.9) 52.4 Inter-Bold Feedback
+12 (1297.7, 693.5) 29.0 Inter-Regular Whitepaper zweryfikowany przez
+13 (1297.7, 733.6) 29.0 Inter-Regular dwóch doktorów z Uniwersytetu
+14 (1297.7, 773.6) 29.0 Inter-Regular Jagiellońskiego i jednego z AGH.
+15 (1297.7, 828.6) 23.0 Inter-Regular Recenzja naukowa dokumentu; bez deklaracji
+16 (1297.7, 859.6) 23.0 Inter-Regular formalnego patronatu uczelni.
+17 (2.5, 34.7) 48.3 Corbel-Bold 08
+PAGE 10
+0 (78.0, 595.2) 41.1 Inter-Regular Klient A
+1 (122.0, 643.0) 12.1 Consolas PRYWATNY
+2 (122.0, 655.1) 12.1 Consolas KOMPUTER
+3 (1075.9, 636.3) 12.1 Consolas PRYWATNY
+4 (1075.9, 648.4) 12.1 Consolas KOMPUTER
+5 (1032.8, 595.2) 41.1 Inter-Regular Klient B
+6 (555.6, 499.0) 11.3 Inter-Regular OBLICZENIA PORÓWNANIA
+7 (572.7, 510.3) 11.3 Inter-Regular WYKONYWANE SĄ W
+8 (548.1, 521.6) 11.3 Inter-Regular PRZESTRZENI SZYFROWANEJ
+9 (1386.5, 274.8) 40.0 Inter-Regular Klient szyfruje dane
+10 (1386.5, 322.8) 40.0 Inter-Regular lokalnie
+11 (1386.5, 413.7) 40.0 Inter-Regular Klient wysyła szyfrogram
+12 (1386.5, 461.7) 40.0 Inter-Regular do infrastruktury
+13 (1386.5, 551.1) 40.0 Inter-Regular Infrastruktura porównuje
+14 (1386.5, 599.1) 40.0 Inter-Regular nowe dane z obecnymi
+15 (1386.5, 691.6) 40.0 Inter-Regular Infrastruktura
+16 (1386.5, 739.6) 40.0 Inter-Regular odszyfrowuje jedynie bit
+17 (1386.5, 787.6) 40.0 Inter-Regular (0 lub 1��tajny wynik
+18 (1386.5, 835.6) 40.0 Inter-Regular porównania.
+19 (1386.5, 908.3) 40.0 Inter-Regular Jeżeli wynik to 1,
+20 (1386.5, 956.3) 40.0 Inter-Regular infrastruktura łączy
+21 (1386.5, 1004.3) 40.0 Inter-Regular dwóch klientów.
+22 (2.5, 1066.7) 48.3 Corbel-Bold 09
+PAGE 11
+0 (99.0, 628.7) 33.0 Inter-Bold MRL · selekcja od ogółu do szczegółu
+1 (99.0, 676.7) 27.0 Inter-Regular Docelowa kaskada 64D →256D →768D kieruje do drogiej
+2 (99.0, 714.5) 27.0 Inter-Regular analizy tylko obiecujące pary.
+3 (99.0, 756.3) 20.0 Inter-Regular Embeddingi i testy: PoC. Pełna kaskada: integracja i walidacja.
+4 (992.0, 628.7) 33.0 Inter-Bold FHE · obliczenia bez odszyfrowania
+5 (992.0, 676.7) 27.0 Inter-Regular TFHE-rs oblicza podobieństwo i warunek progowy na
+6 (992.0, 714.5) 27.0 Inter-Regular zaszyfrowanych wektorach; jawny tekst pozostaje lokalnie.
+7 (992.0, 756.3) 20.0 Inter-Regular Natywny rdzeń Rust / CUDA i benchmarki w prototypie.
+8 (99.0, 868.3) 33.0 Inter-Bold Threshold KMS / DKG · kontrola klucza
+9 (99.0, 916.3) 27.0 Inter-Regular k z n węzłów musi się zgodzić na odszyfrowanie. T�KMS / DKG
+10 (99.0, 954.1) 27.0 Inter-Regular usuwa potrzebę pośrednika i rozprasza generowanie klucza.
+11 (99.0, 995.9) 20.0 Inter-Regular Threshold KMS�PoC. DKG i rotacja udziałów: plan produkcyjny.
+12 (992.0, 868.3) 33.0 Inter-Bold ZKP · sprawdzalne operacje
+13 (992.0, 916.3) 27.0 Inter-Regular ZKV2 weryfikuje poprawne szyfrowanie; RISC Zero / Groth16
+14 (992.0, 954.1) 27.0 Inter-Regular służy dowodom udziałów deszyfracji.
+15 (992.0, 995.9) 20.0 Inter-Regular Zakres dowodu nie obejmuje pełnej ewaluacji FHE ani pochodzenia dokumentu.
+16 (1862.2, 35.1) 48.3 Corbel-Bold 10
+17 (96.3, 254.1) 27.2 Inter-Bold LOKALNE ŚRODOWISKO KLIENTA
+18 (253.6, 305.1) 27.2 Inter-Regular Dokument
+19 (214.5, 361.1) 27.2 Inter-Regular Embedding MRL
+20 (183.2, 422.0) 27.2 Inter-Regular Szyfrowanie TFHE-rs
+21 (202.5, 483.0) 27.2 Inter-Bold Wektor D768 int8
+22 (1467.6, 254.1) 27.2 Inter-Bold ROZTRZYGNIĘCIE
+23 (1422.5, 323.4) 27.2 Inter-Regular Sieć T�KMS odszyfrowuje
+24 (1471.9, 350.7) 27.2 Inter-Regular jedynie bit wyniku
+25 (1430.3, 405.1) 27.2 Inter-Regular Wynik jest jawny jedynie
+26 (1453.0, 432.3) 27.2 Inter-Regular dla stron porównania
+27 (805.1, 254.1) 27.2 Inter-Bold SIEĆ OBLICZENIOWA
+28 (691.2, 318.4) 27.2 Inter-Regular Obliczenia wykonywane na klastrach GPU
+29 (699.9, 362.2) 27.2 Inter-Regular Wszystkie dane pozostają zaszyfrowane
+30 (672.4, 420.8) 27.2 Inter-Regular Sieć T�KMS odszyfrowuje jedynie
+31 (1110.4, 420.8) 27.2 Inter-Bold bitwyniku
+32 (685.8, 475.3) 27.2 Inter-Regular czy dokumenty są wystarczająco podobne
+PAGE 12
+0 (92.0, 73.7) 19.0 Inter-Bold TECHNOLOGIA / PLAN WYDAJNOŚCI
+1 (92.0, 170.7) 82.0 Inter-Bold Silnik v4.0�od 10³ do 10⁶ rekordów
+2 (92.0, 236.4) 27.0 Inter-Regular v4.0 to plan przebudowy selekcji kandydatów i backendu obliczeń dla skali bankowej.
+3 (99.0, 340.7) 20.0 Inter-Bold PUNKT WYJŚCIA · BIG PHARMA
+4 (99.0, 438.7) 88.0 Inter-Bold 10³
+5 (99.0, 506.8) 35.0 Inter-Bold Małe bazy, wysoka wartość dopasowania
+6 (99.0, 564.8) 29.0 Inter-Regular MRL �TFHE / GPU, ograniczenie domeny i aktywnego okna
+7 (99.0, 604.8) 29.0 Inter-Regular danych. Najpierw walidacja jakości i ekonomiki płatnej
+8 (99.0, 644.8) 29.0 Inter-Regular kohorty R&D.
+9 (99.0, 728.9) 20.0 Inter-Bold SKALA DOCELOWA · BANKI
+10 (99.0, 806.9) 67.0 Inter-Bold 10⁵�10⁶
+11 (99.0, 861.5) 29.0 Inter-Regular Rekordy tożsamości i zdarzeń wymagają zawężenia
+12 (99.0, 901.6) 29.0 Inter-Regular wyszukiwania przed kosztownym dopasowaniem rozmytym.
+13 (1040.5, 348.7) 28.0 Inter-Bold 01 / FILTR
+14 (1233.5, 348.7) 27.0 Inter-Bold Blokowanie + szybka warstwa PSI
+15 (1233.5, 385.1) 27.0 Inter-Regular Typ sprawy, kraj / domena i okno czasu
+16 (1233.5, 421.5) 27.0 Inter-Regular ograniczają liczbę kandydatów.
+17 (1040.5, 497.5) 28.0 Inter-Bold 02 /
+18 (1040.5, 531.5) 28.0 Inter-Bold KASKADA
+19 (1233.5, 497.5) 27.0 Inter-Bold MRL 64D →256D →768D
+20 (1233.5, 534.0) 27.0 Inter-Regular Rosnąca precyzja; kalibracja progów i pomiar
+21 (1233.5, 570.4) 27.0 Inter-Regular utraconych dopasowań.
+22 (1040.5, 657.0) 28.0 Inter-Bold 03 /
+23 (1040.5, 691.0) 28.0 Inter-Bold BACKEND
+24 (1233.5, 657.0) 27.0 Inter-Bold Pakowane FHE lub MPC �batching
+25 (1233.5, 693.4) 27.0 Inter-Regular Wybór po benchmarku kosztu, opóźnienia i
+26 (1233.5, 729.8) 27.0 Inter-Regular modelu zaufania.
+27 (1040.5, 819.4) 28.0 Inter-Bold 04 /
+28 (1040.5, 853.4) 28.0 Inter-Bold WALIDACJA
+29 (1233.5, 819.4) 27.0 Inter-Bold Najpierw 10⁵, potem 10⁶ rekordów
+30 (1233.5, 855.8) 27.0 Inter-Regular koszt zapytania, przepustowość, recall i
+31 (1233.5, 892.3) 27.0 Inter-Regular FPR na danych domenowych.
+32 (2.5, 29.6) 48.3 Corbel-Bold 11
+PAGE 13
+0 (92.0, 234.2) 82.0 Inter-Bold Abonament za prywatne dopasowanie
+1 (92.0, 272.2) 27.0 Inter-Regular Pierwszy rynek: zamknięte kohorty Big Pharma i biotechów; ceny do walidacji w pilotażu.
+2 (99.0, 393.3) 20.0 Inter-Bold FIRMA KOTWICZĄCA
+3 (99.0, 473.3) 62.0 Inter-Bold $180�220 tys.
+4 (99.0, 516.3) 25.0 Inter-Regular rocznie / Big Pharma
+5 (99.0, 576.3) 29.0 Inter-Regular Dostęp do kohorty i dopasowywania
+6 (99.0, 616.3) 29.0 Inter-Regular aktywów do potrzeb R&D. Umowa
+7 (99.0, 656.3) 29.0 Inter-Regular Enterprise, onboarding i uzgodniony
+8 (99.0, 696.4) 29.0 Inter-Regular zakres danych.
+9 (718.3, 393.3) 20.0 Inter-Bold UCZESTNIK KOHORTY
+10 (718.3, 473.3) 62.0 Inter-Bold $15 tys.
+11 (718.3, 516.3) 25.0 Inter-Regular rocznie / biotech
+12 (718.3, 576.3) 29.0 Inter-Regular Udział w prywatnym odkrywaniu
+13 (718.3, 616.3) 29.0 Inter-Regular partnerów bez publicznego
+14 (718.3, 656.3) 29.0 Inter-Regular publikowania poufnych parametrów
+15 (718.3, 696.4) 29.0 Inter-Regular aktywa.
+16 (1297.7, 393.3) 20.0 Inter-Bold REVEAL FEE
+17 (1297.7, 473.3) 62.0 Inter-Bold $10 tys.
+18 (1297.7, 516.3) 25.0 Inter-Regular opłata transakcyjna
+19 (1297.7, 576.3) 29.0 Inter-Regular Opłata za uzgodnione ujawnienie po
+20 (1297.7, 616.3) 29.0 Inter-Regular dopasowaniu i zgodzie stron.
+21 (1297.7, 656.3) 29.0 Inter-Regular Rozliczana odrębnie od powtarzalnego
+22 (1297.7, 696.4) 29.0 Inter-Regular abonamentu.
+23 (127.0, 885.1) 23.0 Inter-Bold ROZSZERZENIE FINANSOWE · R3�R7
+24 (127.0, 936.1) 30.0 Inter-Bold Duży bank:
+25 (292.4, 936.1) 30.0 Inter-Regular $100�150 tys. / rok ·
+26 (609.6, 936.1) 30.0 Inter-Bold Mały/średnibank:
+27 (888.7, 936.1) 30.0 Inter-Regular $3�5 tys. / rok
+28 (127.0, 981.1) 23.0 Inter-Regular Ubezpieczenia: kontrakty zależne od skali i zakresu; plan R7 zakłada średnio $100 tys. ARR na instytucję. Reveal Fee pozostaje poza ARR.
+29 (2.5, 28.1) 48.3 Corbel-Bold 12
+PAGE 14
+0 (1219.8, 122.8) 27.0 Inter-Regular Liczba instytucji × roczna wartość kontraktu
+1 (1219.8, 149.8) 27.0 Inter-Regular pokazuje założenia ścieżki przychodowej.
+2 (99.0, 342.9) 21.0 Inter-Bold SEGMENT I HORYZONT
+3 (504.4, 342.9) 21.0 Inter-Bold MODEL LICZONY OD DOŁU
+4 (1390.7, 342.9) 21.0 Inter-Bold ROCZNY POTENCJAŁ
+5 (99.0, 420.7) 27.0 Inter-Bold Big Pharma
+6 (99.0, 456.3) 23.0 Inter-Regular Pierwsza kohorta
+7 (504.4, 420.7) 27.0 Inter-Regular 10 firm kotwiczących × $180 tys.
+8 (504.4, 456.3) 27.0 Inter-Regular �30 biotechów × $15 tys.
+9 (1390.7, 440.7) 52.0 Inter-Bold $2,25 mln
+10 (1390.7, 473.9) 23.0 Inter-Regular przy pełnej konwersji
+11 (99.0, 559.9) 27.0 Inter-Bold Ubezpieczenia
+12 (99.0, 595.5) 23.0 Inter-Regular Scenariusz R7
+13 (504.4, 559.9) 27.0 Inter-Regular 100 instytucji
+14 (504.4, 595.5) 27.0 Inter-Regular × średnio $100 tys. ARR
+15 (1390.7, 579.9) 52.0 Inter-Bold $10,0 mln
+16 (1390.7, 613.1) 23.0 Inter-Regular cel ARR w R7
+17 (99.0, 699.1) 27.0 Inter-Bold Banki AML
+18 (99.0, 734.8) 23.0 Inter-Regular Scenariusz UE / R7
+19 (504.4, 699.1) 27.0 Inter-Regular 150 dużych × $150 tys.
+20 (504.4, 734.8) 27.0 Inter-Regular �2 000 małych / średnich × $5 tys.
+21 (1390.7, 719.1) 52.0 Inter-Bold $32,5 mln
+22 (1390.7, 752.3) 23.0 Inter-Regular cel ARR w R7
+23 (92.7, 895.9) 22.0 Inter-Regular Dla Pharma plan finansowy przyjmuje $2,0 mln ARR od R2 �poniżej potencjału pełnej kohorty w powyższym wariancie. Priorytetem jest walidacja i pozyskanie
+24 (92.7, 917.9) 22.0 Inter-Regular pierwszych klientów.
+25 (2.5, 28.6) 48.3 Corbel-Bold 13
+PAGE 15
+0 (2.5, 28.1) 48.3 Corbel-Bold 14
+1 (2.5, 29.0) 47.9 Corbel-Bold 14
+2 (100.0, 390.0) 45.0 Inter-Bold Trzy zmiany otwierają rynek.
+3 (100.0, 483.0) 21.0 Inter-Bold RYNEK / BIG PHARMA
+4 (100.0, 551.3) 42.0 Inter-Bold Wyścig po
+5 (100.0, 600.8) 42.0 Inter-Bold nowe aktywa
+6 (100.0, 668.3) 30.0 Inter-Regular Wygasanie wyłączności patentowej
+7 (100.0, 710.3) 30.0 Inter-Regular do 2030 r. nasila presję na
+8 (100.0, 752.3) 30.0 Inter-Regular uzupełnianie pipeline’u zewnętrznymi
+9 (100.0, 794.3) 30.0 Inter-Regular aktywami.
+10 (100.0, 858.3) 27.0 Inter-Bold Rośnie potrzeba bezpiecznego
+11 (100.0, 894.7) 27.0 Inter-Bold partneringu R&D.
+12 (718.3, 483.0) 21.0 Inter-Bold TECHNOLOGIA / FHE
+13 (718.3, 551.3) 42.0 Inter-Bold Nowoczesna
+14 (718.3, 600.8) 42.0 Inter-Bold Technologia
+15 (718.3, 668.3) 30.0 Inter-Regular Biblioteki TFHE-rs i akceleracja
+16 (718.3, 710.3) 30.0 Inter-Regular GPU pozwalają rozwĳać oraz
+17 (718.3, 752.3) 30.0 Inter-Regular mierzyć prywatne dopasowanie na
+18 (718.3, 794.3) 30.0 Inter-Regular współczesnym sprzęcie.
+19 (718.3, 858.3) 27.0 Inter-Bold Wydajność można weryfikować w
+20 (718.3, 894.7) 27.0 Inter-Bold działającym PoC.
+21 (1296.7, 483.0) 21.0 Inter-Bold REGULACJE / UE
+22 (1296.7, 551.3) 42.0 Inter-Bold Nowe ramy
+23 (1296.7, 600.8) 42.0 Inter-Bold współpracy AML
+24 (1296.7, 668.3) 30.0 Inter-Regular AMLR będzie stosowane od 10 lipca
+25 (1296.7, 710.3) 30.0 Inter-Regular 2027 r. Art. 75 przewiduje
+26 (1296.7, 752.3) 30.0 Inter-Regular partnerstwa wymiany informacji z
+27 (1296.7, 794.3) 30.0 Inter-Regular wymogami nadzoru i ochrony danych.
+28 (1296.7, 858.3) 27.0 Inter-Bold Prywatność staje się elementem
+29 (1296.7, 894.7) 27.0 Inter-Bold infrastruktury współpracy.
+30 (100.0, 1045.0) 18.0 Inter-Regular Źródła: IQVIA, Biopharma M&A�Outlook for 2026· Zama, TFHE-rs / GPU· Rozporządzenie (UE�2024/1624, art. 75 i 90.
+31 (164.0, 1045.0) 18.0 Inter-Regular IQVIA,BiopharmaM&A�Outlookfor2026
+32 (511.1, 1045.0) 18.0 Inter-Regular ·
+33 (526.2, 1045.0) 18.0 Inter-Regular Zama,TFHE-rs/GPU
+34 (708.8, 1045.0) 18.0 Inter-Regular ·
+35 (723.9, 1045.0) 18.0 Inter-Regular Rozporządzenie(UE�2024/1624,art.75i90
+36 (1101.2, 1045.0) 18.0 Inter-Regular .
+PAGE 16
+0 (99.0, 471.0) 21.0 Inter-Bold ALTERNATYWA
+1 (539.1, 471.0) 21.0 Inter-Bold CO DAJE KLIENTOWI
+2 (1182.2, 471.0) 21.0 Inter-Bold W CZYM SERENITH JEST LEPSZY
+3 (99.0, 543.7) 27.0 Inter-Bold Teasery, CDA / NDA
+4 (99.0, 579.4) 27.0 Inter-Bold i ręczny partnering
+5 (539.1, 543.7) 27.0 Inter-Regular Bezpośrednią selekcję oraz negocjacje
+6 (539.1, 579.4) 27.0 Inter-Regular między znanymi podmiotami.
+7 (1182.2, 543.7) 27.0 Inter-Regular Wstępny sygnał dopasowania przed ujawnieniem
+8 (1182.2, 579.4) 27.0 Inter-Regular poufnych parametrów.
+9 (99.0, 656.0) 27.0 Inter-Bold Centralny rejestr
+10 (99.0, 691.6) 27.0 Inter-Bold lub data room
+11 (539.1, 656.0) 27.0 Inter-Regular Wspólny punkt dostępu i zasady kontroli
+12 (539.1, 691.6) 27.0 Inter-Regular udostępnianych informacji.
+13 (1182.2, 656.0) 27.0 Inter-Regular Obliczenia na szyfrogramach i docelowo DKG bez
+14 (1182.2, 691.6) 27.0 Inter-Regular centralnego dealera.
+15 (99.0, 768.2) 27.0 Inter-Bold PSI / dopasowanie
+16 (99.0, 803.9) 27.0 Inter-Bold dokładnych identyfikatorów
+17 (539.1, 768.2) 27.0 Inter-Regular Wykrywanie wspólnych elementów zbiorów
+18 (539.1, 803.9) 27.0 Inter-Regular według określonej reprezentacji.
+19 (1182.2, 768.2) 27.0 Inter-Regular Semantyczne i rozmyte dopasowanie; PSI jako
+20 (1182.2, 803.9) 27.0 Inter-Regular szybki etap wstępny v4.0.
+21 (99.0, 880.5) 27.0 Inter-Bold Platformy PET
+22 (99.0, 916.1) 23.0 Inter-Bold Enveil, Duality, DESILO
+23 (539.1, 880.5) 27.0 Inter-Regular Szyfrowane wyszukiwanie, analitykę lub
+24 (539.1, 916.1) 27.0 Inter-Regular prywatną współpracę na danych.
+25 (1182.2, 880.5) 27.0 Inter-Regular Połączenie MRL, FHE, progowego KMS i branżowej
+26 (1182.2, 916.1) 27.0 Inter-Regular ścieżki post-match.
+27 (99.0, 1022.5) 18.0 Inter-Regular enveil.com/faq· dualitytech.com· desilo.ai· opis ofert: grudzień 2026.
+28 (224.9, 1022.5) 18.0 Inter-Regular ·
+29 (240.2, 1022.5) 18.0 Inter-Regular dualitytech.com
+30 (376.5, 1022.5) 18.0 Inter-Regular ·
+31 (391.8, 1022.5) 18.0 Inter-Regular desilo.ai
+32 (462.0, 1022.5) 18.0 Inter-Regular ·opisofert:grudzień2026.
+33 (2.5, 28.1) 48.3 Corbel-Bold 15
+34 (79.1, 202.3) 48.0 Inter-Bold Znajdujemy to, co podobne, a nie tylko identyczne, w danych, których nikt
+35 (79.1, 250.3) 48.0 Inter-Bold nie może ujawnić
+36 (484.2, 250.3) 48.0 Inter-Regular . FHE pozwala porównywać dane bez ich odszyfrowania,
+37 (79.1, 298.3) 48.0 Inter-Regular więc nie widzi ich nawet ten, kto wykonuje obliczenia. Blockchain i smart
+38 (79.1, 346.3) 48.0 Inter-Regular kontrakty sprawiają, że nikt nie zmieni obliczeń ani wyniku.
+39 (38.7, 1070.1) 29.6 Inter-Bold PORÓWNANIE Z OBECNYMI ROZWIĄZANIAMI
+PAGE 17
+0 (535.0, 707.7) 180.6 Inter-Bold BANKIBANKI
+1 (1105.7, 707.7) 180.6 Inter-Bold BANKI
+2 (977.4, 555.0) 180.6 Inter-Bold BANKI
+3 (239.2, 856.8) 180.6 Inter-Bold BANKIBANKI
+4 (821.3, 856.8) 180.6 Inter-Bold BANKI
+5 (417.3, 850.3) 101.5 Inter-Bold UBECOIECZENIA UBECOIECZE
+6 (1281.1, 850.3) 101.5 Inter-Bold UBECOIECZENIA
+7 (94.4, 883.0) 16.0 Consolas 0
+8 (84.8, 780.9) 16.0 Consolas 10
+9 (84.8, 678.9) 16.0 Consolas 20
+10 (84.8, 576.9) 16.0 Consolas 30
+11 (84.8, 474.9) 16.0 Consolas 40
+12 (121.2, 841.4) 30.0 Inter-Bold $0,6
+13 (319.0, 827.2) 30.0 Inter-Bold $2,0
+14 (517.6, 814.9) 30.0 Inter-Bold $3,2
+15 (715.8, 783.3) 30.0 Inter-Bold $6,3
+16 (907.1, 714.9) 30.0 Inter-Bold $13,0
+17 (1101.6, 553.9) 30.0 Inter-Bold $26,5
+18 (1297.8, 387.1) 30.0 Inter-Bold $44,5
+19 (139.6, 955.2) 17.0 Consolas 2027
+20 (130.6, 1002.4) 18.0 Inter-Regular Pilotaż
+21 (110.4, 1020.4) 17.0 Inter-Regular Big Pharma
+22 (337.6, 955.2) 17.0 Consolas 2028
+23 (293.9, 1002.4) 18.0 Inter-Regular Pełna kohorta
+24 (316.5, 1020.4) 17.0 Inter-Regular silnikv4.0
+25 (535.6, 955.2) 17.0 Consolas 2029
+26 (518.8, 1002.4) 18.0 Inter-Regular Start SIU
+27 (510.9, 1020.4) 17.0 Inter-Regular pilotaż CEE
+28 (733.6, 955.2) 17.0 Consolas 2030
+29 (713.9, 1002.4) 18.0 Inter-Regular Skala CE
+30 (703.7, 1020.4) 17.0 Inter-Regular rentowność
+31 (931.6, 955.2) 17.0 Consolas 2031
+32 (898.9, 1002.4) 18.0 Inter-Regular Ekspansja UE
+33 (881.1, 1020.4) 17.0 Inter-Regular 50 ubezpieczycieli
+34 (1129.6, 955.2) 17.0 Consolas 2032
+35 (1082.1, 1002.4) 18.0 Inter-Regular Efekt sieciowy
+36 (1086.1, 1020.4) 17.0 Inter-Regular reasekuratorzy
+37 (1327.6, 955.2) 17.0 Consolas 2033
+38 (1290.6, 1002.4) 18.0 Inter-Regular Standard UE
+39 (1309.1, 1020.4) 17.0 Inter-Regular Exit M&A
+40 (130.9, 390.1) 32.7 Inter-Regular Big Pharma
+41 (1477.2, 538.7) 32.7 Inter-Regular Wycena przy 5�10
+42 (1477.2, 696.7) 32.7 Inter-Regular Wariant bazowy 8
+43 (1477.2, 850.4) 32.7 Inter-Regular 42,7% marży EBITDA
+44 (142.1, 928.6) 32.7 Inter-Bold R1
+45 (337.8, 928.6) 32.7 Inter-Bold R2
+46 (535.3, 928.6) 32.7 Inter-Bold R3
+47 (734.5, 928.6) 32.7 Inter-Bold R4
+48 (931.5, 928.6) 32.7 Inter-Bold R5
+49 (1129.3, 928.6) 32.7 Inter-Bold R6
+50 (1328.4, 928.6) 32.7 Inter-Bold R7
+51 (384.2, 390.1) 32.7 Inter-Regular Ubezpieczenia
+52 (692.1, 390.7) 32.7 Inter-Regular Banki - AML
+53 (1477.9, 496.4) 53.1 Inter-Bold $222�445 mln
+54 (1477.9, 657.4) 53.1 Inter-Bold $356 mln
+55 (1477.9, 812.6) 53.1 Inter-Bold $19 mln
+56 (2.5, 36.5) 48.3 Corbel-Bold 16
+PAGE 18
+0 (68.4, 256.6) 32.0 Inter-Regular Finalista Olimpiad Matematycznej i Informatycznej. Zbudował
+1 (68.4, 288.6) 32.0 Inter-Regular MIKO �społeczność ponad 3 000 uczestników - i prowadził
+2 (68.4, 320.6) 32.0 Inter-Regular wydarzenia dla setek osób. W Serenith odpowiada za wizję
+3 (68.4, 352.6) 32.0 Inter-Regular produktu, architekturę protokołu oraz rozwój biznesowy.
+4 (68.4, 208.5) 48.0 Inter-Bold Founder
+5 (317.0, 202.7) 29.6 Inter-Regular -
+6 (855.6, 740.7) 29.6 Inter-Regular -
+7 (855.6, 740.7) 29.6 Inter-Regular -
+8 (530.3, 794.5) 32.0 Inter-Regular Dwukrotny finalista Olimpiady Matematycznej, student Informatyki
+9 (530.3, 826.5) 32.0 Inter-Regular Teoretycznej na UJ. Łączy przygotowanie matematyczne z inżynierią
+10 (530.3, 858.5) 32.0 Inter-Regular systemów. W Serenith rozwija warstwę weryfikacji, kontrakty oraz
+11 (530.3, 890.5) 32.0 Inter-Regular integrację protokołu z rozliczeniami on-chain.
+12 (530.3, 746.4) 48.0 Inter-Bold Co-Founder
+13 (2.5, 27.8) 48.3 Corbel-Bold 17
+PAGE 19
+0 (350.7, 262.7) 32.0 Inter-Regular Student Informatyki Teoretycznej na UJ, były Software Engineering
+1 (350.7, 294.7) 32.0 Inter-Regular Intern w Dropbox. Laureat Olimpiady Informatycznej, finalista
+2 (350.7, 326.7) 32.0 Inter-Regular Olimpiady Matematycznej i dwukrotny brązowy medalista
+3 (350.7, 358.7) 32.0 Inter-Regular drużynowych mistrzostw Polski w programowaniu. W Serenith
+4 (350.7, 390.7) 32.0 Inter-Regular odpowiada za FHE i kryptografię.
+5 (815.2, 802.1) 32.0 Inter-Regular Finalista Econverse, zwycięzca hackathonów, student
+6 (815.2, 834.1) 32.0 Inter-Regular Informatyki i Ekonometrii na AGH. Łączy
+7 (815.2, 866.1) 32.0 Inter-Regular doświadczenie w AI, modelach ilościowych i
+8 (815.2, 898.1) 32.0 Inter-Regular dowodach ZKP. W Serenith rozwija sieć Threshold
+9 (815.2, 930.1) 32.0 Inter-Regular KMS, szyfrowanie po stronie klienta i warstwę
+10 (815.2, 962.1) 32.0 Inter-Regular wykonawczą.
+11 (350.7, 214.5) 48.0 Inter-Bold Co-Founder
+12 (815.2, 753.9) 48.0 Inter-Bold Co-Founder
+13 (682.2, 208.8) 29.6 Inter-Regular -
+14 (1139.3, 748.2) 29.6 Inter-Regular -
+15 (2.5, 36.8) 48.3 Corbel-Bold 18
+PAGE 20
+0 (2.5, 28.3) 48.3 Corbel-Bold 19
+1 (2.5, 29.2) 47.9 Corbel-Bold 19
+2 (99.0, 100.9) 21.0 Inter-Bold RUNDA PRE�SEED
+3 (99.0, 197.2) 77.0 Inter-Bold Kapitał na pilotaż i konwersję
+4 (99.0, 312.5) 24.0 Inter-Bold ZBIERAMY
+5 (99.0, 520.9) 27.0 Inter-Regular Planowany burn operacyjny:
+6 (1043.3, 520.9) 27.0 Inter-Regular miesięcy runwayu
+7 (465.6, 520.9) 27.0 Inter-Bold $24�30 tys. / mies.
+8 (99.0, 646.9) 21.0 Inter-Bold M1�M6 / KAMIEŃ MILOWY
+9 (99.0, 707.2) 38.0 Inter-Bold Uruchomienie pilotażu
+10 (99.0, 763.6) 29.0 Inter-Regular Dopracowanie produktu, uzgodnienie zakresu i warunków
+11 (99.0, 804.2) 29.0 Inter-Regular pilotażu oraz walidacja jakości i wartości dla klienta.
+12 (1020.0, 646.9) 21.0 Inter-Bold KOLEJNE 6�9 MIESIĘCY / BUFOR
+13 (1020.0, 707.2) 38.0 Inter-Bold Konwersja i runda Seed
+14 (1020.0, 763.6) 29.0 Inter-Regular Czas na cykl zakupowy Big Pharma, konwersję do płatnej
+15 (1020.0, 804.2) 29.0 Inter-Regular umowy i przygotowanie kolejnej rundy finansowania.
+16 (125.0, 952.7) 30.0 Inter-Bold $360 tys.
+17 (266.9, 952.7) 30.0 Inter-Regular na 12�15 miesięcy operacji +
+18 (688.1, 952.7) 30.0 Inter-Bold $40tys.
+19 (810.7, 950.0) 30.0 Inter-Regular rezerwy
+20 (125.0, 995.2) 21.0 Inter-Regular Plan oparty na kapitale rundy; przychody z pilotażu stanowią dodatkowy bufor.
+21 (1066.9, 948.3) 17.7 Inter-Regular Horyzont i burn są założeniami budżetu.
+22 (1066.9, 966.0) 17.7 Inter-Regular Pierwsze 6 miesięcy to kamień milowy pilotażu;
+23 (1066.9, 983.7) 17.7 Inter-Regular pełny runway wynosi 12�15 miesięcy.
+PAGE 21
+0 (2.5, 30.8) 48.3 Corbel-Bold 20
+1 (766.5, 674.9) 38.0 Inter-Regular contact@serenith.org
+2 (775.6, 725.2) 27.0 Inter-Regular serenith.org · Kraków, Polska

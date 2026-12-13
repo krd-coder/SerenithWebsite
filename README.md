@@ -64,7 +64,7 @@ npm.cmd run build
 npm.cmd run test:e2e
 ```
 
-Testy Playwright uruchamiają podgląd statycznego eksportu i sprawdzają sześć etapów, progi dopasowania, zakładki oraz klawiaturę, mobile, reduced motion i litepaper. Domyślnie używają zainstalowanej przeglądarki Microsoft Edge. Aby użyć Chromium Playwright, ustaw `PLAYWRIGHT_CHANNEL=chromium` i zainstaluj je poleceniem `npx playwright install chromium`.
+Testy Playwright uruchamiają podgląd statycznego eksportu i sprawdzają sześć etapów, progi dopasowania, zakładki oraz klawiaturę, mobile, reduced motion oraz Pitch Deck w wersjach EN i PL. Domyślnie używają zainstalowanej przeglądarki Microsoft Edge. Aby użyć Chromium Playwright, ustaw `PLAYWRIGHT_CHANNEL=chromium` i zainstaluj je poleceniem `npx playwright install chromium`.
 
 ## Struktura
 
@@ -72,7 +72,8 @@ Testy Playwright uruchamiają podgląd statycznego eksportu i sprawdzają sześ�
 - `src/components/visuals.tsx` — ikony SVG, animowana sfera Canvas, dokument i sześć stanów kanwy.
 - `src/lib/content.ts` — angielskie teksty etapów i zastosowań, profile zespołu oraz adres repozytorium projektu.
 - `src/app/globals.css` — tokeny, układ, animacje i responsywność.
-- `src/app/litepaper/page.tsx` — podgląd `public/Serenith Technical Litepaper.pdf` w viewerze PDF, z otwieraniem i pobieraniem dokumentu.
+- `src/app/pitch-deck/page.tsx` i `src/app/pitch-deck/pl/page.tsx` — podgląd Pitch Decku EN i PL, z przełączaniem języka, otwieraniem i pobieraniem dokumentu.
+- `src/components/pitch-deck-viewer.tsx` — wspólny viewer PDF; `/litepaper/` zachowuje zgodność ze starymi linkami, wyświetlając aktualny Pitch Deck.
 - `tests/site.spec.ts` — testy zachowania przeglądarki.
 
 ## Zachowanie
@@ -85,6 +86,6 @@ Przy `prefers-reduced-motion: reduce` animacje są wyłączone, długa sekcja zm
 
 To strona prezentacyjna i wizualizacja protokołu. Nie wykonuje prawdziwego TFHE, transakcji blockchain, uploadu badań ani podpisywania NDA. Wszystkie wyniki w animacji są ilustracją architektury.
 
-Landing page prowadzi do publicznego repozytorium projektu: [serenith-fhe-kernel](https://github.com/krd-coder/serenith-fhe-kernel). Podstrona `/litepaper/` wyświetla dokument `public/Serenith Technical Litepaper.pdf` we wbudowanym viewerze PDF przeglądarki. Plik można też otworzyć w nowej karcie lub pobrać. Treści o bezpieczeństwie wymagają potwierdzenia względem rzeczywistej implementacji.
+Landing page prowadzi do publicznego repozytorium projektu: [serenith-fhe-kernel](https://github.com/krd-coder/serenith-fhe-kernel). Podstrony `/pitch-deck/` (EN) i `/pitch-deck/pl/` (PL) wyświetlają dokumenty `public/Serenith Pitch Deck EN.pdf` i `public/Serenith Pitch Deck PL.pdf` we wbudowanym viewerze PDF przeglądarki. Pliki można też otworzyć w nowej karcie lub pobrać. Przełącznik EN / PL działa również bez JavaScript. Kopie pochodzą z dostarczonych plików `PitchDeck FINAL EN.pdf` i `PitchDeck FINAL.pdf`. Treści branżowe obejmują Big Pharma i biotech (pierwsze wdrożenie), ubezpieczenia (pomost) oraz banki i AML (rynek docelowy). Treści o bezpieczeństwie wymagają potwierdzenia względem rzeczywistej implementacji.
 
 Sekcja `07 / TEAM` zawiera cztery profile: Founder i trzech Developer / Mathematician. Imiona, nazwiska, role, opisy i ścieżki zdjęć edytuj w `teamMembers` w `src/lib/content.ts`. Obecne dane i grafika `public/team-placeholder.svg` są placeholderami do zastąpienia właściwymi materiałami zespołu.

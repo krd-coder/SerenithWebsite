@@ -1,0 +1,136 @@
+{
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "file": "00-okladka.svg",
+      "editable_text_objects": 2,
+      "bytes": 947145
+    },
+    {
+      "page": 2,
+      "file": "01-problem-pharma.svg",
+      "editable_text_objects": 9,
+      "bytes": 817522
+    },
+    {
+      "page": 3,
+      "file": "02-problem-ubezpieczenia.svg",
+      "editable_text_objects": 7,
+      "bytes": 826644
+    },
+    {
+      "page": 4,
+      "file": "03-problem-banki.svg",
+      "editable_text_objects": 9,
+      "bytes": 826545
+    },
+    {
+      "page": 5,
+      "file": "04-problem-wspolny.svg",
+      "editable_text_objects": 63,
+      "bytes": 805946
+    },
+    {
+      "page": 6,
+      "file": "05-rozwiazanie.svg",
+      "editable_text_objects": 5,
+      "bytes": 879618
+    },
+    {
+      "page": 7,
+      "file": "06-schemat-dzialania.svg",
+      "editable_text_objects": 24,
+      "bytes": 1195760
+    },
+    {
+      "page": 8,
+      "file": "07-architektura.svg",
+      "editable_text_objects": 31,
+      "bytes": 810597
+    },
+    {
+      "page": 9,
+      "file": "08-skalowanie-v4.svg",
+      "editable_text_objects": 38,
+      "bytes": 795694
+    },
+    {
+      "page": 10,
+      "file": "09-zastosowania.svg",
+      "editable_text_objects": 47,
+      "bytes": 808736
+    },
+    {
+      "page": 11,
+      "file": "10-pierwszy-produkt.svg",
+      "editable_text_objects": 37,
+      "bytes": 794643
+    },
+    {
+      "page": 12,
+      "file": "11-trakcja.svg",
+      "editable_text_objects": 34,
+      "bytes": 794371
+    },
+    {
+      "page": 13,
+      "file": "12-model-biznesowy.svg",
+      "editable_text_objects": 33,
+      "bytes": 793156
+    },
+    {
+      "page": 14,
+      "file": "13-potencjal-rynku.svg",
+      "editable_text_objects": 29,
+      "bytes": 791621
+    },
+    {
+      "page": 15,
+      "file": "14-go-to-market.svg",
+      "editable_text_objects": 41,
+      "bytes": 796881
+    },
+    {
+      "page": 16,
+      "file": "15-konkurencja.svg",
+      "editable_text_objects": 40,
+      "bytes": 797008
+    },
+    {
+      "page": 17,
+      "file": "16-plan-wzrostu.svg",
+      "editable_text_objects": 61,
+      "bytes": 927855
+    },
+    {
+      "page": 18,
+      "file": "17-zespol-1.svg",
+      "editable_text_objects": 17,
+      "bytes": 1703000
+    },
+    {
+      "page": 19,
+      "file": "18-zespol-2.svg",
+      "editable_text_objects": 17,
+      "bytes": 1853243
+    },
+    {
+      "page": 20,
+      "file": "19-runda-pre-seed.svg",
+      "editable_text_objects": 38,
+      "bytes": 795532
+    },
+    {
+      "page": 21,
+      "file": "20-kontakt.svg",
+      "editable_text_objects": 3,
+      "bytes": 945964
+    }
+  ],
+  "text": "editable SVG text/tspan",
+  "source_pdf": "C:\\Users\\pisar\\Desktop\\dsktp\\SERENITH\\SerenithWebsite\\exports\\PitchDeck-uzupelniony.pdf"
+}

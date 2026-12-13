@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("renders all sections, local assets and the litepaper without browser errors", async ({
+test("renders all sections, local assets and both Pitch Deck PDFs without browser errors", async ({
   page,
 }) => {
   const errors: string[] = [];
@@ -20,19 +20,80 @@ test("renders all sections, local assets and the litepaper without browser error
     await expect(page.locator(`#${id}`)).toHaveCount(1);
   expect((await page.request.get("/logo.svg")).status()).toBe(200);
   await page.locator(".header-cta").click();
-  await expect(page).toHaveURL(/litepaper/);
+  await expect(page).toHaveURL(/\/pitch-deck\/$/);
   await expect(
-    page.getByRole("heading", { name: "Technical litepaper" }),
+    page.getByRole("heading", { name: "Pitch Deck", exact: true }),
   ).toBeVisible();
-  const pdfLink = page.getByRole("link", { name: "Open PDF" });
-  const pdf = await page.request.get((await pdfLink.getAttribute("href"))!);
-  expect(pdf.status()).toBe(200);
-  expect(pdf.headers()["content-type"]).toBe("application/pdf");
-  expect((await pdf.body()).subarray(0, 5).toString()).toBe("%PDF-");
-  await expect(
-    page.getByTitle("Serenith Technical Litepaper PDF viewer"),
-  ).toBeVisible();
+  for (const language of ["EN", "PL", "EN"]) {
+    await page
+      .getByRole("link", {
+        name: language === "EN" ? "English (EN)" : "Polski (PL)",
+        exact: true,
+      })
+      .click();
+    const pdfPath = `/Serenith%20Pitch%20Deck%20${language}.pdf`;
+    const pdfLink = page.getByRole("link", {
+      name: language === "EN" ? "Open PDF" : "Otwórz PDF",
+    });
+    await expect(pdfLink).toHaveAttribute("href", pdfPath);
+    await expect(pdfLink).toHaveAttribute("target", "_blank");
+    const pdf = await page.request.get(pdfPath);
+    expect(pdf.status()).toBe(200);
+    expect(pdf.headers()["content-type"]).toBe("application/pdf");
+    expect((await pdf.body()).subarray(0, 5).toString()).toBe("%PDF-");
+    const viewer = page.getByTitle(
+      `Serenith Pitch Deck ${language} PDF viewer`,
+    );
+    await expect(viewer).toBeVisible();
+    await expect(viewer).toHaveAttribute("src", `${pdfPath}#view=FitH`);
+    const downloadLink = page.getByRole("link", {
+      name: language === "EN" ? "Download PDF" : "Pobierz PDF",
+    });
+    await expect(downloadLink).toHaveAttribute("href", pdfPath);
+    const downloadEvent = page.waitForEvent("download");
+    await downloadLink.click();
+    expect((await downloadEvent).suggestedFilename()).toBe(
+      `Serenith Pitch Deck ${language}.pdf`,
+    );
+  }
   expect(errors).toEqual([]);
+});
+
+test("Pitch Deck language links work without JavaScript on a small phone and survive reload", async ({
+  browser,
+}) => {
+  const context = await browser.newContext({
+    javaScriptEnabled: false,
+    viewport: { width: 320, height: 568 },
+  });
+  try {
+    const page = await context.newPage();
+    await page.goto("/pitch-deck/");
+    await page.getByRole("link", { name: "Polski (PL)", exact: true }).click();
+    await expect(page).toHaveURL(/\/pitch-deck\/pl\/$/);
+    await page.reload();
+    await expect(
+      page.getByRole("link", { name: "Polski (PL)", exact: true }),
+    ).toHaveAttribute("aria-current", "page");
+    await expect(
+      page.getByTitle("Serenith Pitch Deck PL PDF viewer"),
+    ).toHaveAttribute("src", "/Serenith%20Pitch%20Deck%20PL.pdf#view=FitH");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await page.getByRole("link", { name: "English (EN)", exact: true }).click();
+    await expect(
+      page.getByTitle("Serenith Pitch Deck EN PDF viewer"),
+    ).toBeVisible();
+    await page.goto("/litepaper/");
+    await expect(
+      page.getByRole("heading", { name: "Pitch Deck", exact: true }),
+    ).toBeVisible();
+  } finally {
+    await context.close();
+  }
 });
 
 test("journey controls move through all six stages and reverse correctly", async ({
@@ -103,20 +164,24 @@ test("scroll thresholds drive progressive matching and reverse to pending", asyn
 test("sector tabs support mouse and keyboard selection", async ({ page }) => {
   await page.goto("/");
   const tabs = page.getByRole("tab");
+  await expect(tabs).toHaveText([
+    "01Big Pharma & biotech",
+    "02Insurance",
+    "03Banks & AML",
+  ]);
   await tabs.nth(1).click();
-  await expect(page.getByRole("tabpanel")).toContainText(
-    "Strategic alignment.",
-  );
+  await expect(page.getByRole("tabpanel")).toContainText("Separate claims.");
   await tabs.nth(1).press("ArrowRight");
   await expect(tabs.nth(2)).toBeFocused();
   await expect(tabs.nth(2)).toHaveAttribute("aria-selected", "true");
-  await expect(page.getByRole("tabpanel")).toContainText(
-    "Separate discoveries.",
-  );
-  await tabs.nth(2).press("End");
-  await expect(page.getByRole("tabpanel")).toContainText("Out of the silo.");
-  await tabs.nth(3).press("Home");
-  await expect(page.getByRole("tabpanel")).toContainText("Your catalyst.");
+  await expect(page.getByRole("tabpanel")).toContainText("Across banks.");
+  await tabs.nth(2).press("ArrowRight");
+  await expect(tabs.nth(0)).toBeFocused();
+  await expect(page.getByRole("tabpanel")).toContainText("A shelved asset.");
+  await tabs.nth(0).press("End");
+  await expect(page.getByRole("tabpanel")).toContainText("Across banks.");
+  await tabs.nth(2).press("Home");
+  await expect(page.getByRole("tabpanel")).toContainText("A shelved asset.");
 });
 
 test("mobile navigation, workflow and page fit a narrow screen", async ({

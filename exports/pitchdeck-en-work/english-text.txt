@@ -1,0 +1,548 @@
+PAGE 1
+Decentralized infrastructure for private semantic comparison
+00
+
+
+PAGE 2
+spent annually on R&D by the pharmaceutical industry,
+with over 90% of projects shelved — although
+30–40% are safe and may find new applications
+through collaboration with an industry partner.
+Evaluate Pharma, Deloitte, BIO
+01
+
+
+PAGE 3
+lost annually to insurance fraud in the USA
+— fraud accounts for up to 10% of all claims paid.
+CAIF, Insurance Europe
+02
+
+
+PAGE 4
+or 2–5% of global GDP, represents the full scale of
+global money laundering. Meanwhile, $442bn is lost
+annually to fraud, with stolen funds flowing
+through networks of money mules and fronts.
+UNODC, GASA
+03
+
+
+PAGE 5
+Big Pharma
+Insurance
+Banks
+first deployment
+Industry
+Market
+size
+Serenith
+niche
+Common
+root of the
+problem
+bridge
+target market
+~USD 300bn / year
+in R&D spending
+USD 2.2–2.6bn per
+drug; >90% of
+projects fail
+IP secrecy and the risk
+of losing IP prevent
+corporations from
+seeking potential
+partners.
+USD 308.6bn / year
+in US fraud losses
+USD 122bn in P&C
+(USA); EUR 13bn in
+Europe
+GDPR and the lack
+of international
+registries prevent
+the detection of
+repeatedly paid claims.
+USD 800bn–2tn /
+year laundered
+USD 206.1bn / year on
+compliance; USD 442bn
+in fraud; only 1.1%
+confiscated
+Banking secrecy and
+the failure of central
+databases prevent
+cross-bank detection
+of mule networks.
+ROBLEM PROBLEM PROBLE
+04
+
+
+PAGE 6
+Fully decentralized infrastructure
+enabling completely private
+semantic comparison.
+•NO INTERMEDIARY
+•MATHEMATICALLY PROVEN PRIVACY
+•COMPARING MEANING, NOT CONTENT
+05
+
+
+PAGE 7
+Big Pharma — Find a partner before disclosing IP
+Privately matching a shelved R&D asset to a potential partner’s needs.
+R&D asset
+Biotech startup
+Locally enters a description of the
+project, mechanism of action and
+research results. The confidential
+document stays in its environment.
+01 / INPUT DATA
+Need
+Big Pharma BD&L team
+Defines the assets or applications
+sought. The network checks the
+similarity of encrypted
+representations against an
+agreed threshold.
+02 / SEARCH
+03 / RESULT AND ACTION
+bit 0 / 1
+Signal for further discussion
+After a match and mutual consent,
+partners proceed to a CDA / NDA
+and further assessment. The result
+does not replace scientific validation.
+User: BD&L / external innovation.
+Buyer: pharmaceutical company; partnering / R&D budget.
+Value: selecting partners before disclosing sensitive parameters.
+Pilot metrics: relevant matches, selection time and willingness
+to pay.
+06
+
+
+PAGE 8
+Industry
+Serenith applications
+07
+R&D partnering
+Matching shelved assets
+and research results to a
+potential partner’s needs.
+BENEFIT
+Initial screening before
+disclosing confidential
+parameters and signing a
+CDA / NDA.
+BUYER / USER
+Big Pharma and biotechs;
+BD&L / external innovation teams.
+Multiple-claim fraud
+Finding similar suspicious
+claims across insurers
+— a starting point for
+the SIU.
+BENEFIT
+A signal linking claims without
+a shared registry of plaintext
+descriptions and documents.
+BUYER / USER
+Insurers; SIU and
+fraud prevention teams.
+AML and mule networks
+Target: matching identities
+and connections despite
+typos or transliteration.
+BENEFIT
+An interbank signal for analysis,
+while source data stays
+within each institution.
+BUYER / USER
+Banks and associations; AML,
+fraud and compliance teams.
+Big Pharma
+first deployment
+Insurance
+bridge
+Banks
+target market
+R1–R2 / 2027–2028
+R3 / FROM 2029
+R4–R7 / 2030–2033
+
+
+PAGE 9
+Working PoC
+Implemented core:
+MRL, TFHE-rs / CUDA, Threshold KMS
+and ZK proof modules. A working
+prototype undergoing component
+and integration testing.
+Testing and threats
+The prototype is internally audited.
+Red team findings inform the
+remediation and revalidation plan
+before the pilot.
+Feedback
+Whitepaper reviewed by two PhDs
+from Jagiellonian University and
+one from AGH University.
+Scientific review of the document; no claim
+of formal university endorsement.
+08
+
+
+PAGE 10
+Client A
+PRIVATE
+COMPUTER
+PRIVATE
+COMPUTER
+Client B
+COMPARISON COMPUTATIONS
+ARE PERFORMED ON
+ENCRYPTED DATA
+The client encrypts
+data locally
+The client sends ciphertext
+to the infrastructure
+The infrastructure compares
+new data with existing data
+The infrastructure
+decrypts only one bit
+(0 or 1) — the secret
+comparison result.
+If the result is 1,
+the infrastructure connects
+the two clients.
+09
+
+
+PAGE 11
+MRL · coarse-to-fine selection
+The target 64D → 256D → 768D cascade sends only promising
+pairs for expensive analysis.
+Embeddings and tests: PoC. Full cascade: integration and validation.
+FHE · computation without decryption
+TFHE-rs computes similarity and the threshold condition on
+encrypted vectors; plaintext stays local.
+Native Rust / CUDA core and benchmarks in the prototype.
+Threshold KMS / DKG · key control
+k of n nodes must approve decryption. T²KMS / DKG removes
+the intermediary and distributes key generation.
+Threshold KMS: PoC. DKG and share rotation: production roadmap.
+ZKP · verifiable operations
+ZKV2 verifies correct encryption; RISC Zero / Groth16
+provides proofs of decryption shares.
+The proof covers neither full FHE evaluation nor document provenance.
+10
+LOCAL CLIENT ENVIRONMENT
+Document
+MRL embedding
+TFHE-rs encryption
+D768 int8 vector
+DECISION
+The T²KMS network decrypts
+only the result bit
+The result is visible only
+to the comparing parties
+COMPUTE NETWORK
+Computations run on GPU clusters
+All data remains encrypted
+The T²KMS network decrypts only the result bit
+whether the documents are similar enough
+
+
+PAGE 12
+TECHNOLOGY / PERFORMANCE ROADMAP
+Engine v4.0: from 10³ to 10⁶ records
+v4.0 is a planned redesign of candidate selection and the compute backend for banking scale.
+STARTING POINT · BIG PHARMA
+10³
+Small datasets, high-value matches
+MRL + TFHE / GPU, limiting the domain and active data
+window. First, validate match quality and the economics
+of a paid R&D cohort.
+TARGET SCALE · BANKS
+10⁵–10⁶
+Identity and event records require narrowing the search
+before costly fuzzy matching.
+01 / FILTER
+Blocking + fast PSI layer
+Case type, country / domain and time window
+limit the number of candidates.
+02 /
+CASCADE
+MRL 64D →256D →768D
+Increasing precision; calibrating thresholds
+and measuring missed matches.
+03 /
+BACKEND
+Packed FHE or MPC + batching
+Selected after benchmarking cost, latency
+and the trust model.
+04 /
+VALIDATION
+First 10⁵, then 10⁶ records
+query cost, throughput, recall and
+FPR on domain-specific data.
+11
+
+
+PAGE 13
+Subscription for private matching
+Initial market: closed Big Pharma and biotech cohorts; pricing to be validated in the pilot.
+ANCHOR COMPANY
+$180–220k
+annually / Big Pharma
+Access to the cohort and matching
+assets to R&D needs. Enterprise
+agreement, onboarding and an
+agreed data scope.
+COHORT PARTICIPANT
+$15k
+annually / biotech
+Private partner discovery
+without publicly disclosing
+confidential parameters
+of the asset.
+REVEAL FEE
+$10k
+transaction fee
+Fee for an agreed disclosure after
+a match and consent by both parties.
+Billed separately from the recurring
+subscription.
+FINANCIAL SECTOR EXPANSION · R3–R7
+Large bank: $100–150k / year · Small / medium bank: $3–5k / year
+Insurance: contracts depend on scale and scope; the R7 plan assumes average ARR of $100k per institution. Reveal Fee remains outside ARR.
+12
+
+
+PAGE 14
+Institutions × annual contract value
+shows the assumptions behind the revenue path.
+SEGMENT AND HORIZON
+BOTTOM-UP MODEL
+ANNUAL POTENTIAL
+Big Pharma
+First cohort
+10 anchor companies × $180k
++ 30 biotechs × $15k
+$2.25m
+at full conversion
+Insurance
+R7 scenario
+100 institutions
+× average ARR of $100k
+$10.0m
+R7 ARR target
+Banks AML
+EU / R7 scenario
+150 large banks × $150k
++ 2,000 small / medium banks × $5k
+$32.5m
+R7 ARR target
+For Pharma, the financial plan assumes $2.0m ARR from R2 — below the full-cohort potential in the scenario above. The priority is validation and acquiring
+the first customers.
+13
+
+
+PAGE 15
+14
+14
+Three changes are opening the market.
+MARKET / BIG PHARMA
+The race for
+new assets
+Patent exclusivity expiring
+by 2030 increases pressure
+to replenish pipelines with
+external assets.
+Growing need for secure
+R&D partnering.
+TECHNOLOGY / FHE
+Modern
+Technology
+TFHE-rs libraries and GPU
+acceleration enable the development
+and measurement of private
+matching on modern hardware.
+Performance can be verified
+in a working PoC.
+REGULATION / EU
+A new framework
+for AML cooperation
+AMLR will apply from 10 July 2027.
+Article 75 provides for information-
+sharing partnerships, subject to
+oversight and data-protection rules.
+Privacy is becoming part of
+collaboration infrastructure.
+Sources: IQVIA, Biopharma M&A: Outlook for 2026 · Zama, TFHE-rs / GPU · Regulation (EU) 2024/1624, Articles 75 and 90.
+
+
+PAGE 16
+ALTERNATIVE
+WHAT THE CLIENT GETS
+WHERE SERENITH IS BETTER
+Teasers, CDA / NDA
+and manual partnering
+Direct screening and negotiations
+between known entities.
+An initial match signal before disclosing
+confidential parameters.
+Central registry
+or data room
+A shared access point and controls
+on information sharing.
+Computation on ciphertext and, in the future,
+DKG without a central dealer.
+PSI / matching
+exact identifiers
+Finding shared set elements using
+a defined representation.
+Semantic and fuzzy matching; PSI as
+a fast preliminary stage in v4.0.
+PET platforms
+Enveil, Duality, DESILO
+Encrypted search, analytics or
+private data collaboration.
+Combining MRL, FHE, threshold KMS and
+an industry-specific post-match workflow.
+enveil.com/faq · dualitytech.com · desilo.ai · offering descriptions: December 2026.
+15
+We find similar, not just identical, information in data that no one can
+disclose. FHE enables data comparison without decryption, so even the
+party performing the computations cannot see the data. Blockchain and smart
+contracts ensure that no one can alter the computations or the result.
+COMPARISON WITH EXISTING SOLUTIONS
+
+
+PAGE 17
+BANKSBA
+BAN
+BANKSBANKS
+INSURANCE
+IN
+0
+10
+20
+30
+40
+$0.6
+$2.0
+$3.2
+$6.3
+$13.0
+$26.5
+$44.5
+2027
+Pilot
+Big Pharma
+2028
+Full cohort
+engine v4.0
+2029
+SIU launch
+CEE pilot
+2030
+CE scale
+profitability
+2031
+EU expansion
+50 insurers
+2032
+Network effect
+reinsurers
+2033
+EU standard
+M&A exit
+Big Pharma
+Valuation at 5–10 × ARR
+Base case 8 × ARR
+42.7% EBITDA margin
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+Insurance
+Banks — AML
+$222–445m
+$356m
+$19m
+16
+
+
+PAGE 18
+Finalist in the Mathematical and Informatics Olympiads. Built
+MIKO — a community of over 3,000 members — and ran
+events for hundreds. At Serenith, he leads product vision,
+protocol architecture and business development.
+Founder
+-
+GitHub / krd-coder
+-
+GitHub / jakubstachniak-art
+-
+GitHub / jakubstachniak-art
+Two-time Mathematical Olympiad finalist, studying Theoretical
+Computer Science at Jagiellonian University. Combines mathematics
+with systems engineering. At Serenith, he develops the verification
+layer, contracts and protocol integration with on-chain settlement.
+Co-Founder
+17
+
+
+PAGE 19
+Theoretical Computer Science student at Jagiellonian University;
+former Software Engineering Intern at Dropbox. Informatics Olympiad
+laureate, Mathematical Olympiad finalist and two-time bronze
+medalist in the Polish team programming championships.
+At Serenith, he is responsible for FHE and cryptography.
+Econverse finalist, hackathon winner, studying
+Computer Science and Econometrics at AGH University.
+Combines experience in AI, quantitative models
+and ZK proofs. At Serenith, he develops the
+Threshold KMS network, client-side encryption
+and the execution layer.
+Co-Founder
+Co-Founder
+-
+GitHub / Maciej-A
+-
+GitHub / V3IX
+18
+
+
+PAGE 20
+19
+19
+PRE-SEED ROUND
+Capital for the pilot and conversion
+RAISING
+Planned operating burn:
+months of runway
+$24–30k / month
+M1–M6 / MILESTONE
+Pilot launch
+Refine the product, agree on the pilot’s scope and terms,
+and validate match quality and value for the client.
+NEXT 6–9 MONTHS / BUFFER
+Conversion and Seed round
+Time for Big Pharma’s procurement cycle, conversion to a
+paid contract and preparation for the next funding round.
+$360k for 12–15 months of operations + $40k reserve
+Plan funded by the round; pilot revenue provides an additional buffer.
+Time horizon and burn are budget assumptions.
+The first 6 months are the pilot milestone;
+the full runway is 12–15 months.
+
+
+PAGE 21
+20
+contact@serenith.org
+serenith.org · Kraków, Poland

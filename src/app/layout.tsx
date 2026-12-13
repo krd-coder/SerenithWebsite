@@ -14,7 +14,7 @@ const faviconVersion = createHash("sha256")
 export const metadata: Metadata = {
   title: "Serenith — Discover the connection. Protect the discovery.",
   description:
-    "A private coordination layer for research. Explore encrypted semantic matching, proof of existence, and confidential collaboration with Serenith.",
+    "Private matching for Big Pharma and biotech, with expansion to insurance and banking. Explore encrypted semantic matching, proof of existence, and confidential collaboration with Serenith.",
   icons: {
     icon: {
       url: `/favicon.svg?v=${faviconVersion}`,
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Serenith — Breakthroughs without exposure.",
     description:
-      "Your next breakthrough is out there. Your research stays with you.",
+      "Private connections for R&D partnering, insurance fraud investigation and banking AML. Your source data stays with you.",
     type: "website",
     locale: "en_US",
   },

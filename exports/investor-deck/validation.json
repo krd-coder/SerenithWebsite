@@ -1,0 +1,158 @@
+{
+  "file": "C:\\Users\\pisar\\Desktop\\dsktp\\SERENITH\\SerenithWebsite\\exports\\PitchDeck-uzupelniony.pdf",
+  "page_count": 21,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "new_slides": 9,
+  "source_sha256": "e92fe455c61783f2e41b342d253e2fcab919ed4294afa6e35a037bbba9fb95ff",
+  "original_file_unchanged": true,
+  "opening_pages_visually_preserved": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "layout_checks": "passed in Chromium for new slides and overlays",
+  "required_content": "passed",
+  "page_map": [
+    {
+      "pdf_page": 1,
+      "visible_number": "00",
+      "kind": "source",
+      "source": 0
+    },
+    {
+      "pdf_page": 2,
+      "visible_number": "01",
+      "kind": "source",
+      "source": 1
+    },
+    {
+      "pdf_page": 3,
+      "visible_number": "02",
+      "kind": "source",
+      "source": 2
+    },
+    {
+      "pdf_page": 4,
+      "visible_number": "03",
+      "kind": "source",
+      "source": 3
+    },
+    {
+      "pdf_page": 5,
+      "visible_number": "04",
+      "kind": "source",
+      "source": 4
+    },
+    {
+      "pdf_page": 6,
+      "visible_number": "05",
+      "kind": "source",
+      "source": 5
+    },
+    {
+      "pdf_page": 7,
+      "visible_number": "06",
+      "kind": "source",
+      "source": 6
+    },
+    {
+      "pdf_page": 8,
+      "visible_number": "07",
+      "kind": "new",
+      "source": "architecture"
+    },
+    {
+      "pdf_page": 9,
+      "visible_number": "08",
+      "kind": "new",
+      "source": "scaling"
+    },
+    {
+      "pdf_page": 10,
+      "visible_number": "09",
+      "kind": "source",
+      "source": 7
+    },
+    {
+      "pdf_page": 11,
+      "visible_number": "10",
+      "kind": "new",
+      "source": "product"
+    },
+    {
+      "pdf_page": 12,
+      "visible_number": "11",
+      "kind": "new",
+      "source": "traction"
+    },
+    {
+      "pdf_page": 13,
+      "visible_number": "12",
+      "kind": "new",
+      "source": "business"
+    },
+    {
+      "pdf_page": 14,
+      "visible_number": "13",
+      "kind": "new",
+      "source": "market"
+    },
+    {
+      "pdf_page": 15,
+      "visible_number": "14",
+      "kind": "new",
+      "source": "gtm"
+    },
+    {
+      "pdf_page": 16,
+      "visible_number": "15",
+      "kind": "new",
+      "source": "competition"
+    },
+    {
+      "pdf_page": 17,
+      "visible_number": "16",
+      "kind": "source",
+      "source": 8
+    },
+    {
+      "pdf_page": 18,
+      "visible_number": "17",
+      "kind": "source",
+      "source": 9
+    },
+    {
+      "pdf_page": 19,
+      "visible_number": "18",
+      "kind": "source",
+      "source": 10
+    },
+    {
+      "pdf_page": 20,
+      "visible_number": "19",
+      "kind": "new",
+      "source": "raise"
+    },
+    {
+      "pdf_page": 21,
+      "visible_number": "20",
+      "kind": "source",
+      "source": 11
+    }
+  ],
+  "round_usd": 400000,
+  "allocation_usd": [
+    220000,
+    80000,
+    60000,
+    40000
+  ],
+  "file_bytes": 1931400
+}

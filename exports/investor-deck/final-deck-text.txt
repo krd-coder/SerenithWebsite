@@ -1,0 +1,599 @@
+=== 1 / 00 ===
+Zdecentralizowana infrastruktura do prywatnego porównywania semantycznego
+00
+
+
+=== 2 / 01 ===
+wydaje branża farmaceutyczna rocznie na R&D, z
+czego ponad 90% projektów trafia do szuflady - choć
+30#40% odrzuconych cząsteczek jest bezpiecznych i
+czeka na nowe zastosowanie.
+Evaluate Pharma, Deloitte, BIO
+01
+
+
+=== 3 / 02 ===
+strat rocznie przez wyłudzenia ubezpieczeniowe w USA
+1 wyłudzenia stanowią do 10% wszystkich wypłacanych
+odszkodowań.
+CAIF, Insurance Europe
+02
+
+
+=== 4 / 03 ===
+czyli 215% światowego PKB opisuje pełną skalę
+globalnego prania pieniędzy. Natomiast $442 mld to
+roczne straty z oszustw, w których skradzione środki
+przechodzą przez sieci mułów i słupów.
+UNODC, GASA
+03
+
+
+=== 5 / 04 ===
+Big Pharma
+Ubezpieczenia
+Banki
+pierwsze wdrożenie
+Branża
+Rozmiar
+rynku
+Konkret
+pod
+Serenith
+Wspólny
+mianownik
+problemu
+pomost
+docelowy rynek
+"300 mld USD / rok
+nakładów na R&D
+2,2)2,6 mld USD za 1
+lek, z których >90%
+projektów upada
+Tajemnica IP i ryzyko
+utraty IP blokują
+korporacje przed
+szukaniem
+potencjalnych
+partnerów.
+308,6 mld USD / rok
+wyłudzeń w USA
+122 mld USD w P&C
+AUSAB 13 mld EUR w
+Europie
+RODO i brak
+międzynarodowych
+rejestrów
+uniemożliwiają wykrycie
+wielokrotnie
+refundowanych szkód.
+800 mld – 2 bln USD /
+rok pranych pieniędzy
+206,1 mld USD / rok na
+compliance; 442 mld
+USD oszustw; i jedynie
+1,1% konfiskat
+Tajemnica bankowa i
+upadek centralnych baz
+blokują wykrywanie
+sieci mułów między
+bankami.
+ROBLEM PROBLEM PROBLE
+04
+
+
+=== 6 / 05 ===
+W pełni zdecentralizowana
+infrastruktura pozwalająca na w
+pełni prywatne porównywanie
+semantyczne.
+05
+
+
+=== 7 / 06 ===
+Klient A
+PRYWATNY
+KOMPUTER
+PRYWATNY
+KOMPUTER
+Klient B
+OBLICZENIA PORÓWNANIA
+WYKONYWANE SĄ W
+PRZESTRZENI SZYFROWANEJ
+Klient szyfruje dane
+lokalnie
+Klient wysyła szyfrogram
+do infrastruktury
+Infrastruktura porównuje
+nowe dane z obecnymi
+Infrastruktura
+odszyfrowuje jedynie bit
+(0 lub 1B 1 tajny wynik
+porównania.
+Jeżeli wynik to 1,
+infrastruktura łączy
+dwóch klientów.
+06
+
+
+=== 8 / 07 ===
+07
+TECHNOLOGIA / ARCHITEKTURA
+Jak to działa pod maską
+Cztery warstwy: znaczenie danych, obliczenia na szyfrogramach, rozproszony klucz i weryfikacja.
+LOKALNIE U KLIENTA
+Dokument → embedding MRL →
+int8
+→
+SIEĆ OBLICZENIOWA
+FHE / TFHE-rs + GPU
+→
+ROZSTRZYGNIĘCIE
+Próg k z n → wynik 0 / 1
+MRL · selekcja od ogółu do szczegółu
+Docelowa kaskada 64D → 256D → 768D kieruje do drogiej
+analizy tylko obiecujące pary.
+Embeddingi i testy: PoC. Pełna kaskada: integracja i walidacja.
+FHE · obliczenia bez odszyfrowania
+TFHE-rs oblicza podobieństwo i warunek progowy na
+zaszyfrowanych wektorach; jawny tekst pozostaje lokalnie.
+Natywny rdzeń Rust / CUDA i benchmarki w prototypie.
+Threshold KMS / DKG · kontrola klucza
+Udziały deszyfracji składa quorum k z n. DKG ma usunąć
+centralnego dealera i rozproszyć generowanie klucza.
+Threshold KMS: PoC. DKG i rotacja udziałów: plan produkcyjny.
+ZKP · sprawdzalne operacje
+ZKV2 weryfikuje poprawne szyfrowanie; RISC Zero / Groth16
+służy dowodom udziałów deszyfracji.
+Zakres dowodu nie obejmuje pełnej ewaluacji FHE ani pochodzenia dokumentu.
+Źródło: Technical Litepaper, rozdz. 3–5; dokumentacja i wewnętrzny przegląd PoC. Etap: prototyp badawczy.
+SERENITH
+
+
+=== 9 / 08 ===
+08
+TECHNOLOGIA / PLAN WYDAJNOŚCI
+Silnik v4.0: od 10³ do 10⁶ rekordów
+v4.0 to plan przebudowy selekcji kandydatów i backendu obliczeń dla skali bankowej.
+PUNKT WYJŚCIA · BIG PHARMA
+10³
+Małe bazy, wysoka wartość dopasowania
+MRL + TFHE / GPU, ograniczenie domeny i aktywnego okna
+danych. Najpierw walidacja jakości i ekonomiki płatnej
+kohorty R&D.
+SKALA DOCELOWA · BANKI
+10⁵–10⁶
+Rekordy tożsamości i zdarzeń wymagają zawężenia
+wyszukiwania przed kosztownym dopasowaniem rozmytym.
+01 / FILTR
+Blokowanie + szybka warstwa PSI
+Typ sprawy, kraj / domena i okno czasu
+ograniczają liczbę kandydatów.
+02 /
+KASKADA
+MRL 64D → 256D → 768D
+Rosnąca precyzja; kalibracja progów i pomiar
+utraconych dopasowań.
+03 /
+BACKEND
+Pakowane FHE lub MPC + batching
+Wybór po benchmarku kosztu, opóźnienia i
+modelu zaufania.
+04 /
+WALIDACJA
+Najpierw 10⁵, potem 10⁶ rekordów
+p95, koszt zapytania, przepustowość, recall i
+FPR na danych domenowych.
+Brama wdrożeniowa: potwierdzona jakość i ekonomika całego
+procesu przed uruchomieniem sieci finansowej.
+Roadmap R2–R3; skala 10⁵–10⁶ jest celem. Benchmarki komponentów nie potwierdzają jeszcze wydajności całej sieci.
+SERENITH
+
+
+=== 10 / 09 ===
+Big Pharma
+pierwsze wdrożenie
+Ubezpieczenia
+pomost
+Banki
+docelowy rynek
+Branża
+Zastosowanie Serenith
+Partnering R&D
+Dopasowanie odłożonych
+aktywów i wyników badań do
+potrzeb potencjalnego partnera.
+KORZYŚĆ
+Wstępna selekcja przed
+ujawnieniem poufnych
+parametrów i zawarciem CDA /
+NDA.
+NABYWCA / UŻYTKOWNIK
+Big Pharma i biotechy; zespoły
+BD&L / external innovation.
+Wyłudzenia wielokrotne
+Wyszukiwanie podobnych
+podejrzanych roszczeń między
+ubezpieczycielami — punkt
+startowy dla SIU.
+KORZYŚĆ
+Sygnał powiązania szkód bez
+wspólnego rejestru jawnych
+opisów i dokumentów.
+NABYWCA / UŻYTKOWNIK
+Ubezpieczyciele; działy SIU i
+przeciwdziałania nadużyciom.
+AML i sieci mułów
+Docelowo: dopasowanie
+tożsamości i powiązań mimo
+literówek lub transliteracji.
+KORZYŚĆ
+Międzybankowy sygnał do
+analizy przy zachowaniu danych
+źródłowych w instytucjach.
+NABYWCA / UŻYTKOWNIK
+Banki i zrzeszenia; działy AML,
+fraud i compliance.
+Sekwencja wdrożeń: Big Pharma → ubezpieczenia → banki. Zastosowania finansowe wymagają walidacji silnika v4.0.
+09
+
+
+=== 11 / 10 ===
+10
+PIERWSZY PRODUKT / BIG PHARMA
+Znajdź partnera przed ujawnieniem IP
+Prywatne dopasowanie odłożonego aktywa R&D do potrzeb potencjalnego partnera.
+01 / DANE WEJŚCIOWE
+Aktywo R&D
+Biotech lub zespół badawczy
+Wprowadza lokalnie opis cząsteczki,
+mechanizmu działania i wyników
+badań. Poufny dokument pozostaje w
+jego środowisku.
+02 / POSZUKIWANIE
+Potrzeba
+Zespół BD&L w Big Pharma
+Definiuje poszukiwane aktywa lub
+zastosowanie. Sieć sprawdza
+podobieństwo zaszyfrowanych
+reprezentacji według ustalonego
+progu.
+03 / WYNIK I DZIAŁANIE
+0 / 1
+Sygnał do dalszej rozmowy
+Po dopasowaniu i obustronnej zgodzie
+partnerzy przechodzą do CDA / NDA
+oraz dalszej oceny. Wynik nie
+zastępuje walidacji naukowej.
+Użytkownik: BD&L / external innovation.
+Nabywca: firma farmaceutyczna; budżet partnering / R&D.
+Wartość: selekcja partnerów przed ujawnieniem wrażliwych parametrów.
+Pomiar w pilotażu: trafne dopasowania, czas selekcji i gotowość do
+zapłaty.
+Przykładowy workflow produktu; zakres danych i ścieżka CDA / NDA są uzgadniane z uczestnikami pilotażu.
+SERENITH
+
+
+=== 12 / 11 ===
+11
+TRAKCJA / POTWIERDZONY POSTĘP
+Od koncepcji do testowanego PoC
+Postęp technologiczny, wewnętrzny red team i zewnętrzna recenzja naukowa whitepaperu.
+DZIAŁAJĄCY PROTOTYP
+PoC
+Zaimplementowany rdzeń
+MRL, TFHE-rs / CUDA, Threshold KMS
+i moduły dowodów ZK. Działający
+prototyp poddawany testom
+komponentów i integracji.
+WEWNĘTRZNE BEZPIECZEŃSTWO
+Red team
+Testy i przegląd zagrożeń
+Prototyp audytowany wewnętrznie.
+Ustalenia red teamu zasilają plan
+poprawek i ponownej walidacji
+przed pilotażem.
+RECENZJA WHITEPAPERU
+3
+Doktorów z UJ i AGH
+Whitepaper zweryfikowany przez
+dwóch doktorów z Uniwersytetu
+Jagiellońskiego i jednego z AGH.
+Recenzja naukowa dokumentu; bez deklaracji
+formalnego patronatu uczelni.
+Zaplecze: czteroosobowy zespół z doświadczeniem w olimpiadach
+matematycznych i informatycznych oraz inżynierii oprogramowania.
+Kolejny kamień milowy: płatny pilotaż Big Pharma z ustalonymi kryteriami
+jakości, bezpieczeństwa i wartości dla klienta.
+Stan na grudzień 2026; informacje zespołu i raporty wewnętrzne. Audyt wewnętrzny nie jest certyfikacją produkcyjną.
+SERENITH
+
+
+=== 13 / 12 ===
+12
+MODEL BIZNESOWY / PLAN CENNIKA
+Abonament za prywatne dopasowanie
+Pierwszy rynek: zamknięte kohorty Big Pharma i biotechów; ceny do walidacji w pilotażu.
+FIRMA KOTWICZĄCA
+$180–220 tys.
+rocznie / Big Pharma
+Dostęp do kohorty i dopasowywania
+aktywów do potrzeb R&D. Umowa
+Enterprise, onboarding i uzgodniony
+zakres danych.
+UCZESTNIK KOHORTY
+$15 tys.
+rocznie / biotech
+Udział w prywatnym odkrywaniu
+partnerów bez publicznego
+publikowania poufnych parametrów
+aktywa.
+REVEAL FEE
+$10 tys.
+opłata transakcyjna
+Opłata za uzgodnione ujawnienie po
+dopasowaniu i zgodzie stron.
+Rozliczana odrębnie od powtarzalnego
+abonamentu.
+ROZSZERZENIE FINANSOWE · R3–R7
+Duży bank: $100–150 tys. / rok  ·  Mały / średni bank: $3–5 tys. / rok
+Ubezpieczenia: kontrakty zależne od skali i zakresu; plan R7 zakłada średnio $100 tys. ARR na instytucję. Reveal Fee pozostaje poza ARR.
+Założenia cennika z decku inwestorskiego 2027–2033; ceny i warunki nie są potwierdzonymi kontraktami.
+SERENITH
+
+
+=== 14 / 13 ===
+13
+RYNEK / MODEL OD DOŁU
+Potencjał liczony kontraktami
+Liczba instytucji × roczna wartość kontraktu pokazuje założenia ścieżki przychodowej.
+SEGMENT I HORYZONT
+MODEL LICZONY OD DOŁU
+ROCZNY POTENCJAŁ
+Big Pharma
+Pierwsza kohorta
+10 firm kotwiczących × $180 tys.
++ 30 biotechów × $15 tys.
+$2,25 mln
+przy pełnej konwersji
+Ubezpieczenia
+Scenariusz R7
+100 instytucji
+× średnio $100 tys. ARR
+$10,0 mln
+cel ARR w R7
+Banki AML
+Scenariusz UE / R7
+150 dużych × $150 tys.
++ 2 000 małych / średnich × $5 tys.
+$32,5 mln
+cel ARR w R7
+Dla Pharma plan finansowy przyjmuje $2,0 mln ARR od R2 — poniżej potencjału pełnej kohorty w powyższym wariancie. Priorytetem jest walidacja płatności i
+pozyskania klientów.
+Scenariusze docelowe, nie aktualna baza klientów ani zweryfikowany TAM. Źródło: model inwestorski i plan cennika.
+SERENITH
+
+
+=== 15 / 14 ===
+14
+GO-TO-MARKET / SEKWENCJA WEJŚCIA
+Najpierw kohorta. Potem sieć.
+Big Pharma ma zweryfikować model biznesowy i sfinansować rozwój przed wejściem w finanse.
+R1–R2 / 2027–2028
+Pharma
+Sprzedaż założycielska
+Pozyskanie firm kotwiczących przez
+bezpośrednie rozmowy BD&L; wspólne
+zdefiniowanie potrzeb i pozyskanie
+biotechów z pasującymi aktywami.
+Pierwsza wartość: kuratorowana
+kohorta ze z góry określonym
+zapotrzebowaniem.
+R3 / OD 2029
+SIU + CEE
+Wąski przypadek użycia
+Ubezpieczenia: sprawy podejrzane,
+wybrane przez SIU. Banki: pilotaż
+dopasowywania tożsamości i
+powiązań w regionie CEE.
+Kanały planowane: izby branżowe,
+reasekuratorzy i zrzeszenia
+bankowe.
+R4–R7 / 2030–2033
+Sieć UE
+Dystrybucja partnerska
+Integracje API i wdrożenia przez
+partnerów branżowych. Rozszerzenie
+zasięgu po potwierdzeniu jakości,
+ekonomiki oraz podstaw prawnych.
+Pomiar: konwersja pilotaży, czas
+sprzedaży, utrzymanie i koszt obsługi
+kontraktu.
+Dlaczego teraz: presja na współpracę R&D, rozwój FHE / GPU i przygotowania instytucji do współpracy AML. Każdy etap ma własną bramę walidacji.
+Plan pozyskania klientów; wskazane kanały nie oznaczają zawartych partnerstw. Strategia branżowa: deck inwestorski.
+SERENITH
+
+
+=== 16 / 15 ===
+15
+KONKURENCJA / ALTERNATYWY
+Przewaga, którą budujemy
+Serenith specjalizuje workflow prywatnego dopasowania dla kohort R&D i sieci instytucji.
+ALTERNATYWA
+CO DAJE KLIENTOWI
+KIERUNEK WYRÓŻNIENIA SERENITH
+Teasery, CDA / NDA
+i ręczny partnering
+Bezpośrednią selekcję oraz negocjacje
+między znanymi podmiotami.
+Wstępny sygnał dopasowania przed ujawnieniem
+poufnych parametrów.
+Centralny rejestr
+lub data room
+Wspólny punkt dostępu i zasady kontroli
+udostępnianych informacji.
+Obliczenia na szyfrogramach i docelowo DKG bez
+centralnego dealera.
+PSI / dopasowanie
+dokładnych identyfikatorów
+Wykrywanie wspólnych elementów zbiorów
+według określonej reprezentacji.
+Semantyczne i rozmyte dopasowanie; PSI jako
+szybki etap wstępny v4.0.
+Platformy PET
+Enveil, Duality, DESILO
+Szyfrowane wyszukiwanie, analitykę lub
+prywatną współpracę na danych.
+Połączenie MRL, FHE, progowego KMS i branżowej
+ścieżki post-match.
+Test przewagi: wspólne dane porównawcze, jakość dopasowań, koszt zapytania i czas wdrożenia. Przewaga wydajnościowa wymaga pomiaru.
+enveil.com/faq · dualitytech.com · desilo.ai · opis ofert: grudzień 2026.
+SERENITH
+
+
+=== 17 / 16 ===
+BANKIBA
+BAN
+BANKIBANKI
+UBECOIECZENIA U
+0
+10
+20
+30
+40
+$0,6
+$2,0
+$3,2
+$6,3
+$13,0
+$26,5
+$44,5
+2027
+Pilotaż
+Big Pharma
+2028
+Pe
+ta
+2029
+Start SIU
+pilotaż CEE
+2030
+Skala CE
+rentowność
+2031
+Ekspansja UE
+50 ubezpieczycieli
+2032
+Efekt sieciowy
+reasekuratorzy
+2033
+Standard UE
+Exit M&A
+Big Pharma
+Wycena przy 5110
+ARR
+Wariant bazowy 8
+ARR
+42,7% marży EBITDA
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+Ubezpieczenia
+Banki - AML
+$222?445 mln
+$356 mln
+$19 mln
+PROGNOZA ARR · MLN USD / SCENARIUSZ R7
+Prognoza; wycena Exit w R7 przy założeniu 5–10× ARR. Źródło: plan inwestorski 2027–2033.
+16
+silnik v4.0
+
+
+=== 18 / 17 ===
+Founder
+-
+GitHub / krd-coder
+-
+GitHub / jakubstachniak-art
+-
+GitHub / jakubstachniak-art
+Co-Founder
+Finalista Olimpiad Matematycznej i Informatycznej. Zbudował MIKO
+— społeczność ponad 2 000 uczestników — i prowadził wydarzenia
+dla setek osób. W Serenith odpowiada za wizję produktu,
+architekturę protokołu oraz rozwój biznesowy.
+Dwukrotny finalista Olimpiady Matematycznej, student Informatyki
+Teoretycznej na UJ. Łączy przygotowanie matematyczne z
+inżynierią systemów. W Serenith rozwija sieć Threshold KMS,
+szyfrowanie po stronie klienta i warstwę wykonawczą.
+17
+
+
+=== 19 / 18 ===
+Co-Founder
+Co-Founder
+-
+GitHub / Maciej-A
+-
+GitHub / V3IX
+Student Informatyki Teoretycznej na UJ, były Software Engineering
+Intern w Dropbox. Laureat Olimpiady Informatycznej, finalista
+Olimpiady Matematycznej i dwukrotny brązowy medalista
+drużynowych mistrzostw Polski w programowaniu. W Serenith
+odpowiada za FHE i kryptografię.
+Finalista Econverse, zwycięzca hackathonów, student
+Informatyki i Ekonometrii na AGH. Łączy doświadczenie w AI,
+modelach ilościowych i dowodach ZKP. W Serenith rozwija
+warstwę weryfikacji, kontrakty oraz integrację protokołu z
+rozliczeniami on-chain.
+18
+
+
+=== 20 / 19 ===
+19
+RUNDA PRE-SEED / PLAN 6 MIESIĘCY
+$0,4 mln na płatny pilotaż
+Cel rundy: przejść od testowanego PoC do pilotażu Big Pharma z mierzalną wartością dla klienta.
+PROPONOWANA ALOKACJA KAPITAŁU
+$400 tys.
+55%
+Inżynieria i produkt
+$220 tys.
+20%
+Pilotaż i sprzedaż BD&L
+$80 tys.
+15%
+Bezpieczeństwo i prawo
+$60 tys.
+10%
+Rezerwa
+$40 tys.
+Plan zakłada do $360 tys. wydatków w 6 miesięcy i $40 tys. rezerwy;
+bez uzależniania budżetu od przyszłego ARR.
+KAMIENIE MILOWE PRZED KOLEJNĄ RUNDĄ
+M1–M2
+Gotowość techniczna do pilotażu
+Zamknięcie krytycznych ustaleń red teamu i
+powtarzalny test pełnego przepływu.
+M3–M4
+Weryfikacja u klienta
+Zakres kohorty, umowa i kryteria odbioru; pomiar
+jakości, kosztu oraz czasu dopasowania.
+M5–M6
+Płatny pilotaż i decyzja o skali
+Potwierdzenie gotowości do zapłaty; benchmark v4.0
+na 10⁵ rekordów jako brama do finansów.
+Równolegle: wdrożenie DKG, plan kontroli bezpieczeństwa / SOC 2 i
+przygotowanie walidacji prawnej przyszłych wdrożeń.
+Kwota rundy: $0,4 mln potwierdzona przez założyciela. Alokacja i harmonogram są planem; data startu zależy od zamknięcia rundy.
+SERENITH
+
+
+=== 21 / 20 ===
+contact@serenith.org
+serenith.org · Kraków, Polska
+20

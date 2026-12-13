@@ -32,8 +32,8 @@ function Brand() {
 function ResourceActions() {
   return (
     <div className="resource-actions">
-      <a className="button button-secondary" href="/litepaper/">
-        Read the litepaper <Icon name="diagonal" size={15} />
+      <a className="button button-secondary" href="/pitch-deck/">
+        Read the Pitch Deck <Icon name="diagonal" size={15} />
       </a>
       <a
         className="button button-secondary"
@@ -224,15 +224,15 @@ export default function Home() {
               </a>
             ))}
             <a
-              href="/litepaper/"
+              href="/pitch-deck/"
               className="mobile-paper"
               onClick={() => setMenu(false)}
             >
-              Read the litepaper <Icon name="diagonal" size={14} />
+              Read the Pitch Deck <Icon name="diagonal" size={14} />
             </a>
           </nav>
-          <a className="header-cta" href="/litepaper/">
-            Read the litepaper <Icon name="diagonal" size={14} />
+          <a className="header-cta" href="/pitch-deck/">
+            Read the Pitch Deck <Icon name="diagonal" size={14} />
           </a>
           <button
             className="menu-toggle"
@@ -255,8 +255,7 @@ export default function Home() {
           <div className="hero-grid-bg" aria-hidden="true" />
           <div className="hero-copy">
             <div className="eyebrow hero-eyebrow">
-              <span className="blue-dot" /> THE PRIVATE COORDINATION LAYER FOR
-              R&D
+              <span className="blue-dot" /> PRIVATE MATCHING ACROSS INDUSTRIES
             </div>
             <h1 id="hero-title">
               Breakthroughs.
@@ -268,9 +267,9 @@ export default function Home() {
             <p className="hero-description">
               The right connection changes everything.
               <br />
-              Discover research that complements yours.
-              <br className="desktop-break" /> Without revealing what makes it
-              yours.
+              Starting with Big Pharma and biotech.
+              <br className="desktop-break" /> Expanding to insurance and
+              banking.
             </p>
             <div className="hero-actions">
               <a
@@ -334,15 +333,15 @@ export default function Home() {
             <div>
               <span className="eyebrow">01 / THE TRUST GAP</span>
               <h2 id="trust-title">
-                Science moves forward.
+                Opportunity moves forward.
                 <br />
                 <span className="muted">Trust holds it back.</span>
               </h2>
             </div>
             <p>
-              To find a collaborator, you have to share.
+              R&D assets, suspicious claims, connected identities.
               <br />
-              To protect a discovery, you have to stay silent.
+              The right signal can sit in another institution.
               <br />
               It&apos;s time to break the paradox.
             </p>
@@ -363,7 +362,7 @@ export default function Home() {
                 </span>
                 <span className="copy-path">·············→</span>
                 <span className="mini-document stolen">
-                  PUBLISHED
+                  DISCLOSED
                   <br />
                   <i />
                   <i />
@@ -371,15 +370,17 @@ export default function Home() {
                 </span>
               </div>
               <h3>
-                First to discover.
+                The right asset.
                 <br />
-                Second to publish.
+                The undiscovered partner.
               </h3>
               <p>
-                Sharing too early can mean losing priority. Research scooping
-                turns openness into a risk.
+                Shelved R&D assets can meet a partner’s needs. IP secrecy and
+                the risk of losing control keep those connections hidden.
               </p>
-              <span className="card-foot mono">THE PRIORITY PROBLEM</span>
+              <span className="card-foot mono">
+                BIG PHARMA / R&D PARTNERING
+              </span>
             </article>
             <article className="trust-card">
               <div className="card-top">
@@ -389,18 +390,21 @@ export default function Home() {
               <div className="threat-art scraping" aria-hidden="true">
                 <span>∂u/∂t + (u · ∇)u = −∇p + ν∇²u</span>
                 <div className="scan-bar" />
-                <small>EXTRACTING KNOWLEDGE…</small>
+                <small>SEARCHING FOR REPEATED CLAIMS…</small>
               </div>
               <h3>
-                Your life&apos;s work.
+                The same loss.
                 <br />
-                Someone else&apos;s training data.
+                Another claim elsewhere.
               </h3>
               <p>
-                Mass AI scraping absorbs exposed research. Visibility
-                shouldn&apos;t mean surrendering control.
+                Similar suspicious claims can span multiple insurers. Data
+                protection constraints and fragmented registries limit the
+                signals available to fraud investigators.
               </p>
-              <span className="card-foot mono">THE EXTRACTION PROBLEM</span>
+              <span className="card-foot mono">
+                INSURANCE / MULTIPLE-CLAIM FRAUD
+              </span>
             </article>
             <article className="trust-card">
               <div className="card-top">
@@ -415,15 +419,18 @@ export default function Home() {
                 <span>B</span>
               </div>
               <h3>
-                The perfect partner.
+                Connected identities.
                 <br />
-                Hidden in another silo.
+                Disconnected institutions.
               </h3>
               <p>
-                The more valuable the discovery, the harder it is to share.
-                Complementary ideas never meet.
+                Banking secrecy and isolated records limit cross-bank detection
+                of money mule networks. Typos and transliteration make
+                connections harder to identify.
               </p>
-              <span className="card-foot mono">THE COLLABORATION PARADOX</span>
+              <span className="card-foot mono">
+                BANKS / AML & MULE NETWORKS
+              </span>
             </article>
           </div>
           <div className="section-bridge">
@@ -572,15 +579,15 @@ export default function Home() {
               </h2>
             </div>
             <p>
-              For the discoveries that are too important
+              Big Pharma and biotech first. Insurance as the bridge.
               <br />
-              to stay isolated. And too valuable to expose.
+              Banks and AML as the target market.
             </p>
           </div>
           <div
             className="case-tabs"
             role="tablist"
-            aria-label="Research sectors"
+            aria-label="Target industries"
           >
             {useCases.map((item, i) => (
               <button
@@ -633,7 +640,7 @@ export default function Home() {
             </div>
             <div className={`case-illustration case-${activeCase}`}>
               <span className="mono case-diagram-label">
-                ILLUSTRATIVE COLLABORATION
+                ILLUSTRATIVE MATCH SIGNAL
               </span>
               <div className="match-diagram">
                 <div className="match-orbit" />
@@ -651,7 +658,7 @@ export default function Home() {
                     }
                     size={34}
                   />
-                  <span className="mono">RESEARCH A</span>
+                  <span className="mono">{example.nodeA}</span>
                 </div>
                 <div className="match-node node-b">
                   <Icon
@@ -666,7 +673,7 @@ export default function Home() {
                     }
                     size={34}
                   />
-                  <span className="mono">RESEARCH B</span>
+                  <span className="mono">{example.nodeB}</span>
                 </div>
                 <div className="match-connection">
                   <span />
@@ -707,7 +714,7 @@ export default function Home() {
               Every layer is designed to minimize what
               <br className="desktop-break" /> anyone else can learn.
             </p>
-            <a className="text-link" href="/litepaper/#security">
+            <a className="text-link" href="#foundation">
               Explore the security model <Icon name="diagonal" size={16} />
             </a>
             <div className="security-seal">
@@ -836,7 +843,7 @@ export default function Home() {
             </div>
             <p>
               Watch our five-minute pitch to discover the product and the vision
-              behind private research collaboration.
+              behind private matching for R&D partnering, insurance and banking.
             </p>
           </div>
           <div className="pitch-video">
@@ -949,8 +956,8 @@ export default function Home() {
             <a href="#security">Security</a>
             <a href="#pitch">Pitch</a>
             <a href="#team">Team</a>
-            <a href="/litepaper/">
-              Litepaper <Icon name="diagonal" size={12} />
+            <a href="/pitch-deck/">
+              Pitch Deck <Icon name="diagonal" size={12} />
             </a>
             <a
               href={projectRepository}
@@ -975,8 +982,8 @@ export default function Home() {
       <noscript>
         <div className="noscript-note">
           Enable JavaScript to explore the animated data journey and sector
-          tabs. The complete protocol overview is available in the{" "}
-          <a href="/litepaper/">litepaper</a>.
+          tabs. Explore our target industries and product vision in the{" "}
+          <a href="/pitch-deck/">Pitch Deck</a>.
         </div>
       </noscript>
     </>

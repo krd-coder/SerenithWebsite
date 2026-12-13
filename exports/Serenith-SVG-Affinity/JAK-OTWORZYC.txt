@@ -1,0 +1,22 @@
+﻿SERENITH — SVG DO AFFINITY DESIGNER
+
+21 osobnych slajdów SVG, każdy 1920 × 1080.
+
+1. Rozpakuj cały katalog. Przed otwarciem SVG zainstaluj Inter-Regular.ttf
+   i Inter-Bold.ttf z katalogu fonts, jeśli te odmiany Inter nie są dostępne.
+   Pliki fontów Inter są dołączone na licencji SIL OFL (fonts/OFL-Inter.txt).
+2. Otwórz wybrany slajd w Affinity Designer przez Plik > Otwórz.
+3. Tekst jest w grupie TEKST — edytowalny. To natywne obiekty SVG text/tspan,
+   bez fontów Type 3, bez foreignObject i bez rastryzowania warstwy tekstowej.
+4. Linie i pozycje znaków są ustalone, aby zachować skład. Po większej zmianie
+   treści może być potrzebne ręczne dostosowanie łamania wierszy.
+
+Tekst wprowadzony w dodanych slajdach i uzupełnieniach jest edytowalny.
+Elementy zamienione na krzywe już w źródłowej prezentacji (np. logo,
+część dużych nagłówków i nazwiska) pozostają krzywymi.
+Corbel, Consolas i Arial z pierwotnego decku to standardowe fonty Windows;
+pełnych plików tych fontów nie dołączono. SVG zawierają też osadzone Inter
+dla przeglądarek; Affinity może korzystać z fontów zainstalowanych w systemie.
+
+Eksport sprawdzony pod względem struktury SVG i renderowania w Chromium.
+Nie przeprowadzono otwarcia w Affinity Designer w tej sesji.

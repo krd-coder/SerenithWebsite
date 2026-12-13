@@ -1,0 +1,4 @@
+﻿Slajdy 14 i 19, 1920 × 1080, natywny SVG z edytowalnym tekstem.
+Przed otwarciem w Affinity zainstaluj Inter Regular i Bold z folderu fonts, jeśli brakuje tych odmian.
+Treść znajduje się w grupie TEKST — edytowalny. Źródłowy gradientowy nagłówek slajdu 14 pozostaje krzywymi.
+Pozostałe 19 slajdów w pełnym PDF zachowano zgodnie z najnowszym załącznikiem.

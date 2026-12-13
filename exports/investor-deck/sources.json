@@ -1,0 +1,25 @@
+{
+  "current_deck": "C:\\Users\\pisar\\Desktop\\dsktp\\SERENITH\\PitchDeck\\pitch deck.pdf",
+  "business_plan": "Serenith — Pitch Deck Inwestorski (2027–2033) (1).pdf, pages 3–7",
+  "architecture": [
+    "public/Serenith Technical Litepaper.pdf, sections 3–5",
+    "../SerenithPoC/README.md",
+    "../SerenithPoC/src/audit-1276a26/AUDYT.md",
+    "../SerenithPoC/docs/AUDIT 16.11.2026.md"
+  ],
+  "founder_confirmation": {
+    "date": "2026-12-04",
+    "traction": "Działający i testowany prototyp; wewnętrzny audyt i red team; whitepaper zweryfikowany przez 2 doktorów UJ i 1 z AGH.",
+    "round": "$0,4 mln"
+  },
+  "competitor_official_sources": [
+    "https://www.enveil.com/faq/",
+    "https://dualitytech.com/platform/secure-ai-collaboration/",
+    "https://desilo.ai/"
+  ],
+  "editorial_assumptions": [
+    "Sześciomiesięczny plan i procentowa alokacja rundy są propozycją.",
+    "Ceny i liczby klientów opisują scenariusze planu, nie aktualne kontrakty.",
+    "Pełna kaskada, DKG i skalowanie v4.0 są oznaczone jako plan rozwoju."
+  ]
+}
